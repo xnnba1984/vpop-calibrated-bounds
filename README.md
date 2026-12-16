@@ -1,7 +1,5 @@
 # Code, data and results for "Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development"
 
-Lin Wang and Nan Miles Xi
-
 This archive holds the analysis code, the input data, every result file that a number, table or figure of the article is taken from, the figures, and the full set of supplementary result tables. The virtual patient pools are too large for the repository itself. They are attached to release v1.0.0 of the GitHub repository (https://github.com/xnnba1984/vpop-calibrated-bounds/releases/tag/v1.0.0) as four tar files that unpack into the folder `pools/`. The archive without the pools is also deposited at Zenodo (https://doi.org/10.5281/zenodo.25308063).
 
 ## Contents
