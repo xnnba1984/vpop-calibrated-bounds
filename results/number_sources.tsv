@@ -1,0 +1,213 @@
+id	section	quote	printed	archive_file
+abs-01	Abstract	They contained all 7 outcomes from four trials that the model never used	7;four	results/checks/b1_oos_comparison.json
+abs-06	Abstract	calibrated bounds contained 11 of 12 held-out outcomes from six trials, against 9 for error bands with the same guarantee and similar width	11;12;six;9	results/checks/b1_oos_comparison.json
+abs-04	Abstract	we capped each weight at twice its reference value without calibration. Populations that fit all 136 calibration targets at least as closely as the reference population put the response rate to combined interleukin (IL)-13 and IL-22 blockade among dupilumab nonresponders between 0% and 43.8%	136;0;43.8;twice	results/checks/b3b_strict.json
+abs-07	Abstract	These bounds lie within 0.4 percentage points of those implied by the weight limit alone with the share of nonresponders fixed	<=0.4	results/diagnostics/headline_cap_only.json
+int-03	1 Introduction	The model's main prediction was that 21.6% (95% interval 17.4% to 25.5%)	21.6;17.4;25.5	results/ad_qsp/e1/e1_reproduce.json
+int-04	1 Introduction	Virtual populations that fit each of the model's 136 calibration targets at least as closely as a reference population drawn from the published distribution put this percentage anywhere from 0% to 43.8% when no virtual patient may carry more than twice its reference weight	136;0;43.8;twice	results/checks/b3b_strict.json
+int-05	1 Introduction	Two hundred random restarts spanned only 18.1% to 23.3%, even with the same weight limit and slightly looser fit tolerances	Two hundred;18.1;23.3	results/checks/b4b_restarts_100k.json
+int-07	1 Introduction	an alirocumab PK/PD model with held-out outcomes from six trials	six	results/checks/b1_oos_comparison.json
+int-10	1 Introduction	EASI-75 denotes an improvement of more than 75% in the Eczema Area and Severity Index (EASI)	75	code/ad_qsp/vpop.py
+m-01	2 Methods	Q(w)\le Q_{\min}(\Gamma)+z^2,\qquad z=1.96	1.96	results/calibration/s3_c_hierarchical.json
+m-14	2 Methods	which is at least 34% at every limit up to 5	>=34;5	results/ad_qsp/e2/e2d_bounds_E_one.jsonl
+m-04	2 Methods	In the AD application, each LP has 100,000 variables and 136 two-sided constraints	100,000;136	results/ad_qsp/e2/e2c_extreme_vpops.json
+m-06	2 Methods	computed a bound in a median of 3.6 seconds for a weighted mean and 10.2 seconds for a ratio target	3.6;10.2	results/ad_qsp/e2/e2a_headline_bounds.jsonl
+m-07	2 Methods	On one processor thread	one	code/ad_qsp/bounds_runner.py
+m-09	2 Methods	the 95% confidence interval $Y_k\pm1.96\sigma_k$	1.96	code/calibration/s3_a_real_calib.py
+m-11	2 Methods	fit each summary within 1.96 standard errors, with no deviation limit	1.96	code/calibration/s3_a_real_calib.py
+m-12	2 Methods	a $\chi^2$ test of its minimum at level 0.05	0.05	code/calibration/s3_c_hierarchical.py
+m-17	2 Methods	the test rejects with probability at most about 0.05	0.05	code/calibration/s3_c_hierarchical.py
+m-18	2 Methods	with level at least 97.5% (Supporting Information A.6)	97.5	code/calibration/s3_a_real_calib.py
+s3-01	3 Simulation study	taking the first 20,000 virtual patients of its pool	20,000	code/calibration/s3_a_conformal_sim.py
+s3-02	3 Simulation study	of the calibration study had three Q2W arms	three	code/calibration/s3_a_conformal_sim.py
+s3-03	3 Simulation study	each with 30 patients and outcomes measured before the dose at week 12	30	code/calibration/s3_a_conformal_sim.py
+s3-04	3 Simulation study	a linear score of 10 standardized parameters	10	code/pcsk9/pk_lib.py
+s3-05	3 Simulation study	gave density ratio $\Gamma_t$ to the 30% of virtual patients with the highest value of a linear score of 10 standardized parameters and $(1-0.3\Gamma_t)/0.7$ to the rest	30;0.3;0.7	code/calibration/s3_a_conformal_sim.py
+s3-06	3 Simulation study	drawn log-uniformly on $[1,3]$	1;3	code/calibration/s3_a_conformal_sim.py
+s3-08	3 Simulation study	has the smallest LDL-C reduction with 300 mg Q4W within a one-sided limit of 4	4	code/calibration/s3_a_conformal_sim.py
+s3-09	3 Simulation study	generated six trials. Each trial in turn served as the new problem, with the other five as past problems ($K=5$, guarantee $5/6\approx83\%$)	six;five;5;5;6;83	code/calibration/s3_a_conformal_sim.py
+s3-10	3 Simulation study	Each of 200 replicates per setting generated six trials. Each trial in turn served as the new problem, with the other five as past problems ($K=5$, guarantee $5/6\approx83\%$), giving 1,200 new problems per setting	200;1,200	results/calibration/s3_a_conformal_sim.md
+s3-11	3 Simulation study	reduces mean LDL-C by at least 50%	50	code/calibration/s3_a_conformal_sim.py
+s3-13	3 Simulation study	fixed limits of 2 and 3	2;3	results/calibration/s3_a_conformal_sim.json
+s3-15	3 Simulation study	The one-standard-error rule takes the smallest limit at which all three arm means fit within one standard error	three;one	code/calibration/s3_a_conformal_sim.py
+s3-17	3 Simulation study	the true mean in 98.2%, 96.7% and 94.6% in S1 to S3	98.2;96.7;94.6	results/calibration/s3_a_conformal_sim.json
+s3-48	3 Simulation study	The error band contained the true mean in 96.4%, 92.3% and 94.8% of new problems	96.4;92.3;94.8	results/diagnostics/sim_band_mcse.json
+s3-20	3 Simulation study	The bounds chosen by the inside criterion contained the observed estimate in 87.6% to 88.7% of new problems	87.6;88.7	results/calibration/s3_a_conformal_sim.json
+s3-24	3 Simulation study	With a median $\hat\Gamma$ of 1.25 in every setting	1.25	results/calibration/s3_a_conformal_sim.md
+s3-25	3 Simulation study	The bounds chosen by the compatible criterion intersected the 95% confidence interval of the observed estimate in 92.5% to 92.8% of new problems	92.5;92.8	results/calibration/s3_a_conformal_sim.json
+s3-26	3 Simulation study	they contained the true mean in only 50.7%, 65.7% and 39.8%	50.7;65.7;39.8	results/calibration/s3_a_conformal_sim.json
+s3-28	3 Simulation study	their coverage of the true mean fell, most of all in S3, to 83% and 77%	83;77	results/calibration/s3_a_conformal_sim.json
+s3-31	3 Simulation study	A fixed limit of 3 contained the true mean in 99% to 100% of new problems but left 73.6% to 87.3% of decisions undetermined	3;99;100;73.6;87.3	results/calibration/s3_a_conformal_sim.json
+s3-32	3 Simulation study	lies on the edge of the identified set at $\Gamma=2$	2	code/calibration/s3_b_inference_sim.py
+s3-39	3 Simulation study	The relevant end of the LR bounds covered the true value in 94.4% to 98.2% of replicates	94.4;98.2	results/calibration/s3_b_inference_sim.json
+s3-40	3 Simulation study	against a nominal 97.5%	97.5	code/calibration/s3_b_inference_sim.py
+s3-41	3 Simulation study	The projection of Proposition 5, whose nominal level is 95%, covered it in 96.8% to 99.6%	95;96.8;99.6	results/calibration/s3_b_inference_sim.json
+s3-42	3 Simulation study	and was 14% to 20% wider than the LR bounds for the 300 mg Q4W target	14;20	results/calibration/s3_b_inference_sim.json
+a-01	4 Applications	Its development data included two phase 2 trials with Q4W arms	two	data/pcsk9/arm_data_ldl.csv
+a-02	4 Applications	The reference population gives equal weights to 30,000 virtual patients drawn from the published distribution of between-patient variability	30,000	results/calibration/s3_a_real_calib.json
+a-03	4 Applications	Four trials supply five past extrapolation problems	Four;five	results/calibration/s3_a_real_calib.json
+a-06	4 Applications	shows $\Gamma^*_k$ for all five problems	five	results/calibration/s3_a_real_calib.json
+a-07	4 Applications	The inside criterion gives values from 1.5 to 5 and $\hat\Gamma=5$	1.5;5;5	results/calibration/s3_a_real_calib.json
+a-08	4 Applications	The compatible criterion gives values from 1.25 to 2 and $\hat\Gamma=2$	1.25;2;2	results/calibration/s3_a_real_calib.json
+a-09	4 Applications	the observed estimate of a sixth problem exchangeable with these five falls inside the calibrated bounds with marginal probability at least $5/6\approx83\%$	sixth;five;5;6;83	results/calibration/s3_a_real_calib.json
+a-64	4 Applications	The value $\hat\Gamma=5$ rests on one problem. At $\Gamma=4$, the upper end of the DFI11565 bounds for 300 mg Q4W was $-47.78\%$, 0.08 points below the observed $-47.7\%$	5;one;4;-47.78;0.08;-47.7	results/calibration/s3_a_real_calib.json
+a-65	4 Applications	The calibrated limit moved to 3 without DFI11565	3	results/calibration/s3_a_real_calib.json
+a-66	4 Applications	to 4 with baseline PCSK9 redrawn	4	results/calibration/e3_BASE/s3_a_real_calib.json
+a-67	4 Applications	and to 7, 20 or $\infty$ under three alternative reference models	three;7;20	results/calibration/s3_e3_alt_reference.json
+a-10a	4 Applications	Fitted to the five Q2W arms of the phase 2 trials DFI11565, CL-1003 and DFI11566,	five	results/calibration/s3_a_tipping.json
+a-10b	4 Applications	the bounds support five conclusions about regimens outside the calibration data at every limit up to at least twice $\hat\Gamma$	five;>=twice	results/calibration/s3_a_tipping.json
+a-11	4 Applications	That 300 mg Q4W lowers LDL-C by at least 40% holds at every limit up to 50, the largest value tried	40;50	results/calibration/s3_a_tipping.json
+a-12	4 Applications	That 600 mg Q12W falls short of a 30% reduction holds up to a tipping point $\Gamma^\dagger$ of 20	30;20	results/calibration/s3_a_tipping.json
+a-13	4 Applications	Six trials give 12 held-out Q4W outcomes. Seven of them come from four trials that the original model never used	Six;12;Seven;four	results/checks/b1_oos_comparison.json
+a-14	4 Applications	For CHOICE I and CHOICE II, the problems of the other trials gave $\hat\Gamma=5$	5	results/checks/b1_oos_comparison.json
+a-15	4 Applications	we set $\hat\Gamma=5$ from the five past problems before examining its Q4W results	5;five	results/checks/b1_oos_comparison.json
+a-69	4 Applications	The 7 outcomes come from five arms	7;five	results/checks/b1_oos_comparison.json
+a-17	4 Applications	The bounds contained all 7 of their outcomes with a mean width of 26.9 points	7;26.9	results/extensions/c/results.json
+a-18	4 Applications	Both bands also contained all 7. Their width of 33.2 points was set by an error of 16.6 points in CL-1003	7;33.2;16.6	results/checks/b1_oos_comparison.json
+a-20	4 Applications	Each outcome supports two decisions, whether LDL-C falls by at least 40% and whether it falls by at least 50%	two;40;50	code/checks/b1_oos_comparison.py
+a-21	4 Applications	settled 3 of their 14 decisions. Both bands also contained all 7. Their width of 33.2 points was set by an error of 16.6 points in CL-1003. They settled 1 and 2 of the 14 decisions, respectively	14;3;1;2	results/checks/b1_oos_comparison.json
+a-71	4 Applications	The 7 outcomes come from five arms. With all five arms inside, the exact 95% confidence interval for the rate of containment is 48% to 100%	7;five;five;48;100	results/checks/b1_oos_comparison.json
+a-72a	4 Applications	Under five alternative sets of past problems, the bounds contained 6 or 7 of the 7 outcomes	five;6;7;7	results/extensions/c/results.json
+a-23	4 Applications	For the two trials used to build the original model	two	results/checks/b1_oos_comparison.json
+a-24	4 Applications	with $\hat\Gamma$ of 3 for DFI11565 and 5 for CL-1003 from the problems of the other trials	3;5	results/checks/b1_oos_comparison.json
+a-25	4 Applications	the bounds contained 4 of the 5 outcomes	4;5	results/checks/b1_oos_comparison.json
+a-26	4 Applications	The miss, 300 mg Q4W in DFI11565 at $-47.7\%$, lay 0.7 points above the upper end of $-48.4\%$, well within its standard error of 3.2 points	-47.7;0.7;-48.4;3.2	results/checks/b1_oos_comparison.json
+a-27	4 Applications	of the 5 outcomes and each band 2	2;5	results/checks/b1_oos_comparison.json
+a-29	4 Applications	Both bands missed all three outcomes of CL-1003. The bounds for CL-1003, fitted to its single Q2W arm, were 42 to 50 points wide and contained all three	three;42;50;three	results/checks/b1_oos_comparison.json
+a-30	4 Applications	Over all 12 outcomes, the bounds contained 11 and each band 9, with mean widths of 30.1, 28.5 and 29.5 points	12;11;9;30.1;28.5;29.5	results/extensions/c/results.json
+a-31	4 Applications	Of the 24 decisions, the bounds and each band settled 4	24;4	results/checks/b1_oos_comparison.json
+a-32	4 Applications	the bounds made no wrong decision, against 1 for the band of the single calibrated population	1;no	results/checks/b1_oos_comparison.json
+a-70	4 Applications	4 and 5 for the point predictions, which settle every decision	4;5	results/checks/b1_oos_comparison.json
+a-35a	4 Applications	One virtual population shared by the seven trial populations of DFI11565, CL-1003, DFI11566, MONO,	One;seven	results/calibration/s3_c_hierarchical.json
+a-35b	4 Applications	CHOICE I (two strata) and CHOICE II could not fit their 18 Q2W and Q4W outcomes even at $\Gamma=30$ ($Q_{\min}=34$ against $\chi^2_{18}$, $P=0.013$)	18;30;34;18;0.013	results/calibration/s3_c_hierarchical.json
+a-36	4 Applications	Fitted to the 25 Q2W outcomes of 23 trial populations in 20 trials, it was rejected at every $\Gamma_0$ up to 5 when $\Gamma_B$ was 1 or 1.25	25;23;5;1;1.25	results/extensions/c/results.json
+a-36b	4 Applications	of 23 trial populations in 20 trials	23;20	data/trial_summaries_SI_section_C.md
+a-c02	4 Applications	The pair calibrated on the five past problems is $(\hat\Gamma_0,\hat\Gamma_B)=(1.25,2)$	five;1.25;2	results/extensions/c/results.json
+a-c03	4 Applications	Like $\hat\Gamma=5$, it rests on one problem	5;one	results/extensions/c/results.json
+a-39	4 Applications	the bounds were $-58.6\%$ to $-22\%$ and $-61.8\%$ to $-34.5\%$ for the two NIPPON outcomes and $-74.1\%$ to $-38\%$ for MSC14864	two;-58.6;-22;-61.8;-34.5;-74.1;-38	results/extensions/c/results.json
+a-40	4 Applications	All three contained the observed estimates of $-43.8\%$, $-54.2\%$ and $-58.6\%$	three;-43.8;-54.2;-58.6	results/extensions/c/results.json
+a-41	4 Applications	One shared population at $\Gamma=3$, which the data reject, gave bounds less than 5 points wide that contained none of them	One;3;<5;none	results/calibration/s3_d_extended.json
+a-c04	4 Applications	Each end lay within 0.2 points of the bounds from the deviation limit $\Gamma_0\Gamma_B=2.5$ alone	<=0.2;2.5	results/extensions/c/check_upper_cvar.json
+a-47	4 Applications	In CL-1003, adding its 150 mg and then its 200 mg Q4W arm to its Q2W arm narrowed the bounds for 300 mg Q4W at $\Gamma=5$ from 42.1 to 29.2 and then 21.9 points	5;42.1;29.2;21.9	results/checks/b2_design_replay.json
+a-48	4 Applications	Every set of bounds contained the observed $-42.5\%$	-42.5	results/checks/b2_design_replay.json
+a-51	4 Applications	Looking forward from the 150 mg Q2W arm of DFI11565 at $\Gamma=5$, the design rule ranked a 200 mg Q4W arm first of four candidate studies for 300 mg Q4W	5;first;four	results/extensions/a/a_design_b2format.json
+a-52	4 Applications	With 30, 100 and 300 patients, it would narrow the current width of 34.6 points by 40%, 50% and 55%	30;100;300;34.6;40;50;55	results/extensions/a/a_design_b2format.json
+a-53a	4 Applications	the best candidate was a 300 mg arm every 8 weeks, which would narrow the bounds by 52% to 69%	52;69	results/extensions/a/a_design_b2format.json
+a-54	4 Applications	against at most 39% for Q4W arms	<=39	results/checks/b2_design_replay.json
+a-61	4 Applications	Changes to 16 structural parameters that kept the model compatible with the calibration data	16	results/calibration/s3_e_struct_pert.json
+a-63	4 Applications	moved the ends of the bounds for 300 mg Q4W at $\hat\Gamma=5$ by at most 2.2 points	5;<=2.2	results/extensions/e/results.json
+a-79	4 Applications	against as much as 12.5 points for the prediction of the reference population	12.5	results/diagnostics/struct_shift_summary.json
+a-80c	4 Applications	lowering the half-maximal inhibitory concentration by 20% moved the lower end down by 15.8 points	20;15.8	results/extensions/e/results.json
+a-80d	4 Applications	The conclusion that 600 mg Q12W falls short of a 30% reduction then no longer held at $\hat\Gamma=5$	30;5	results/extensions/e/results.json
+a-90	4 Applications	Tolerances equal to the reference residuals, which admit only populations that fit each target at least as closely as the reference population, gave the same bounds to one decimal from $\Gamma=1.25$ to 3	1.25;3	results/checks/b3b_strict.json
+a-91	4 Applications	At each limit checked, tolerances that do not depend on the pool admitted no population on all 136 targets and, without the early efficacy targets, gave bounds that contained those of Figure 5(a)	136	results/extensions/g/results.json
+ad-01	4 Applications	to the EASI score through 51 patient-level parameters	51	code/third_party/AD_QSP_model/mu.csv
+ad-02	4 Applications	Its 136 calibration targets are the mean and second moment of EASI and 12 biomarkers at baseline and the mean EASI and EASI-75 rate at 55 drug-weeks of placebo and nine drugs	136;12;55;nine	data/ad_qsp/reference/tolerance_E.json
+ad-06	4 Applications	drew 100,000 virtual patients from the published distribution	100,000	results/ad_qsp/e1/e1_reproduce.json
+ad-07	4 Applications	The reference population predicts it at 21.7%, against the published 21.6%	21.7;21.6	results/ad_qsp/e1/e1_reproduce.json
+ad-08	4 Applications	absolute residual and 0.25 standard errors	0.25	results/ad_qsp/e2/e2d_bounds_E_one.jsonl
+ad-10	4 Applications	they were 13.8% to 23.9% at $\Gamma=1.1$, 2.6% to 27.2% at 1.25, 0% to 43.8% at 2 and 0% to 65.4% at 3	13.8;23.9;1.1;2.6;27.2;1.25;0;43.8;2;0;65.4;3	results/ad_qsp/e2/e2d_bounds_E_one.jsonl
+ad-11	4 Applications	they were 10.9% to 43.5% at $\Lambda=2$	10.9;43.5;2	results/ad_qsp/e2/e2d_bounds_E_two.jsonl
+ad-12	4 Applications	Three other intervals lie inside the bounds at $\Gamma=1.25$	Three;1.25	results/ad_qsp/e2/e2d_bounds_E_one.jsonl
+ad-13	4 Applications	the published interval of 17.4% to 25.5%	17.4;25.5	results/ad_qsp/e1/e1_reproduce.json
+ad-14	4 Applications	the interval of 18% to 26.5% from resampling the first 30,000 virtual patients	18;26.5;30,000	results/ad_qsp/e4/e4a_comparators.json
+ad-15	4 Applications	the range of 18.1% to 23.3% over 200 random restarts	18.1;23.3;200	results/checks/b4b_restarts_100k.json
+ad-47	4 Applications	the share of dupilumab nonresponders, which is 35.6% in the reference population. With this share held at its reference value, the deviation limit alone bounds the headline quantity, whose reference value is $p_0=21.7\%$	35.6;21.7	results/diagnostics/headline_cap_only.json
+ad-48	4 Applications	by $\max\{0,\ 1-(1-p_0)\Gamma\}$ and $\min\{1,\ p_0\Gamma\}$ under the one-sided limit. Under the two-sided limit, the bounds are $\max\{p_0/\Lambda,\ 1-(1-p_0)\Lambda\}$ and $\min\{p_0\Lambda,\ 1-(1-p_0)/\Lambda\}$	0;1;1;1;1;1;1;1	results/diagnostics/headline_cap_only.json
+ad-49	4 Applications	At every one-sided limit up to 3 and every two-sided limit up to 2, each end of the bounds lay within 0.5 points of these values	3;2;<=0.5	results/diagnostics/headline_cap_only.json
+ad-50	4 Applications	Within the nonresponders, the 136 targets thus barely constrained the weights of the virtual patients who respond to the combination. These patients make up 7.7% of the pool	136;7.7	results/diagnostics/headline_cap_only.json
+ad-18	4 Applications	The absolute standardized differences in the mean log-parameters of the two extreme populations are at most 0.032	<=0.032	results/ad_qsp/e2/e2c_extreme_vpops.json
+ad-19	4 Applications	Both meet every tolerance and fit 116 and 114 of the targets, respectively, more closely than the reference population	116;114	results/ad_qsp/e2/e2c_extreme_vpops.json
+ad-20	4 Applications	Their effective sample sizes are 87.5% and 84.2% of the pool	87.5;84.2	results/ad_qsp/e2/e2c_extreme_vpops.json
+ad-21	4 Applications	At $\Gamma=2$, the lower extreme population gives them zero weight. The upper extreme population doubles their share to 15.5%	2;doubles;15.5	results/ad_qsp/e2/e2c_extreme_vpops.json
+ad-22	4 Applications	Nine past problems come from leaving out one drug at a time	Nine;one	results/checks/b34_ad_checks.md
+ad-25	4 Applications	Under the compatible criterion, $\Gamma^*_k$ ranged from 1.1 to 1.5, which gives $\hat\Gamma=1.5$	1.1;1.5;1.5	results/checks/b34_ad_checks.md
+ad-27b	4 Applications	the GBR830 target lay below the lowest rate attainable at any grid value up to $\Gamma=20$	20	data/ad_qsp/reference/tolerance_E.json
+ad-27c	4 Applications	No limit up to $\Gamma=20$ removes these mismatches	20	data/ad_qsp/reference/tolerance_E.json
+ad-55	4 Applications	already spanned zero at $\Gamma=1.1$	1.1	results/diagnostics/cap_only_bounds.json
+ad-59	4 Applications	Even near-perfect precision narrowed it by at most 4.2%	<=4.2	results/extensions/b/b_design_3worlds.json
+ad-35	4 Applications	By the design rule at $\Gamma=2$, none of 75 candidate studies	75;2	results/extensions/b/b_design_3worlds.json
+ad-39	4 Applications	none of 75 candidate studies of single drugs, biomarker strata or cross-response between drugs narrowed the worst-case width of the bounds on the headline quantity	none	results/extensions/b/b_design_3worlds.json
+ad-41	4 Applications	we report the whole path of the bounds and use $\Gamma=2$ as a reference value	2	results/checks/b4b_restarts_100k.json
+d-08	5 Discussion	The guarantee, 83% with five past problems	five;83	results/calibration/s3_a_real_calib.json
+d-12	5 Discussion	in which it fell short of the nominal level by as much as 3.1 points	3.1	results/calibration/s3_b_inference_sim.json
+d-13	5 Discussion	moved the lower end for 600 mg Q12W by 15.8 points	15.8	results/extensions/e/results.json
+d-15	5 Discussion	such as the GBR830 target in the AD model up to $\Gamma=20$	20	data/ad_qsp/reference/tolerance_E.json
+t2-01	Tables	Inside criterion | 88.7 | 98.2 | 13.1 | 0.5 | 45.2 |	88.7;98.2;13.1;0.5;45.2	results/calibration/s3_a_conformal_sim.json
+t2-02	Tables	Compatible criterion | 40.5 | 50.7 | 5.9 | 2.6 | 1.9 |	40.5;50.7;5.9;2.6;1.9	results/calibration/s3_a_conformal_sim.json
+t2-22	Tables	| Error band | 83.3 | 96.4 | 11.7 | 0.5 | 34.6 |	83.3;96.4;11.7;0.5;34.6	results/diagnostics/sim_band_mcse.json
+t2-03	Tables	Fixed $\Gamma=2$ | 93.5 | 99.8 | 15 | 0 | 59.4 |	2;93.5;99.8;15;0;59.4	results/calibration/s3_a_conformal_sim.json
+t2-04	Tables	Fixed $\Gamma=3$ | 97.7 | 99.8 | 18.2 | 0 | 80.1 |	3;97.7;99.8;18.2;0;80.1	results/calibration/s3_a_conformal_sim.json
+t2-05	Tables	Oracle | 90.2 | 99.6 | 14.7 | 0 | 46.5 |	90.2;99.6;14.7;0;46.5	results/calibration/s3_a_conformal_sim.json
+t2-06	Tables	Arm-holdout rule | 86 | 100 | 10.4 | 0 | 27.5 |	86;100;10.4;0;27.5	results/calibration/s3_a_conformal_sim.json
+t2-07	Tables	One-standard-error rule | 80 | 97.5 | 9.6 | 1.5 | 12 |	80;97.5;9.6;1.5;12	results/calibration/s3_a_conformal_sim.json
+t2-08	Tables	Inside criterion | 88.7 | 96.7 | 14.2 | 1 | 50.7 |	88.7;96.7;14.2;1;50.7	results/calibration/s3_a_conformal_sim.json
+t2-09	Tables	Compatible criterion | 52.4 | 65.7 | 8.6 | 8.1 | 4.5 |	52.4;65.7;8.6;8.1;4.5	results/calibration/s3_a_conformal_sim.json
+t2-23	Tables	| Error band | 83.3 | 92.3 | 14.8 | 1.8 | 56.2 |	83.3;92.3;14.8;1.8;56.2	results/diagnostics/sim_band_mcse.json
+t2-10	Tables	Fixed $\Gamma=2$ | 91.7 | 99.8 | 14.9 | 0 | 56.3 |	2;91.7;99.8;14.9;0;56.3	results/calibration/s3_a_conformal_sim.json
+t2-11	Tables	Fixed $\Gamma=3$ | 96.5 | 100 | 18.1 | 0 | 73.6 |	3;96.5;100;18.1;0;73.6	results/calibration/s3_a_conformal_sim.json
+t2-12	Tables	Oracle | 89.8 | 99.8 | 14.6 | 0 | 42.3 |	89.8;99.8;14.6;0;42.3	results/calibration/s3_a_conformal_sim.json
+t2-13	Tables	Arm-holdout rule | 81.5 | 94.5 | 10.8 | 1.5 | 30 |	81.5;94.5;10.8;1.5;30	results/calibration/s3_a_conformal_sim.json
+t2-14	Tables	One-standard-error rule | 71 | 88.5 | 9.7 | 5.5 | 12 |	71;88.5;9.7;5.5;12	results/calibration/s3_a_conformal_sim.json
+t2-15	Tables	Inside criterion | 87.6 | 94.6 | 16.8 | 0 | 67.9 |	87.6;94.6;16.8;0;67.9	results/calibration/s3_a_conformal_sim.json
+t2-16	Tables	Compatible criterion | 32.2 | 39.8 | 7.3 | 0 | 5.9 |	32.2;39.8;7.3;0;5.9	results/calibration/s3_a_conformal_sim.json
+t2-24	Tables	| Error band | 83.3 | 94.8 | 16 | 0 | 62.3 |	83.3;94.8;16;0;62.3	results/diagnostics/sim_band_mcse.json
+t2-17	Tables	Fixed $\Gamma=2$ | 84.6 | 96.2 | 15.6 | 0 | 63.6 |	2;84.6;96.2;15.6;0;63.6	results/calibration/s3_a_conformal_sim.json
+t2-18	Tables	Fixed $\Gamma=3$ | 91.6 | 99 | 18.8 | 0 | 87.3 |	3;91.6;99;18.8;0;87.3	results/calibration/s3_a_conformal_sim.json
+t2-19	Tables	Oracle | 89.5 | 99.5 | 17.7 | 0 | 71.2 |	89.5;99.5;17.7;0;71.2	results/calibration/s3_a_conformal_sim.json
+t2-20	Tables	Arm-holdout rule | 71.5 | 83 | 10.5 | 0 | 19 |	71.5;83;10.5;0;19	results/calibration/s3_a_conformal_sim.json
+t2-21	Tables	One-standard-error rule | 62 | 77 | 10.1 | 0 | 6.5 |	62;77;10.1;0;6.5	results/calibration/s3_a_conformal_sim.json
+t2-n1	Tables	Each setting has 1,200 new problems (200 replicates of six trials, $K=5$)	1,200;200;six;5	results/calibration/s3_a_conformal_sim.md
+t2-n6	Tables	Limits come from the grid 1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 7, 10 and 20	1;1.25;1.5;2;2.5;3;4;5;7;10;20	code/calibration/s3_a_conformal_sim.py
+t2-n2	Tables	were evaluated on the first trial of each replicate, 200 new problems per setting	200	results/calibration/s3_a_partial.jsonl
+t2-n4	Tables	A method that reached no grid value used the bounds at $\Gamma=20$	20	code/calibration/s3_a_conformal_sim.py
+t2-n3	Tables	The decision is whether 300 mg Q4W lowers mean LDL-C by at least 50%	50	code/calibration/s3_a_conformal_sim.py
+t2-n5	Tables	Monte Carlo standard errors, with replicates as clusters, are at most 3 points for the percentages over 1,200 new problems and at most 3.5 points for the two within-trial rules. For median widths they are at most 0.5 points, except for the compatible criterion (at most 3.2 points)	<=3;1,200;<=3.5;<=0.5;<=3.2	results/diagnostics/sim_band_mcse.json
+t3-h0	Tables	*All six trials: 12 outcomes, 24 decisions*	six;12;24	results/checks/b1_oos_comparison.json
+t3-11	Tables	| Calibrated bounds | 11 | 30.1 | 4 | 0 |	11;30.1;4;0	results/extensions/c/results.json
+t3-12	Tables	| Band, single calibrated population | 9 | 28.5 | 4 | 1 |	9;28.5;4;1	results/checks/b1_oos_comparison.json
+t3-13	Tables	| Band, published population model | 9 | 29.5 | 4 | 0 |	9;29.5;4;0	results/checks/b1_oos_comparison.json
+t3-14	Tables	| Point prediction, single calibrated population | – | – | 24 | 4 |	24;4	results/checks/b1_oos_comparison.json
+t3-15	Tables	| Point prediction, published population model | – | – | 24 | 5 |	24;5	results/checks/b1_oos_comparison.json
+t3-h1	Tables	*Four trials never used by the original model: 7 outcomes, 14 decisions*	Four;7;14	results/checks/b1_oos_comparison.json
+t3-h2	Tables	*Two trials used to build the original model: 5 outcomes, 10 decisions*	Two;5;10	results/checks/b1_oos_comparison.json
+t3-01	Tables	| Calibrated bounds | 7 | 26.9 | 3 | 0 |	7;26.9;3;0	results/extensions/c/results.json
+t3-c01	Tables	The bounds for MSC14864 come from the two-level model at the calibrated pair $(\hat\Gamma_0,\hat\Gamma_B)=(1.25,2)$	1.25;2	results/extensions/c/results.json
+t3-02	Tables	| Band, single calibrated population | 7 | 33.2 | 1 | 0 |	7;33.2;1;0	results/checks/b1_oos_comparison.json
+t3-03	Tables	| Band, published population model | 7 | 33.2 | 2 | 0 |	7;33.2;2;0	results/checks/b1_oos_comparison.json
+t3-04	Tables	| Point prediction, single calibrated population | – | – | 14 | 0 |	14;0	results/checks/b1_oos_comparison.json
+t3-05	Tables	| Point prediction, published population model | – | – | 14 | 1 |	14;1	results/checks/b1_oos_comparison.json
+t3-06	Tables	| Calibrated bounds | 4 | 34.5 | 1 | 0 |	4;34.5;1;0	results/checks/b1_oos_comparison.json
+t3-07	Tables	| Band, single calibrated population | 2 | 21.9 | 3 | 1 |	2;21.9;3;1	results/checks/b1_oos_comparison.json
+t3-08	Tables	| Band, published population model | 2 | 24.2 | 2 | 0 |	2;24.2;2;0	results/checks/b1_oos_comparison.json
+t3-09	Tables	| Point prediction, single calibrated population | – | – | 10 | 4 |	10;4	results/checks/b1_oos_comparison.json
+t3-10	Tables	| Point prediction, published population model | – | – | 10 | 4 |	10;4	results/checks/b1_oos_comparison.json
+t3-n1	Tables	Each outcome supports two decisions, a reduction in LDL-C of at least 40% and of at least 50%	two;40;50	code/checks/b1_oos_comparison.py
+t3-n1b	Tables	The thresholds for the percent change are thus −40% and −50%	−40;−50	code/checks/b1_oos_comparison.py
+f1-a	Figure captions	the response to a dosing interval of 2 time units is observed and the response to an interval of 4 is predicted	2;4	code/figures/make_figures.py
+f1-a2	Figure captions	Both populations fit the response observed at the interval of 2	2	code/figures/make_figures.py
+f1-b	Figure captions	the two extreme populations at $\Gamma=2$, which predict responses of 31% and 47%	two;2;31;47	figures/figure_numbers.json
+f1-c	Figure captions	The outcome observed later lies inside the bounds from $\Gamma^*_k=1.5$	1.5	figures/figure_numbers.json
+f1-d	Figure captions	(c) Limits $\Gamma^*_k$ needed by five past problems. A new problem uses the largest, $\hat\Gamma=2$. Its bounds of 20.3% to 33.7% contained its observed outcome of 25.3%	five;2;20.3;33.7;25.3	figures/figure_numbers.json
+f2-a	Figure captions	with the bounds fitted to the trial's three Q2W arms	three	results/calibration/s3_a_real_calib.json
+f2-b	Figure captions	The bounds intersect the 95% CI of the observed estimate from $\Gamma=1.25$ and contain the estimate from $\Gamma=5$	1.25;5	results/calibration/s3_a_real_calib.json
+f2-c	Figure captions	The largest values, 5 and 2, give $\hat\Gamma$ under the two criteria. The bottom row shows NIPPON, a new problem whose limit was set from the five past problems before its Q4W outcomes were examined	5;2;five	results/calibration/s3_a_real_calib.json
+f3-a	Figure captions	The upper rows come from the four trials that the original model never used. The lower rows come from the two trials used to build it	four;two	results/checks/b1_oos_comparison.json
+f3-d	Figure captions	whose bounds come from the two-level model at the calibrated pair $(\hat\Gamma_0,\hat\Gamma_B)=(1.25,2)$	1.25;2	results/extensions/c/results.json
+f3-b	Figure captions	except for averages over weeks 9 to 12 in CHOICE II and over weeks 10 and 12 in NIPPON	9;12;10;12	results/checks/b1_oos_comparison.json
+f3-c	Figure captions	The decision thresholds are reductions in LDL-C of 40% and 50%	40;50	code/checks/b1_oos_comparison.py
+f4-b	Figure captions	from the two-level model at the calibrated pair $(\hat\Gamma_0,\hat\Gamma_B)=(1.25,2)$ and from one shared population at $\Gamma=3$	1.25;2;one;3	results/extensions/c/results.json
+f4-c	Figure captions	(b) Bounds for 300 mg Q4W in CL-1003 at $\Gamma=5$ as the trial's 150 mg and then 200 mg Q4W arms are added to its Q2W arm	5	results/checks/b2_design_replay.json
+f6-a	Figure captions	in the lower and upper extreme populations at $\Gamma=2$	2	results/ad_qsp/e2/e2c_extreme_vpops.json
+f6-d	Figure captions	which attain the bounds of 0% and 43.8%	0;43.8	figures/figure_numbers.json
+f6-b	Figure captions	(b) Standardized difference in the mean of each of the 51 log-parameters from the reference population in the lower and upper extreme populations at $\Gamma=2$, which attain the bounds of 0% and 43.8%. Differences are in reference standard deviations (SDs). Dashed lines mark differences of $\pm0.1$	51;0.1	code/figures/make_figures.py
+f6-b2	Figure captions	An absolute difference above 0.1 is a common sign of imbalance	0.1	code/figures/make_figures.py
+f6-c	Figure captions	(c) Absolute residual of each of the 136 calibration targets in the two extreme populations against that in the reference population, in standard errors, on log scales. The tolerance of each target is the larger of its absolute reference residual and 0.25 standard errors	136;two;0.25	results/ad_qsp/e2/e2c_extreme_vpops.json
+f6-e	Figure captions	One reference residual below 0.003 is plotted at 0.003	One;0.003;0.003	figures/figure_numbers.json
+f6-f	Figure captions	improvement of more than 75% in the Eczema Area and Severity Index; IL, interleukin; QSP	75	code/ad_qsp/vpop.py
+d-d01	3 Simulation study	the error band contained the true mean in 98.5%	98.5	results/extensions/d/results.json
+d-d02	3 Simulation study	with a 20% lower Hill coefficient of inhibition	20	results/extensions/d/results.json
+d-d03	3 Simulation study	It did so in only 93.2% when the true outcomes came from a model	93.2	results/extensions/d/results.json
+d-d04	3 Simulation study	and in 92.7% with 100 patients per arm	92.7;100	results/extensions/d/results.json
+d-d06	3 Simulation study	reports four further versions of S1. In all of them, the bounds contained the true mean in 96.5% to 99.9% of new problems	four;96.5;99.9	results/extensions/d/results.json
+d-d07	3 Simulation study	With $K$ from 2 to 20 past problems, the median width of the bounds grew from 10.3 to 18.7 percentage points	2;20;10.3;18.7	results/extensions/d/results.json

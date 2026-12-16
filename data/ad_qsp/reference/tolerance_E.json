@@ -1,0 +1,1226 @@
+{
+ "baseline mean:EASI": {
+  "m": 29.3,
+  "se": 0.6212881522810442,
+  "pub": 29.847610214097603,
+  "half": 0.8814110040358327,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:EASI": {
+  "m": 1064.613449,
+  "se": 47.68610757781154,
+  "pub": 1088.9486930665792,
+  "half": 0.51032146054006,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:Th1": {
+  "m": 3.1,
+  "se": 0.47136312965695565,
+  "pub": 3.0304419917863608,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:Th1": {
+  "m": 14.053664000000003,
+  "se": 4.6974508978023355,
+  "pub": 15.531134980928789,
+  "half": 0.3145261149233105,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:Th2": {
+  "m": 8.7,
+  "se": 0.6225213249359414,
+  "pub": 7.868502022730708,
+  "half": 1.3356939657526652,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:Th2": {
+  "m": 83.44065599999999,
+  "se": 12.240357071673788,
+  "pub": 99.7011267434348,
+  "half": 1.3284310782946218,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:Th17": {
+  "m": 2.0,
+  "se": 0.339882332579968,
+  "pub": 1.9311749771668016,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:Th17": {
+  "m": 6.3104,
+  "se": 2.3980353673135015,
+  "pub": 5.719033892258989,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:Th22": {
+  "m": 21.0,
+  "se": 4.085296194892115,
+  "pub": 20.07697051064074,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:Th22": {
+  "m": 774.7928999999999,
+  "se": 344.7929910896936,
+  "pub": 768.3077084159855,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:IL4": {
+  "m": 38.0,
+  "se": 4.503440906684577,
+  "pub": 38.41297767062664,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:IL4": {
+  "m": 1849.6196,
+  "se": 466.7899456446244,
+  "pub": 1917.7331749926802,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:IL13": {
+  "m": 40.5,
+  "se": 5.071402172969523,
+  "pub": 39.76947412835598,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:IL13": {
+  "m": 2154.6324,
+  "se": 578.1244234462933,
+  "pub": 2193.55671978931,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:IL17": {
+  "m": 5.4,
+  "se": 0.9780561333584081,
+  "pub": 5.420008142204136,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:IL17": {
+  "m": 48.29187600000001,
+  "se": 19.764918594868224,
+  "pub": 56.646909456868066,
+  "half": 0.42272035762582716,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:IL22": {
+  "m": 3.0,
+  "se": 0.8318172876299217,
+  "pub": 2.9922578255634753,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:IL22": {
+  "m": 22.838400000000004,
+  "se": 15.441526666330063,
+  "pub": 21.091090660474553,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:IL31": {
+  "m": 2.0,
+  "se": 0.21913466179497937,
+  "pub": 1.6545389385905862,
+  "half": 1.5764784018177116,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:IL31": {
+  "m": 4.9604,
+  "se": 1.1480802751055343,
+  "pub": 4.0330524814306825,
+  "half": 0.8077375238278294,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:IFNg": {
+  "m": 1.5,
+  "se": 0.20795432190748042,
+  "pub": 1.5913587938387692,
+  "half": 0.4393214480986601,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:IFNg": {
+  "m": 3.1149,
+  "se": 0.93715072536791,
+  "pub": 4.363397797712044,
+  "half": 1.3322273183130753,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:TSLP": {
+  "m": 4.4,
+  "se": 0.7477411316759297,
+  "pub": 4.231113779804111,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:TSLP": {
+  "m": 30.542336000000002,
+  "se": 11.606491177797349,
+  "pub": 26.657545995378868,
+  "half": 0.3347083924944128,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "baseline mean:OX40L": {
+  "m": 9.7,
+  "se": 1.8870177662120724,
+  "pub": 9.249675017095804,
+  "half": 0.25,
+  "group": "baseline",
+  "kind": "mean",
+  "week": null
+ },
+ "baseline second moment:OX40L": {
+  "m": 165.30672099999998,
+  "se": 73.56365653430672,
+  "pub": 130.48438952010602,
+  "half": 0.4733632491970328,
+  "group": "baseline",
+  "kind": "m2",
+  "week": null
+ },
+ "meanEASI:placebo@1": {
+  "m": 23.44,
+  "se": 0.4675563056742095,
+  "pub": 19.561759247226714,
+  "half": 8.294703131382047,
+  "group": "placebo",
+  "kind": "a",
+  "week": 1.0
+ },
+ "EASI75:placebo@1": {
+  "m": 4.9497,
+  "se": 0.6936748330258664,
+  "pub": 8.917,
+  "half": 5.719250304489659,
+  "group": "placebo",
+  "kind": "b",
+  "week": 1.0
+ },
+ "meanEASI:placebo@2": {
+  "m": 20.920200000000005,
+  "se": 0.47607925262034323,
+  "pub": 18.364419736540317,
+  "half": 5.368392445990152,
+  "group": "placebo",
+  "kind": "a",
+  "week": 2.0
+ },
+ "EASI75:placebo@2": {
+  "m": 9.457303999999999,
+  "se": 0.9969716990538914,
+  "pub": 12.879,
+  "half": 3.4320893995758657,
+  "group": "placebo",
+  "kind": "b",
+  "week": 2.0
+ },
+ "meanEASI:placebo@4": {
+  "m": 18.1074,
+  "se": 0.4854141943878018,
+  "pub": 17.24134215509057,
+  "half": 1.784162587172978,
+  "group": "placebo",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:placebo@4": {
+  "m": 16.306136000000002,
+  "se": 1.347330879617146,
+  "pub": 17.179,
+  "half": 0.6478468008155703,
+  "group": "placebo",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:placebo@6": {
+  "m": 16.8475,
+  "se": 0.4897199337998004,
+  "pub": 16.635491150612832,
+  "half": 0.4329185617219286,
+  "group": "placebo",
+  "kind": "a",
+  "week": 6.0
+ },
+ "EASI75:placebo@6": {
+  "m": 19.99545,
+  "se": 1.5087719598671667,
+  "pub": 19.673,
+  "half": 0.25,
+  "group": "placebo",
+  "kind": "b",
+  "week": 6.0
+ },
+ "meanEASI:placebo@8": {
+  "m": 16.5838,
+  "se": 0.49173349357712787,
+  "pub": 16.25397535173893,
+  "half": 0.6707386268560886,
+  "group": "placebo",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:placebo@8": {
+  "m": 20.816304,
+  "se": 1.5463927496649732,
+  "pub": 21.116,
+  "half": 0.25,
+  "group": "placebo",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:placebo@12": {
+  "m": 16.4373,
+  "se": 0.4930120802322675,
+  "pub": 15.823791480491161,
+  "half": 1.2444086952591573,
+  "group": "placebo",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:placebo@12": {
+  "m": 21.279614,
+  "se": 1.5679130259454999,
+  "pub": 22.698,
+  "half": 0.904633086484291,
+  "group": "placebo",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:placebo@16": {
+  "m": 16.9354,
+  "se": 0.4930628310682843,
+  "pub": 15.609606070750951,
+  "half": 2.6888944891192597,
+  "group": "placebo",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:placebo@16": {
+  "m": 19.725576,
+  "se": 1.5085703260732906,
+  "pub": 23.46,
+  "half": 2.4754722636766036,
+  "group": "placebo",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:placebo@20": {
+  "m": 16.8475,
+  "se": 0.49284148780789183,
+  "pub": 15.49345963998437,
+  "half": 2.7474155352429097,
+  "group": "placebo",
+  "kind": "a",
+  "week": 20.0
+ },
+ "EASI75:placebo@20": {
+  "m": 19.99545,
+  "se": 1.5183891161917542,
+  "pub": 23.798,
+  "half": 2.504331702229997,
+  "group": "placebo",
+  "kind": "b",
+  "week": 20.0
+ },
+ "meanEASI:placebo@24": {
+  "m": 16.2029,
+  "se": 0.4926029995930515,
+  "pub": 15.425935658117533,
+  "half": 1.5772627095741023,
+  "group": "placebo",
+  "kind": "a",
+  "week": 24.0
+ },
+ "EASI75:placebo@24": {
+  "m": 22.031726,
+  "se": 1.5945878532219306,
+  "pub": 23.972,
+  "half": 1.2167871441385927,
+  "group": "placebo",
+  "kind": "b",
+  "week": 24.0
+ },
+ "meanEASI:dupilumab@1": {
+  "m": 20.861600000000003,
+  "se": 0.37962028477278154,
+  "pub": 11.739029941542745,
+  "half": 24.030776079095705,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 1.0
+ },
+ "EASI75:dupilumab@1": {
+  "m": 9.580436,
+  "se": 0.8003639410086624,
+  "pub": 36.799,
+  "half": 34.00773398873727,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 1.0
+ },
+ "meanEASI:dupilumab@2": {
+  "m": 15.939200000000001,
+  "se": 0.35777474891223415,
+  "pub": 9.677918004263043,
+  "half": 17.50062578416599,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 2.0
+ },
+ "EASI75:dupilumab@2": {
+  "m": 22.893764000000004,
+  "se": 1.1809985721943161,
+  "pub": 48.921,
+  "half": 22.03832977684379,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 2.0
+ },
+ "meanEASI:dupilumab@4": {
+  "m": 11.632100000000001,
+  "se": 0.3372091505086201,
+  "pub": 8.273762629774213,
+  "half": 9.959211857567723,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:dupilumab@4": {
+  "m": 39.35864599999999,
+  "se": 1.465006880711409,
+  "pub": 57.33,
+  "half": 12.267078221006782,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:dupilumab@6": {
+  "m": 9.493200000000002,
+  "se": 0.3270552513139512,
+  "pub": 7.723021954642534,
+  "half": 5.412474003232607,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 6.0
+ },
+ "EASI75:dupilumab@6": {
+  "m": 49.20532399999999,
+  "se": 1.5903815050071375,
+  "pub": 60.521,
+  "half": 7.115070166732872,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 6.0
+ },
+ "meanEASI:dupilumab@8": {
+  "m": 7.9989,
+  "se": 0.32149010400012534,
+  "pub": 7.436797907323838,
+  "half": 1.7484273564947523,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:dupilumab@8": {
+  "m": 56.742205999999996,
+  "se": 1.6797144730704159,
+  "pub": 62.162,
+  "half": 3.2266162415645256,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:dupilumab@12": {
+  "m": 7.295700000000002,
+  "se": 0.3164589034586393,
+  "pub": 7.180532101406455,
+  "half": 0.3639268711824977,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:dupilumab@12": {
+  "m": 60.47617399999999,
+  "se": 1.7073443870626204,
+  "pub": 63.626,
+  "half": 1.844868571254733,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:dupilumab@16": {
+  "m": 6.739,
+  "se": 0.31464772785084444,
+  "pub": 7.086913176486492,
+  "half": 1.1057228312527874,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:dupilumab@16": {
+  "m": 63.5172,
+  "se": 1.7400126738454715,
+  "pub": 64.104,
+  "half": 0.3372389229229888,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:dupilumab@20": {
+  "m": 6.446000000000001,
+  "se": 0.3139251790354994,
+  "pub": 7.048387932600379,
+  "half": 1.9188901458976602,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 20.0
+ },
+ "EASI75:dupilumab@20": {
+  "m": 65.14789999999999,
+  "se": 1.758302427696785,
+  "pub": 64.292,
+  "half": 0.48677632841646123,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 20.0
+ },
+ "meanEASI:dupilumab@24": {
+  "m": 5.86,
+  "se": 0.3136093891177174,
+  "pub": 7.030811946950555,
+  "half": 3.7333446879394137,
+  "group": "dupilumab",
+  "kind": "a",
+  "week": 24.0
+ },
+ "EASI75:dupilumab@24": {
+  "m": 68.4717,
+  "se": 1.8010597920422629,
+  "pub": 64.385,
+  "half": 2.2690529309779275,
+  "group": "dupilumab",
+  "kind": "b",
+  "week": 24.0
+ },
+ "meanEASI:lebrikizumab@4": {
+  "m": 10.6652,
+  "se": 1.0632837922088656,
+  "pub": 8.364738596328497,
+  "half": 2.1635441267213578,
+  "group": "lebrikizumab",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:lebrikizumab@4": {
+  "m": 43.672604,
+  "se": 4.868533344544607,
+  "pub": 56.698,
+  "half": 2.675425036288494,
+  "group": "lebrikizumab",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:lebrikizumab@8": {
+  "m": 7.0906,
+  "se": 1.0144541555311708,
+  "pub": 7.520305082466006,
+  "half": 0.4235825543452095,
+  "group": "lebrikizumab",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:lebrikizumab@8": {
+  "m": 61.58781599999999,
+  "se": 5.523547073327978,
+  "pub": 61.492,
+  "half": 0.25,
+  "group": "lebrikizumab",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:lebrikizumab@12": {
+  "m": 5.010299999999998,
+  "se": 0.9986958590348869,
+  "pub": 7.26078753459692,
+  "half": 2.2534263201729234,
+  "group": "lebrikizumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:lebrikizumab@12": {
+  "m": 73.43899400000001,
+  "se": 5.941115550221803,
+  "pub": 62.999,
+  "half": 1.7572447315235677,
+  "group": "lebrikizumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:lebrikizumab@16": {
+  "m": 7.4715,
+  "se": 0.9929838892950775,
+  "pub": 7.165604805380106,
+  "half": 0.30805655350264544,
+  "group": "lebrikizumab",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:lebrikizumab@16": {
+  "m": 59.53145,
+  "se": 5.3150055753633785,
+  "pub": 63.505,
+  "half": 0.7476097519856952,
+  "group": "lebrikizumab",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:tralokinumab@2": {
+  "m": 18.6055,
+  "se": 0.9129665184519332,
+  "pub": 15.742883764479757,
+  "half": 3.1355106432317172,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 2.0
+ },
+ "EASI75:tralokinumab@2": {
+  "m": 14.95365,
+  "se": 2.423879367589621,
+  "pub": 21.31,
+  "half": 2.6223871059725825,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 2.0
+ },
+ "meanEASI:tralokinumab@4": {
+  "m": 15.2946,
+  "se": 0.9030238373354668,
+  "pub": 14.168779036543965,
+  "half": 1.2467234162699092,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:tralokinumab@4": {
+  "m": 25.071895999999995,
+  "se": 3.121873603380845,
+  "pub": 28.127,
+  "half": 0.9786123296892824,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:tralokinumab@6": {
+  "m": 13.419400000000001,
+  "se": 0.8935134487432567,
+  "pub": 13.367286801561713,
+  "half": 0.25,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 6.0
+ },
+ "EASI75:tralokinumab@6": {
+  "m": 31.980696000000002,
+  "se": 3.4949488841866776,
+  "pub": 31.553,
+  "half": 0.25,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 6.0
+ },
+ "meanEASI:tralokinumab@8": {
+  "m": 13.302200000000001,
+  "se": 0.8859035910283208,
+  "pub": 12.886793686482907,
+  "half": 0.4689069078441225,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:tralokinumab@8": {
+  "m": 32.44078400000001,
+  "se": 3.4903392061818193,
+  "pub": 33.571,
+  "half": 0.32381265350893085,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:tralokinumab@10": {
+  "m": 12.2767,
+  "se": 0.8801641153968824,
+  "pub": 12.580313589565158,
+  "half": 0.34495111110983306,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 10.0
+ },
+ "EASI75:tralokinumab@10": {
+  "m": 36.608514,
+  "se": 3.686415696698792,
+  "pub": 34.819,
+  "half": 0.48543467346954866,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 10.0
+ },
+ "meanEASI:tralokinumab@12": {
+  "m": 12.5111,
+  "se": 0.8758952151667763,
+  "pub": 12.377738957194685,
+  "half": 0.25,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:tralokinumab@12": {
+  "m": 35.633426,
+  "se": 3.618792470197915,
+  "pub": 35.639,
+  "half": 0.25,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:tralokinumab@14": {
+  "m": 11.983699999999999,
+  "se": 0.8727174050240473,
+  "pub": 12.240067302288413,
+  "half": 0.2937575219796949,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 14.0
+ },
+ "EASI75:tralokinumab@14": {
+  "m": 37.846094,
+  "se": 3.7171804338631755,
+  "pub": 36.155,
+  "half": 0.45493998208811365,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 14.0
+ },
+ "meanEASI:tralokinumab@16": {
+  "m": 11.8665,
+  "se": 0.8703358423641206,
+  "pub": 12.144179332370163,
+  "half": 0.3190484854856642,
+  "group": "tralokinumab",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:tralokinumab@16": {
+  "m": 38.34695,
+  "se": 3.731750575979675,
+  "pub": 36.527,
+  "half": 0.48769336614149716,
+  "group": "tralokinumab",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:secukinumab@4": {
+  "m": 17.5214,
+  "se": 2.627372924116774,
+  "pub": 16.982413512898685,
+  "half": 0.25,
+  "group": "secukinumab",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:secukinumab@4": {
+  "m": 17.974256000000004,
+  "se": 7.665651938260975,
+  "pub": 17.571,
+  "half": 0.25,
+  "group": "secukinumab",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:secukinumab@8": {
+  "m": 18.3125,
+  "se": 2.666229396774811,
+  "pub": 16.05998706205964,
+  "half": 0.8448308838935984,
+  "group": "secukinumab",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:secukinumab@8": {
+  "m": 15.74195,
+  "se": 7.267977539945534,
+  "pub": 21.433,
+  "half": 0.7830307631966966,
+  "group": "secukinumab",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:secukinumab@12": {
+  "m": 14.913699999999999,
+  "se": 2.676223379250548,
+  "pub": 15.658097908204795,
+  "half": 0.27815238218764005,
+  "group": "secukinumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:secukinumab@12": {
+  "m": 26.406294,
+  "se": 9.499040238747387,
+  "pub": 22.993,
+  "half": 0.3593304075160021,
+  "group": "secukinumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:secukinumab@16": {
+  "m": 15.529000000000002,
+  "se": 2.6783309431548408,
+  "pub": 15.457681516786813,
+  "half": 0.25,
+  "group": "secukinumab",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:secukinumab@16": {
+  "m": 24.2682,
+  "se": 9.107239312850401,
+  "pub": 23.735,
+  "half": 0.25,
+  "group": "secukinumab",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:fezakinumab@12": {
+  "m": 12.4818,
+  "se": 2.0006772893943148,
+  "pub": 12.228401367809772,
+  "half": 0.25,
+  "group": "fezakinumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:fezakinumab@12": {
+  "m": 35.754583999999994,
+  "se": 8.28007267803868,
+  "pub": 34.373,
+  "half": 0.25,
+  "group": "fezakinumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:fezakinumab@20": {
+  "m": 12.569700000000001,
+  "se": 1.9948687476791083,
+  "pub": 12.014984707634449,
+  "half": 0.27807107260110464,
+  "group": "fezakinumab",
+  "kind": "a",
+  "week": 20.0
+ },
+ "EASI75:fezakinumab@20": {
+  "m": 35.39173400000001,
+  "se": 8.213548668345128,
+  "pub": 35.225,
+  "half": 0.25,
+  "group": "fezakinumab",
+  "kind": "b",
+  "week": 20.0
+ },
+ "meanEASI:nemolizumab@1": {
+  "m": 19.7482,
+  "se": 1.1718578646545033,
+  "pub": 17.858845220677853,
+  "half": 1.6122729866042094,
+  "group": "nemolizumab",
+  "kind": "a",
+  "week": 1.0
+ },
+ "EASI75:nemolizumab@1": {
+  "m": 12.078023999999997,
+  "se": 2.7867819895357164,
+  "pub": 12.994,
+  "half": 0.32868591925721674,
+  "group": "nemolizumab",
+  "kind": "b",
+  "week": 1.0
+ },
+ "meanEASI:nemolizumab@2": {
+  "m": 16.701,
+  "se": 1.1809345401650289,
+  "pub": 16.422352154017688,
+  "half": 0.25,
+  "group": "nemolizumab",
+  "kind": "a",
+  "week": 2.0
+ },
+ "EASI75:nemolizumab@2": {
+  "m": 20.449399999999997,
+  "se": 3.6802434424050783,
+  "pub": 18.626,
+  "half": 0.49545635459603854,
+  "group": "nemolizumab",
+  "kind": "b",
+  "week": 2.0
+ },
+ "meanEASI:nemolizumab@4": {
+  "m": 14.562100000000001,
+  "se": 1.190033968315488,
+  "pub": 15.143336367340089,
+  "half": 0.4884199802824428,
+  "group": "nemolizumab",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:nemolizumab@4": {
+  "m": 27.669245999999998,
+  "se": 4.325306396648108,
+  "pub": 24.402,
+  "half": 0.7553790877177964,
+  "group": "nemolizumab",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:nemolizumab@8": {
+  "m": 14.5328,
+  "se": 1.1916093528881526,
+  "pub": 14.142668169759512,
+  "half": 0.32739910046435067,
+  "group": "nemolizumab",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:nemolizumab@8": {
+  "m": 27.775844,
+  "se": 4.3394915075724105,
+  "pub": 28.824,
+  "half": 0.25,
+  "group": "nemolizumab",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:nemolizumab@12": {
+  "m": 13.5952,
+  "se": 1.1894263600110933,
+  "pub": 13.74376550314784,
+  "half": 0.25,
+  "group": "nemolizumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:nemolizumab@12": {
+  "m": 31.296804,
+  "se": 4.601740386284556,
+  "pub": 30.56,
+  "half": 0.25,
+  "group": "nemolizumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:nemolizumab@16": {
+  "m": 13.2436,
+  "se": 1.1874193476264039,
+  "pub": 13.55400620636344,
+  "half": 0.2614124546512791,
+  "group": "nemolizumab",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:nemolizumab@16": {
+  "m": 32.67207599999999,
+  "se": 4.695129047778478,
+  "pub": 31.289,
+  "half": 0.2945767807286143,
+  "group": "nemolizumab",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:tezepelumab@12": {
+  "m": 14.562100000000001,
+  "se": 1.527753899767436,
+  "pub": 14.449205509334803,
+  "half": 0.25,
+  "group": "tezepelumab",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:tezepelumab@12": {
+  "m": 27.669245999999998,
+  "se": 5.552785795284413,
+  "pub": 26.676,
+  "half": 0.25,
+  "group": "tezepelumab",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:tezepelumab@16": {
+  "m": 14.591399999999998,
+  "se": 1.5221570107692204,
+  "pub": 14.216679295874835,
+  "half": 0.25,
+  "group": "tezepelumab",
+  "kind": "a",
+  "week": 16.0
+ },
+ "EASI75:tezepelumab@16": {
+  "m": 27.562856000000004,
+  "se": 5.521637544253152,
+  "pub": 27.395,
+  "half": 0.25,
+  "group": "tezepelumab",
+  "kind": "b",
+  "week": 16.0
+ },
+ "meanEASI:GBR830@1": {
+  "m": 21.682000000000002,
+  "se": 2.2340712504547295,
+  "pub": 18.914542707220317,
+  "half": 1.2387506854207935,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 1.0
+ },
+ "EASI75:GBR830@1": {
+  "m": 7.9323,
+  "se": 4.266084862216455,
+  "pub": 10.183,
+  "half": 0.5275797534957247,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 1.0
+ },
+ "meanEASI:GBR830@2": {
+  "m": 16.788899999999998,
+  "se": 2.2333007834631537,
+  "pub": 16.995478851317166,
+  "half": 0.25,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 2.0
+ },
+ "EASI75:GBR830@2": {
+  "m": 20.176406000000004,
+  "se": 6.912256479492819,
+  "pub": 16.152,
+  "half": 0.5822130605164249,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 2.0
+ },
+ "meanEASI:GBR830@3": {
+  "m": 14.7672,
+  "se": 2.2211575597295248,
+  "pub": 15.76887332877159,
+  "half": 0.4509690563750758,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 3.0
+ },
+ "EASI75:GBR830@3": {
+  "m": 26.928884000000004,
+  "se": 7.962660333067228,
+  "pub": 20.725,
+  "half": 0.7791220195889302,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 3.0
+ },
+ "meanEASI:GBR830@4": {
+  "m": 15.2653,
+  "se": 2.207256259529665,
+  "pub": 14.916545759803057,
+  "half": 0.25,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 4.0
+ },
+ "EASI75:GBR830@4": {
+  "m": 25.173294,
+  "se": 7.646447947262116,
+  "pub": 24.022,
+  "half": 0.25,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 4.0
+ },
+ "meanEASI:GBR830@5": {
+  "m": 14.064,
+  "se": 2.194564684625262,
+  "pub": 14.312968874920607,
+  "half": 0.25,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 5.0
+ },
+ "EASI75:GBR830@5": {
+  "m": 29.5097,
+  "se": 8.241227039225855,
+  "pub": 26.357,
+  "half": 0.3825522564775925,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 5.0
+ },
+ "meanEASI:GBR830@6": {
+  "m": 12.716199999999999,
+  "se": 2.1838470574562576,
+  "pub": 13.881961980937719,
+  "half": 0.5338111828653415,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 6.0
+ },
+ "EASI75:GBR830@6": {
+  "m": 34.791143999999996,
+  "se": 8.914120832001824,
+  "pub": 28.166,
+  "half": 0.743219003293699,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 6.0
+ },
+ "meanEASI:GBR830@7": {
+  "m": 12.950600000000001,
+  "se": 2.175025484453872,
+  "pub": 13.572238397740126,
+  "half": 0.28580740877903404,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 7.0
+ },
+ "EASI75:GBR830@7": {
+  "m": 33.841016,
+  "se": 8.754588924354366,
+  "pub": 29.379,
+  "half": 0.5096773861748246,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 7.0
+ },
+ "meanEASI:GBR830@8": {
+  "m": 10.8996,
+  "se": 2.1678119551433084,
+  "pub": 13.348263542032242,
+  "half": 1.1295553270764982,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 8.0
+ },
+ "EASI75:GBR830@8": {
+  "m": 42.605996,
+  "se": 9.80280126910435,
+  "pub": 30.246,
+  "half": 1.2608636715869372,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 8.0
+ },
+ "meanEASI:GBR830@10": {
+  "m": 10.8703,
+  "se": 2.157122027744787,
+  "pub": 13.065658218487501,
+  "half": 1.0177255575952227,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 10.0
+ },
+ "EASI75:GBR830@10": {
+  "m": 42.73859399999999,
+  "se": 9.769774994054222,
+  "pub": 31.31,
+  "half": 1.1697909119662746,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 10.0
+ },
+ "meanEASI:GBR830@12": {
+  "m": 15.529000000000002,
+  "se": 2.15001769536224,
+  "pub": 12.911706748887301,
+  "half": 1.2173356790311127,
+  "group": "GBR830",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:GBR830@12": {
+  "m": 24.2682,
+  "se": 7.310793958666892,
+  "pub": 31.847,
+  "half": 1.036658951524053,
+  "group": "GBR830",
+  "kind": "b",
+  "week": 12.0
+ },
+ "meanEASI:rIFNg@12": {
+  "m": 12.657600000000002,
+  "se": 1.5559171764760185,
+  "pub": 11.83437447170794,
+  "half": 0.5290934123862409,
+  "group": "rIFNg",
+  "kind": "a",
+  "week": 12.0
+ },
+ "EASI75:rIFNg@12": {
+  "m": 35.030756,
+  "se": 6.373100478416139,
+  "pub": 36.972,
+  "half": 0.30459962251881023,
+  "group": "rIFNg",
+  "kind": "b",
+  "week": 12.0
+ }
+}

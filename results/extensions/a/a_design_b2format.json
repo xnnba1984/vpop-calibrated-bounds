@@ -1,0 +1,1612 @@
+{
+ "note": "Computation a: design rule recomputed with covariance weighted over the worlds (with within-patient correlation across time points); same structure as b2_design_replay.json; replay copied from the original file (uses observed data, unaffected); design holds the results of the new rule. Source scripts: a_design_corr.py, a_report.py.",
+ "replay": {
+  "CL-1003|150mg_Q2W_statin|3.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -75.88445967732066,
+   "hi": -38.276805877117,
+   "width": 37.607653800203664,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003|150mg_Q2W_statin|5.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -77.47123058429518,
+   "hi": -35.399916761847415,
+   "width": 42.07131382244777,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003|150mg_Q2W_statin+150mg_Q4W_statin|3.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "150mg_Q4W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -63.41170106429847,
+   "hi": -38.99836957296669,
+   "width": 24.413331491331782,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003|150mg_Q2W_statin+150mg_Q4W_statin|5.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "150mg_Q4W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -66.0365305029936,
+   "hi": -36.85780241783944,
+   "width": 29.178728085154162,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003|150mg_Q2W_statin+150mg_Q4W_statin+200mg_Q4W_statin|3.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "150mg_Q4W_statin",
+    "200mg_Q4W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -56.79086772542922,
+   "hi": -38.6812755110426,
+   "width": 18.109592214386623,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003|150mg_Q2W_statin+150mg_Q4W_statin+200mg_Q4W_statin|5.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "150mg_Q4W_statin",
+    "200mg_Q4W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -58.844782123689406,
+   "hi": -36.96494627832301,
+   "width": 21.879835845366394,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003 (200 mg added first)|150mg_Q2W_statin|3.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -75.88445967732066,
+   "hi": -38.276805877117,
+   "width": 37.607653800203664,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003 (200 mg added first)|150mg_Q2W_statin|5.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -77.47123058429518,
+   "hi": -35.399916761847415,
+   "width": 42.07131382244777,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003 (200 mg added first)|150mg_Q2W_statin+200mg_Q4W_statin|3.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "200mg_Q4W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -57.34793427272987,
+   "hi": -38.14884413989609,
+   "width": 19.19909013283378,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003 (200 mg added first)|150mg_Q2W_statin+200mg_Q4W_statin|5.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "200mg_Q4W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -58.94674416465236,
+   "hi": -36.317246188602326,
+   "width": 22.629497976050033,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003 (200 mg added first)|150mg_Q2W_statin+200mg_Q4W_statin+150mg_Q4W_statin|3.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "200mg_Q4W_statin",
+    "150mg_Q4W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -56.79086772542937,
+   "hi": -38.68127551104259,
+   "width": 18.10959221438678,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "CL-1003 (200 mg added first)|150mg_Q2W_statin+200mg_Q4W_statin+150mg_Q4W_statin|5.0": {
+   "trial": "CL-1003",
+   "cal": [
+    "150mg_Q2W_statin",
+    "200mg_Q4W_statin",
+    "150mg_Q4W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -58.84478212368948,
+   "hi": -36.96494627832294,
+   "width": 21.879835845366536,
+   "obs": -42.5,
+   "se": 5.1,
+   "verdict": "inside"
+  },
+  "DFI11565|50mg_Q2W_statin+100mg_Q2W_statin+150mg_Q2W_statin|3.0": {
+   "trial": "DFI11565",
+   "cal": [
+    "50mg_Q2W_statin",
+    "100mg_Q2W_statin",
+    "150mg_Q2W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -63.51398838718178,
+   "hi": -48.44465426700805,
+   "width": 15.069334120173735,
+   "obs": -47.7,
+   "se": 3.2,
+   "verdict": "compatible"
+  },
+  "DFI11565|50mg_Q2W_statin+100mg_Q2W_statin+150mg_Q2W_statin|5.0": {
+   "trial": "DFI11565",
+   "cal": [
+    "50mg_Q2W_statin",
+    "100mg_Q2W_statin",
+    "150mg_Q2W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -65.40883253710834,
+   "hi": -47.28778001826093,
+   "width": 18.121052518847407,
+   "obs": -47.7,
+   "se": 3.2,
+   "verdict": "inside"
+  },
+  "DFI11565|50mg_Q2W_statin+100mg_Q2W_statin+150mg_Q2W_statin+200mg_Q4W_statin|3.0": {
+   "trial": "DFI11565",
+   "cal": [
+    "50mg_Q2W_statin",
+    "100mg_Q2W_statin",
+    "150mg_Q2W_statin",
+    "200mg_Q4W_statin"
+   ],
+   "gamma": 3.0,
+   "lo": -61.99457097850087,
+   "hi": -50.270779304189944,
+   "width": 11.723791674310924,
+   "obs": -47.7,
+   "se": 3.2,
+   "verdict": "compatible"
+  },
+  "DFI11565|50mg_Q2W_statin+100mg_Q2W_statin+150mg_Q2W_statin+200mg_Q4W_statin|5.0": {
+   "trial": "DFI11565",
+   "cal": [
+    "50mg_Q2W_statin",
+    "100mg_Q2W_statin",
+    "150mg_Q2W_statin",
+    "200mg_Q4W_statin"
+   ],
+   "gamma": 5.0,
+   "lo": -63.8551093016121,
+   "hi": -49.886562537091386,
+   "width": 13.968546764520717,
+   "obs": -47.7,
+   "se": 3.2,
+   "verdict": "compatible"
+  }
+ },
+ "design": {
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|base": {
+   "lo": -78.50023999774623,
+   "hi": -43.86736293156228,
+   "width": 34.63287706618395
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|base": {
+   "lo": -38.04994027440742,
+   "hi": -1.4522334382594617,
+   "width": 36.59770683614796
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|base": {
+   "lo": -65.40883253710834,
+   "hi": -47.28778001826093,
+   "width": 18.121052518847407
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|base": {
+   "lo": -19.45760449051438,
+   "hi": -1.7024297255336966,
+   "width": 17.755174764980683
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 200 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 20.69416682865748,
+   "base": 34.63287706618395,
+   "shrink": 0.40247046789931384,
+   "per_world": {
+    "single": [
+     -70.7116083662165,
+     -50.017441537559016
+    ],
+    "min": [
+     -78.71632818382469,
+     -71.09113084157816
+    ],
+    "max": [
+     -54.836215679014906,
+     -42.43426672160493
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 200 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 17.463222491068166,
+   "base": 34.63287706618395,
+   "shrink": 0.4957617163109007,
+   "per_world": {
+    "single": [
+     -68.81164626139437,
+     -51.34842377032621
+    ],
+    "min": [
+     -78.7659383942557,
+     -72.51211726889882
+    ],
+    "max": [
+     -52.030851403653706,
+     -42.25807338515015
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 200 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 15.749106783416458,
+   "base": 34.63287706618395,
+   "shrink": 0.5452556034163816,
+   "per_world": {
+    "single": [
+     -67.68286532989613,
+     -51.93375854647967
+    ],
+    "min": [
+     -78.7861120333406,
+     -73.35705138837753
+    ],
+    "max": [
+     -50.67477537769833,
+     -42.21275288219577
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 150 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 24.47793732150101,
+   "base": 34.63287706618395,
+   "shrink": 0.29321675254633617,
+   "per_world": {
+    "single": [
+     -73.14606805866336,
+     -48.66813073716235
+    ],
+    "min": [
+     -78.50023999981485,
+     -65.8658708592345
+    ],
+    "max": [
+     -59.46543969551908,
+     -43.16547187225242
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 150 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 22.190131299360722,
+   "base": 34.63287706618395,
+   "shrink": 0.3592755445366249,
+   "per_world": {
+    "single": [
+     -71.72589219878576,
+     -49.535760899425036
+    ],
+    "min": [
+     -78.50023999955818,
+     -67.30924493741314
+    ],
+    "max": [
+     -56.90545609805336,
+     -43.035494826516
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 150 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 20.975922526407473,
+   "base": 34.63287706618395,
+   "shrink": 0.3943349700250959,
+   "per_world": {
+    "single": [
+     -70.85014678029422,
+     -49.87422425388675
+    ],
+    "min": [
+     -78.5002399995438,
+     -68.09562209277927
+    ],
+    "max": [
+     -55.61442242376125,
+     -42.98761264132976
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|single dose 150 mg (weeks 4, 6, 8)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 30,
+   "worst": 23.57881230209329,
+   "base": 34.63287706618395,
+   "shrink": 0.31917835595830446,
+   "per_world": {
+    "single": [
+     -72.00397967047262,
+     -48.42516736837933
+    ],
+    "min": [
+     -78.50024000071264,
+     -67.69251634429992
+    ],
+    "max": [
+     -58.6242483379333,
+     -42.8408536123766
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|single dose 150 mg (weeks 4, 6, 8)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 100,
+   "worst": 20.969699925452566,
+   "base": 34.63287706618395,
+   "shrink": 0.394514643257066,
+   "per_world": {
+    "single": [
+     -70.24897083282592,
+     -49.27927090737335
+    ],
+    "min": [
+     -78.50023999607319,
+     -69.4067465183596
+    ],
+    "max": [
+     -55.93513448046758,
+     -42.708454346624286
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|single dose 150 mg (weeks 4, 6, 8)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 300,
+   "worst": 19.536525592455604,
+   "base": 34.63287706618395,
+   "shrink": 0.43589654549574364,
+   "per_world": {
+    "single": [
+     -69.16538071912359,
+     -49.628855126667986
+    ],
+    "min": [
+     -78.50023999677973,
+     -70.37296813552847
+    ],
+    "max": [
+     -54.64295707430668,
+     -42.66742162115956
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 300 mg Q8W arm (week 24 predose)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 30,
+   "worst": 29.2363382639549,
+   "base": 34.63287706618395,
+   "shrink": 0.15582126751745706,
+   "per_world": {
+    "single": [
+     -76.12398223919051,
+     -46.88764397523561
+    ],
+    "min": [
+     -78.50023999742228,
+     -56.1344593281999
+    ],
+    "max": [
+     -64.7234535863296,
+     -43.85898504849404
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 300 mg Q8W arm (week 24 predose)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 100,
+   "worst": 28.3465053327039,
+   "base": 34.63287706618395,
+   "shrink": 0.18151456841043556,
+   "per_world": {
+    "single": [
+     -75.5236312036385,
+     -47.1771258709346
+    ],
+    "min": [
+     -78.50023999946833,
+     -57.41605336305983
+    ],
+    "max": [
+     -62.741429622838254,
+     -43.85745895764292
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|one 300 mg Q8W arm (week 24 predose)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 300,
+   "worst": 27.867508044543193,
+   "base": 34.63287706618395,
+   "shrink": 0.19534527867009244,
+   "per_world": {
+    "single": [
+     -75.13947277482741,
+     -47.27196473028422
+    ],
+    "min": [
+     -78.50023999805553,
+     -57.98394382963946
+    ],
+    "max": [
+     -61.606320256367106,
+     -43.85691546332184
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 200 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 28.66784124039484,
+   "base": 36.59770683614796,
+   "shrink": 0.2166765702358352,
+   "per_world": {
+    "single": [
+     -30.878977448160953,
+     -2.211136207766113
+    ],
+    "min": [
+     -38.04994027440742,
+     -11.681771653355113
+    ],
+    "max": [
+     -13.528409239527594,
+     -1.3707369902831719
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 200 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 26.165036215893444,
+   "base": 36.59770683614796,
+   "shrink": 0.2850635059448602,
+   "per_world": {
+    "single": [
+     -28.73365133329762,
+     -2.568615117404173
+    ],
+    "min": [
+     -38.04994027440742,
+     -13.532606975422343
+    ],
+    "max": [
+     -11.634067616422913,
+     -1.3595268710346509
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 200 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 25.03894416032135,
+   "base": 36.59770683614796,
+   "shrink": 0.3158329763003044,
+   "per_world": {
+    "single": [
+     -27.838803772235366,
+     -2.799859611914017
+    ],
+    "min": [
+     -38.04994027440742,
+     -14.586799720377483
+    ],
+    "max": [
+     -10.986118315041873,
+     -1.3567663627958182
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 150 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 26.426715135604923,
+   "base": 36.59770683614796,
+   "shrink": 0.2779133606944202,
+   "per_world": {
+    "single": [
+     -29.010702023041773,
+     -2.5839868874368515
+    ],
+    "min": [
+     -38.04994027440742,
+     -16.524662725131503
+    ],
+    "max": [
+     -9.750148455173806,
+     -1.3441324943879618
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 150 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 23.68547246821783,
+   "base": 36.59770683614796,
+   "shrink": 0.352815394301606,
+   "per_world": {
+    "single": [
+     -26.78501401657362,
+     -3.0995415483557887
+    ],
+    "min": [
+     -38.04994027440742,
+     -18.875364667282927
+    ],
+    "max": [
+     -8.308295408035738,
+     -1.3324565885085953
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 150 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 22.400393221679117,
+   "base": 36.59770683614796,
+   "shrink": 0.38792904916233706,
+   "per_world": {
+    "single": [
+     -25.823369470499546,
+     -3.422976248820428
+    ],
+    "min": [
+     -38.04994027440742,
+     -20.177087379802888
+    ],
+    "max": [
+     -7.816747729374684,
+     -1.330223615593695
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|single dose 150 mg (weeks 4, 6, 8)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 30,
+   "worst": 20.642171648427322,
+   "base": 36.59770683614796,
+   "shrink": 0.43597090001172367,
+   "per_world": {
+    "single": [
+     -25.256871755001786,
+     -4.614700106574466
+    ],
+    "min": [
+     -38.04994027440742,
+     -24.39144110104729
+    ],
+    "max": [
+     -5.295061140517682,
+     -1.294744568328574
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|single dose 150 mg (weeks 4, 6, 8)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 100,
+   "worst": 16.944070825835496,
+   "base": 36.59770683614796,
+   "shrink": 0.5370182371891221,
+   "per_world": {
+    "single": [
+     -22.86745670971337,
+     -5.923385883877873
+    ],
+    "min": [
+     -38.04994027440742,
+     -27.331914010247797
+    ],
+    "max": [
+     -4.6422015425628445,
+     -1.2973532982832747
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|single dose 150 mg (weeks 4, 6, 8)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 300,
+   "worst": 15.035710842242876,
+   "base": 36.59770683614796,
+   "shrink": 0.5891624874323562,
+   "per_world": {
+    "single": [
+     -21.678742352923965,
+     -6.643031510681089
+    ],
+    "min": [
+     -38.04994027440742,
+     -28.952656810042935
+    ],
+    "max": [
+     -4.396947006320623,
+     -1.305829984726182
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 300 mg Q8W arm (week 24 predose)|30": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 30,
+   "worst": 17.38826921351685,
+   "base": 36.59770683614796,
+   "shrink": 0.5248809087584071,
+   "per_world": {
+    "single": [
+     -22.389021978891428,
+     -5.0007527653745765
+    ],
+    "min": [
+     -38.04994027440742,
+     -29.893817577398156
+    ],
+    "max": [
+     -3.015738109635964,
+     -1.2679358148591655
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 300 mg Q8W arm (week 24 predose)|100": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 100,
+   "worst": 13.450466947069714,
+   "base": 36.59770683614796,
+   "shrink": 0.6324778760787126,
+   "per_world": {
+    "single": [
+     -19.921145126308634,
+     -6.47067817923892
+    ],
+    "min": [
+     -38.04994027440742,
+     -32.54297042966889
+    ],
+    "max": [
+     -2.632001549818952,
+     -1.2779103883253555
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|one 300 mg Q8W arm (week 24 predose)|300": {
+   "start": "DFI11565 one Q2W arm (150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 300,
+   "worst": 11.408129083215236,
+   "base": 36.59770683614796,
+   "shrink": 0.6882829535115216,
+   "per_world": {
+    "single": [
+     -18.69959590970573,
+     -7.291466826490495
+    ],
+    "min": [
+     -38.04994027440742,
+     -33.95422629535156
+    ],
+    "max": [
+     -2.4920455277356215,
+     -1.292066989121477
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 200 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 13.895958796192772,
+   "base": 18.121052518847407,
+   "shrink": 0.2331593994476968,
+   "per_world": {
+    "single": [
+     -63.83684947619445,
+     -49.94089068000168
+    ],
+    "min": [
+     -66.33116730694323,
+     -55.06747331066173
+    ],
+    "max": [
+     -58.00189899157873,
+     -45.87951709945393
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 200 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 11.995234268070405,
+   "base": 18.121052518847407,
+   "shrink": 0.33804980391760575,
+   "per_world": {
+    "single": [
+     -62.882192525161926,
+     -50.88695825709152
+    ],
+    "min": [
+     -66.41776763169227,
+     -56.41263610362759
+    ],
+    "max": [
+     -55.58607101205458,
+     -45.67709149874541
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 200 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 10.926421039165852,
+   "base": 18.121052518847407,
+   "shrink": 0.397031655429426,
+   "per_world": {
+    "single": [
+     -62.208266798021825,
+     -51.28184575885597
+    ],
+    "min": [
+     -66.42770001202477,
+     -56.91486244733051
+    ],
+    "max": [
+     -54.24823699120476,
+     -45.6105408926592
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 150 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 15.942275947198567,
+   "base": 18.121052518847407,
+   "shrink": 0.12023454870420636,
+   "per_world": {
+    "single": [
+     -65.0417295950387,
+     -49.099453647840136
+    ],
+    "min": [
+     -66.08285266183313,
+     -51.37257334419893
+    ],
+    "max": [
+     -61.311626554472326,
+     -46.76615198350304
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 150 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 14.950868815603272,
+   "base": 18.121052518847407,
+   "shrink": 0.17494478866207575,
+   "per_world": {
+    "single": [
+     -64.72916459842511,
+     -49.77829578282184
+    ],
+    "min": [
+     -66.15235263291326,
+     -52.18603570481631
+    ],
+    "max": [
+     -59.68969707167783,
+     -46.66965048734912
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 150 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 14.43859551427255,
+   "base": 18.121052518847407,
+   "shrink": 0.20321430009348485,
+   "per_world": {
+    "single": [
+     -64.48892568211879,
+     -50.05033016784624
+    ],
+    "min": [
+     -66.16976287092025,
+     -52.467992003087936
+    ],
+    "max": [
+     -58.67626772057134,
+     -46.63266248292853
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|single dose 150 mg (weeks 4, 6, 8)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 30,
+   "worst": 15.666739004922555,
+   "base": 18.121052518847407,
+   "shrink": 0.13543989850325533,
+   "per_world": {
+    "single": [
+     -64.47675534168368,
+     -48.81001633676113
+    ],
+    "min": [
+     -66.18252714087879,
+     -52.14400867666256
+    ],
+    "max": [
+     -60.59709057155504,
+     -46.21741560357267
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|single dose 150 mg (weeks 4, 6, 8)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 100,
+   "worst": 14.3174400948648,
+   "base": 18.121052518847407,
+   "shrink": 0.20990019316077435,
+   "per_world": {
+    "single": [
+     -63.889512592262705,
+     -49.572072497397905
+    ],
+    "min": [
+     -66.2511798826582,
+     -53.066568808469526
+    ],
+    "max": [
+     -58.60733545688376,
+     -46.05497797112653
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|single dose 150 mg (weeks 4, 6, 8)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 300,
+   "worst": 13.539864594778393,
+   "base": 18.121052518847407,
+   "shrink": 0.25281025587802897,
+   "per_world": {
+    "single": [
+     -63.40809764704331,
+     -49.86823305226492
+    ],
+    "min": [
+     -66.25518828117764,
+     -53.39525024130488
+    ],
+    "max": [
+     -57.451249749723544,
+     -45.992912882955984
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 300 mg Q8W arm (week 24 predose)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 30,
+   "worst": 17.08161917206703,
+   "base": 18.121052518847407,
+   "shrink": 0.05736053938915964,
+   "per_world": {
+    "single": [
+     -65.54523132486008,
+     -48.463612152793054
+    ],
+    "min": [
+     -65.7117044174293,
+     -48.849798341021355
+    ],
+    "max": [
+     -63.35299138396097,
+     -47.13423081083047
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 300 mg Q8W arm (week 24 predose)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 100,
+   "worst": 16.91391722344118,
+   "base": 18.121052518847407,
+   "shrink": 0.06661507625733676,
+   "per_world": {
+    "single": [
+     -65.54622334396066,
+     -48.63230612051948
+    ],
+    "min": [
+     -65.72878612311351,
+     -48.988962935440014
+    ],
+    "max": [
+     -62.87214288986003,
+     -47.122179344894086
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|one 300 mg Q8W arm (week 24 predose)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T1 300 mg Q4W, week 12 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 300,
+   "worst": 16.860344687649196,
+   "base": 18.121052518847407,
+   "shrink": 0.0695714462439182,
+   "per_world": {
+    "single": [
+     -65.54552488853253,
+     -48.68518020088333
+    ],
+    "min": [
+     -65.73401257114543,
+     -49.031076097380904
+    ],
+    "max": [
+     -62.62453626736231,
+     -47.11829147021137
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 200 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 18.001066407534623,
+   "base": 17.755174764980683,
+   "shrink": -0.013849012798168747,
+   "per_world": {
+    "single": [
+     -18.018967124560405,
+     -2.009670088707936
+    ],
+    "min": [
+     -20.57054242122817,
+     -2.569476013693546
+    ],
+    "max": [
+     -12.235981943109136,
+     -1.5883095440572153
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 200 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 17.658143563323772,
+   "base": 17.755174764980683,
+   "shrink": 0.005464953341281054,
+   "per_world": {
+    "single": [
+     -17.489450334441926,
+     -2.19712557079918
+    ],
+    "min": [
+     -20.82528362398743,
+     -3.167140060663659
+    ],
+    "max": [
+     -10.851572050723018,
+     -1.5740227111638898
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 200 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 200 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 17.451761782782157,
+   "base": 17.755174764980683,
+   "shrink": 0.017088707163669392,
+   "per_world": {
+    "single": [
+     -17.253412287471114,
+     -2.299644401732373
+    ],
+    "min": [
+     -20.923840586125976,
+     -3.472078803343818
+    ],
+    "max": [
+     -10.296658619384306,
+     -1.5701626365825194
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 150 mg Q4W arm (week 12 predose)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 30,
+   "worst": 18.415257721069736,
+   "base": 17.755174764980683,
+   "shrink": -0.03717693375741726,
+   "per_world": {
+    "single": [
+     -17.948177476943002,
+     -2.3180303520766787
+    ],
+    "min": [
+     -21.488739971505876,
+     -3.0734822504361405
+    ],
+    "max": [
+     -9.29702972991671,
+     -1.5750252838674124
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 150 mg Q4W arm (week 12 predose)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 100,
+   "worst": 17.69306933670027,
+   "base": 17.755174764980683,
+   "shrink": 0.003497877610470379,
+   "per_world": {
+    "single": [
+     -17.260114279519804,
+     -2.7323266617391337
+    ],
+    "min": [
+     -21.87704559481068,
+     -4.183976258110411
+    ],
+    "max": [
+     -7.881217388359021,
+     -1.5582771639195776
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 150 mg Q4W arm (week 12 predose)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 150 mg Q4W arm (week 12 predose)",
+   "n": 300,
+   "worst": 17.20467576412547,
+   "base": 17.755174764980683,
+   "shrink": 0.031004989144966855,
+   "per_world": {
+    "single": [
+     -16.91644717314172,
+     -2.9269694448807666
+    ],
+    "min": [
+     -21.94707989971733,
+     -4.742404135591862
+    ],
+    "max": [
+     -7.328499227464038,
+     -1.5531081123381578
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|single dose 150 mg (weeks 4, 6, 8)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 30,
+   "worst": 15.897982715519053,
+   "base": 17.755174764980683,
+   "shrink": 0.10460004331383166,
+   "per_world": {
+    "single": [
+     -16.362861565133336,
+     -3.9993851634299578
+    ],
+    "min": [
+     -22.418033606379012,
+     -6.5200508908599595
+    ],
+    "max": [
+     -5.637893237819267,
+     -1.5324642154179071
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|single dose 150 mg (weeks 4, 6, 8)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 100,
+   "worst": 13.095718171055696,
+   "base": 17.755174764980683,
+   "shrink": 0.2624280895908183,
+   "per_world": {
+    "single": [
+     -15.666971476094949,
+     -4.9333959859273415
+    ],
+    "min": [
+     -22.40314933953273,
+     -9.307431168477036
+    ],
+    "max": [
+     -4.946165898433502,
+     -1.5312461223771194
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|single dose 150 mg (weeks 4, 6, 8)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "single dose 150 mg (weeks 4, 6, 8)",
+   "n": 300,
+   "worst": 11.481130875851502,
+   "base": 17.755174764980683,
+   "shrink": 0.3533642429419369,
+   "per_world": {
+    "single": [
+     -15.300883080735364,
+     -5.400191495577436
+    ],
+    "min": [
+     -22.17778052019164,
+     -10.696649644340138
+    ],
+    "max": [
+     -4.652892965633514,
+     -1.5353985431650372
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 300 mg Q8W arm (week 24 predose)|30": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 30,
+   "worst": 15.587095479158485,
+   "base": 17.755174764980683,
+   "shrink": 0.12210971249341895,
+   "per_world": {
+    "single": [
+     -14.417115082003837,
+     -4.274373794393387
+    ],
+    "min": [
+     -22.64291530271468,
+     -7.055819823556195
+    ],
+    "max": [
+     -3.3676408358180696,
+     -1.4983907515531474
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 300 mg Q8W arm (week 24 predose)|100": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 100,
+   "worst": 11.327207643916273,
+   "base": 17.755174764980683,
+   "shrink": 0.36203344693303585,
+   "per_world": {
+    "single": [
+     -13.191914081498613,
+     -5.5214426400442695
+    ],
+    "min": [
+     -22.405920225679147,
+     -11.078712581762874
+    ],
+    "max": [
+     -2.891135554157361,
+     -1.5036240389928996
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  },
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|one 300 mg Q8W arm (week 24 predose)|300": {
+   "start": "DFI11565 three Q2W arms (50, 100, 150 mg)",
+   "target": "T2 600 mg Q12W, week 24 predose",
+   "cand": "one 300 mg Q8W arm (week 24 predose)",
+   "n": 300,
+   "worst": 8.817773952754326,
+   "base": 17.755174764980683,
+   "shrink": 0.5033687885660235,
+   "per_world": {
+    "single": [
+     -12.591471144037758,
+     -6.059247849985066
+    ],
+    "min": [
+     -21.866289819253367,
+     -13.048515866499041
+    ],
+    "max": [
+     -2.699330566629941,
+     -1.515094212758922
+    ]
+   },
+   "worlds": [
+    "single",
+    "min",
+    "max"
+   ]
+  }
+ },
+ "world_notes": {
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|min": "feasible point returned by extreme",
+  "DFI11565 one Q2W arm (150 mg)|T1 300 mg Q4W, week 12 predose|max": "dual greedy weights (residual norm exceeds the radius by 4.09e-04, not corrected)",
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|min": "feasible point returned by extreme",
+  "DFI11565 one Q2W arm (150 mg)|T2 600 mg Q12W, week 24 predose|max": "dual greedy weights (residual norm exceeds the radius by 2.15e-04, not corrected)",
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|min": "feasible point returned by extreme",
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T1 300 mg Q4W, week 12 predose|max": "feasible point returned by extreme",
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|min": "feasible point returned by extreme",
+  "DFI11565 three Q2W arms (50, 100, 150 mg)|T2 600 mg Q12W, week 24 predose|max": "feasible point returned by extreme"
+ },
+ "done": true
+}

@@ -1,0 +1,1111 @@
+{
+ "source_script": "b_design_3worlds.py (certificate module ../f/f2_cert.py); summarized by b_make_results.py",
+ "pool": "cohort_pub_n100000_s1.npz, 100,000 virtual patients; tolerance set E (fixed table); box form; one-sided Gamma = 2",
+ "reference_population_meets_all_136_tolerances": true,
+ "headline_bounds_gamma2_pct": {
+  "lower_inner": 5.848820106692379e-09,
+  "lower_outer": 0.0,
+  "upper_inner": 43.82747494487011,
+  "upper_outer": 43.82747538803474,
+  "width": 43.82747493902129
+ },
+ "extreme_populations": {
+  "ess_frac_lower": 0.874790204988205,
+  "ess_frac_upper": 0.8414387385435703,
+  "share_zero_weight_lower": 0.07743,
+  "max_abs_diff_scaled_weight_vs_v1_e2c": {
+   "max_abs_diff_Nw_minus": 1.0108082079214529,
+   "max_abs_diff_Nw_plus": 0.6286320745861227
+  }
+ },
+ "worlds": "reference population (equal weights), lower extreme population w-, upper extreme population w+ of the headline quantity at Gamma = 2",
+ "rule": "candidate outcome in world W = its expected value under W; constraint |v(w) - v(W)| <= h added to set E; worst width = largest headline-bound width over the three worlds; reduction = 1 - worst width / base width",
+ "precision": {
+  "realistic": "1.96 standard errors at the sample sizes of e8_design.py (rates: binomial SE at the reference value; products: reference SD / sqrt(80))",
+  "ideal": "1 percentage point for each rate, 2% of the reference value for each biomarker product"
+ },
+ "exact_screen": "an end can move only if the base extreme population for that end violates the new constraint; if in some world both extreme populations meet it, that world keeps the base width and the worst width equals the base width",
+ "n_candidates": 75,
+ "realistic": {
+  "n_screen_pass": 1,
+  "n_solved": 0,
+  "n_reduction_gt_0": 0,
+  "n_reduction_ge_1pct": 0,
+  "max_reduction_pct": 0.0,
+  "top5": [
+   {
+    "rank": 1,
+    "name": "dupilumab week-16 EASI-75, baseline IL4 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 0.0,
+    "reduction_pct_conservative": 0.0,
+    "worst_width": 43.82747493902129,
+    "half_width": 13.201413268730256,
+    "v_ref": 65.22199999995928,
+    "v_minus": 65.14027537368875,
+    "v_plus": 64.58890766219491,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "plus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 2,
+    "name": "dupilumab week-16 EASI-75, baseline IL13 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 0.0,
+    "reduction_pct_conservative": 0.0,
+    "worst_width": 43.82747493902129,
+    "half_width": 12.688413910786565,
+    "v_ref": 70.11399999996311,
+    "v_minus": 71.78401276018604,
+    "v_plus": 67.91035130723935,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "plus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 3,
+    "name": "dupilumab week-16 EASI-75, baseline IL17 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 0.0,
+    "reduction_pct_conservative": 0.0,
+    "worst_width": 43.82747493902129,
+    "half_width": 13.012236310745955,
+    "v_ref": 67.21199999996084,
+    "v_minus": 68.80114085662572,
+    "v_plus": 65.4186010636036,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "plus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 4,
+    "name": "dupilumab week-16 EASI-75, baseline IL22 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 0.0,
+    "reduction_pct_conservative": 0.0,
+    "worst_width": 43.82747493902129,
+    "half_width": 13.078249465856386,
+    "v_ref": 66.54799999996033,
+    "v_minus": 70.78327050067865,
+    "v_plus": 62.38985939282499,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "plus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 5,
+    "name": "dupilumab week-16 EASI-75, baseline IL31 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 0.0,
+    "reduction_pct_conservative": 0.0,
+    "worst_width": 43.82747493902129,
+    "half_width": 12.865093573402287,
+    "v_ref": 68.59599999996193,
+    "v_minus": 71.30981595429914,
+    "v_plus": 65.80565586456939,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     },
+     "plus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747494487011
+     }
+    }
+   }
+  ],
+  "by_category": {
+   "A stratum rate": {
+    "n": 32,
+    "max_reduction_pct": 0.0
+   },
+   "B biomarker product": {
+    "n": 28,
+    "max_reduction_pct": 0.0
+   },
+   "C switch": {
+    "n": 6,
+    "max_reduction_pct": 0.0
+   },
+   "D cross-response": {
+    "n": 3,
+    "max_reduction_pct": 0.0
+   },
+   "E other threshold": {
+    "n": 6,
+    "max_reduction_pct": 0.0
+   }
+  },
+  "ranking": [
+   {
+    "rank": 1,
+    "name": "dupilumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 2,
+    "name": "dupilumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 3,
+    "name": "dupilumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 4,
+    "name": "dupilumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 5,
+    "name": "dupilumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 6,
+    "name": "dupilumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 7,
+    "name": "dupilumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 8,
+    "name": "dupilumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 9,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 10,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 11,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 12,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 13,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 14,
+    "name": "lebrikizumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 15,
+    "name": "lebrikizumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 16,
+    "name": "lebrikizumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 17,
+    "name": "fezakinumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 18,
+    "name": "fezakinumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 19,
+    "name": "fezakinumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 20,
+    "name": "fezakinumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 21,
+    "name": "fezakinumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 22,
+    "name": "fezakinumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 23,
+    "name": "fezakinumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 24,
+    "name": "fezakinumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 25,
+    "name": "nemolizumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 26,
+    "name": "nemolizumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 27,
+    "name": "nemolizumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 28,
+    "name": "nemolizumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 29,
+    "name": "nemolizumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 30,
+    "name": "nemolizumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 31,
+    "name": "nemolizumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 32,
+    "name": "nemolizumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 33,
+    "name": "product of baseline IL4 and IL13",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 34,
+    "name": "product of baseline IL4 and IL17",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 35,
+    "name": "product of baseline IL4 and IL22",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 36,
+    "name": "product of baseline IL4 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 37,
+    "name": "product of baseline IL4 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 38,
+    "name": "product of baseline IL4 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 39,
+    "name": "product of baseline IL4 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 40,
+    "name": "product of baseline IL13 and IL17",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 41,
+    "name": "product of baseline IL13 and IL22",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 42,
+    "name": "product of baseline IL13 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 43,
+    "name": "product of baseline IL13 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 44,
+    "name": "product of baseline IL13 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 45,
+    "name": "product of baseline IL13 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 46,
+    "name": "product of baseline IL17 and IL22",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 47,
+    "name": "product of baseline IL17 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 48,
+    "name": "product of baseline IL17 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 49,
+    "name": "product of baseline IL17 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 50,
+    "name": "product of baseline IL17 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 51,
+    "name": "product of baseline IL22 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 52,
+    "name": "product of baseline IL22 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 53,
+    "name": "product of baseline IL22 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 54,
+    "name": "product of baseline IL22 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 55,
+    "name": "product of baseline IL31 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 56,
+    "name": "product of baseline IL31 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 57,
+    "name": "product of baseline IL31 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 58,
+    "name": "product of baseline IFNg and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 59,
+    "name": "product of baseline IFNg and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 60,
+    "name": "product of baseline TSLP and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 61,
+    "name": "dupilumab nonresponders switched to fezakinumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 62,
+    "name": "dupilumab nonresponders switched to nemolizumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 63,
+    "name": "dupilumab nonresponders switched to GBR830, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 64,
+    "name": "dupilumab nonresponders switched to tezepelumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 65,
+    "name": "dupilumab nonresponders switched to secukinumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 66,
+    "name": "dupilumab nonresponders switched to rIFNg, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 67,
+    "name": "share responding to both dupilumab and fezakinumab at week 24",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 68,
+    "name": "share responding to both dupilumab and nemolizumab at week 24",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 69,
+    "name": "share responding to both dupilumab and GBR830 at week 24",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 70,
+    "name": "dupilumab week-16 EASI-50",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 71,
+    "name": "dupilumab week-16 EASI-90",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 72,
+    "name": "fezakinumab week-16 EASI-50",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 73,
+    "name": "fezakinumab week-16 EASI-90",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 74,
+    "name": "lebrikizumab week-16 EASI-50",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 75,
+    "name": "lebrikizumab week-16 EASI-90",
+    "reduction_pct": 0.0
+   }
+  ]
+ },
+ "ideal": {
+  "n_screen_pass": 29,
+  "n_solved": 21,
+  "n_reduction_gt_0": 1,
+  "n_reduction_ge_1pct": 1,
+  "max_reduction_pct": 4.180033943568462,
+  "top5": [
+   {
+    "rank": 1,
+    "name": "dupilumab nonresponders switched to fezakinumab, week-24 EASI-75",
+    "category": "C switch",
+    "reduction_pct": 4.180033943568462,
+    "reduction_pct_conservative": 4.180031317285948,
+    "worst_width": 41.99547160996124,
+    "half_width": 1.0,
+    "v_ref": 1.9008844587950544,
+    "v_minus": 3.630984840323849e-10,
+    "v_plus": 3.8320031690128324,
+    "worlds": {
+     "ref": {
+      "lo": 0.9008844668901745,
+      "hi": 42.89635607685142
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 40.99547147900348
+     },
+     "plus": {
+      "lo": 2.8320031798320846,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 2,
+    "name": "dupilumab week-16 EASI-75, baseline IFNg above median",
+    "category": "A stratum rate",
+    "reduction_pct": 6.147829356706325e-07,
+    "reduction_pct_conservative": -2.7942765212785048e-06,
+    "worst_width": 43.827474669577455,
+    "half_width": 1.0,
+    "v_ref": 65.58999999995957,
+    "v_minus": 66.48597885840174,
+    "v_plus": 64.45082267073255,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.827474675426274
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747390722529
+     },
+     "plus": {
+      "lo": 4.3609632479581784e-07,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 3,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL17 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 2.7523884282842914e-07,
+    "reduction_pct_conservative": -8.706718435114169e-06,
+    "worst_width": 43.82747481839106,
+    "half_width": 1.0,
+    "v_ref": 66.66799999996041,
+    "v_minus": 68.27853706311964,
+    "v_plus": 64.74878342808312,
+    "worlds": {
+     "ref": {
+      "lo": 4.451900106222431e-09,
+      "hi": 43.82747368883519
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.8274745539054
+     },
+     "plus": {
+      "lo": 1.2647905272543624e-07,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 4,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL13 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 1.557788231743018e-07,
+    "reduction_pct_conservative": -1.0574305875366008e-06,
+    "worst_width": 43.827474870747366,
+    "half_width": 1.0,
+    "v_ref": 69.59799999996272,
+    "v_minus": 71.2695857358615,
+    "v_plus": 67.27379156968956,
+    "worlds": {
+     "ref": {
+      "lo": 1.7136631895619157e-06,
+      "hi": 43.82747385663069
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.827474876596185
+     },
+     "plus": {
+      "lo": 8.327099011485889e-07,
+      "hi": 43.82747494487011
+     }
+    }
+   },
+   {
+    "rank": 5,
+    "name": "fezakinumab week-16 EASI-75, baseline IL17 above median",
+    "category": "A stratum rate",
+    "reduction_pct": 1.355727530238937e-07,
+    "reduction_pct_conservative": -6.272802033358005e-06,
+    "worst_width": 43.82747487960318,
+    "half_width": 1.0,
+    "v_ref": 36.551999999985526,
+    "v_minus": 37.07929797544952,
+    "v_plus": 35.30808595942869,
+    "worlds": {
+     "ref": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.827474885452
+     },
+     "minus": {
+      "lo": 5.848820106692379e-09,
+      "hi": 43.82747223684744
+     },
+     "plus": {
+      "lo": 2.099311378807633e-07,
+      "hi": 43.82747494487011
+     }
+    }
+   }
+  ],
+  "by_category": {
+   "A stratum rate": {
+    "n": 32,
+    "max_reduction_pct": 6.147829356706325e-07
+   },
+   "B biomarker product": {
+    "n": 28,
+    "max_reduction_pct": 6.647171701956722e-09
+   },
+   "C switch": {
+    "n": 6,
+    "max_reduction_pct": 4.180033943568462
+   },
+   "D cross-response": {
+    "n": 3,
+    "max_reduction_pct": 6.58616494675357e-09
+   },
+   "E other threshold": {
+    "n": 6,
+    "max_reduction_pct": 5.500384592238561e-08
+   }
+  },
+  "ranking": [
+   {
+    "rank": 1,
+    "name": "dupilumab nonresponders switched to fezakinumab, week-24 EASI-75",
+    "reduction_pct": 4.180033943568462
+   },
+   {
+    "rank": 2,
+    "name": "dupilumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 6.147829356706325e-07
+   },
+   {
+    "rank": 3,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 2.7523884282842914e-07
+   },
+   {
+    "rank": 4,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 1.557788231743018e-07
+   },
+   {
+    "rank": 5,
+    "name": "fezakinumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 1.355727530238937e-07
+   },
+   {
+    "rank": 6,
+    "name": "fezakinumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 1.2579187691486027e-07
+   },
+   {
+    "rank": 7,
+    "name": "dupilumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 1.127928972444181e-07
+   },
+   {
+    "rank": 8,
+    "name": "dupilumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 1.123417914250524e-07
+   },
+   {
+    "rank": 9,
+    "name": "dupilumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 1.0206095968356976e-07
+   },
+   {
+    "rank": 10,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 1.0163625496772966e-07
+   },
+   {
+    "rank": 11,
+    "name": "fezakinumab week-16 EASI-50",
+    "reduction_pct": 5.500384592238561e-08
+   },
+   {
+    "rank": 12,
+    "name": "dupilumab week-16 EASI-50",
+    "reduction_pct": 3.9514957972386355e-08
+   },
+   {
+    "rank": 13,
+    "name": "dupilumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 3.252067504178058e-08
+   },
+   {
+    "rank": 14,
+    "name": "fezakinumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 2.2945678690433624e-08
+   },
+   {
+    "rank": 15,
+    "name": "lebrikizumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 1.1744072381247861e-08
+   },
+   {
+    "rank": 16,
+    "name": "fezakinumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 8.448752808476456e-09
+   },
+   {
+    "rank": 17,
+    "name": "product of baseline IL4 and IL22",
+    "reduction_pct": 6.647171701956722e-09
+   },
+   {
+    "rank": 18,
+    "name": "share responding to both dupilumab and fezakinumab at week 24",
+    "reduction_pct": 6.58616494675357e-09
+   },
+   {
+    "rank": 19,
+    "name": "dupilumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 20,
+    "name": "dupilumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 21,
+    "name": "dupilumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 22,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 23,
+    "name": "lebrikizumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 24,
+    "name": "lebrikizumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 25,
+    "name": "fezakinumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 26,
+    "name": "fezakinumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 27,
+    "name": "fezakinumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 28,
+    "name": "fezakinumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 29,
+    "name": "nemolizumab week-16 EASI-75, baseline IL4 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 30,
+    "name": "nemolizumab week-16 EASI-75, baseline IL13 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 31,
+    "name": "nemolizumab week-16 EASI-75, baseline IL17 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 32,
+    "name": "nemolizumab week-16 EASI-75, baseline IL22 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 33,
+    "name": "nemolizumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 34,
+    "name": "nemolizumab week-16 EASI-75, baseline IFNg above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 35,
+    "name": "nemolizumab week-16 EASI-75, baseline TSLP above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 36,
+    "name": "nemolizumab week-16 EASI-75, baseline OX40L above median",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 37,
+    "name": "product of baseline IL4 and IL13",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 38,
+    "name": "product of baseline IL4 and IL17",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 39,
+    "name": "product of baseline IL4 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 40,
+    "name": "product of baseline IL4 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 41,
+    "name": "product of baseline IL4 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 42,
+    "name": "product of baseline IL4 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 43,
+    "name": "product of baseline IL13 and IL17",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 44,
+    "name": "product of baseline IL13 and IL22",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 45,
+    "name": "product of baseline IL13 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 46,
+    "name": "product of baseline IL13 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 47,
+    "name": "product of baseline IL13 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 48,
+    "name": "product of baseline IL13 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 49,
+    "name": "product of baseline IL17 and IL22",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 50,
+    "name": "product of baseline IL17 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 51,
+    "name": "product of baseline IL17 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 52,
+    "name": "product of baseline IL17 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 53,
+    "name": "product of baseline IL17 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 54,
+    "name": "product of baseline IL22 and IL31",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 55,
+    "name": "product of baseline IL22 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 56,
+    "name": "product of baseline IL22 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 57,
+    "name": "product of baseline IL31 and IFNg",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 58,
+    "name": "product of baseline IL31 and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 59,
+    "name": "product of baseline IL31 and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 60,
+    "name": "product of baseline IFNg and TSLP",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 61,
+    "name": "product of baseline IFNg and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 62,
+    "name": "product of baseline TSLP and OX40L",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 63,
+    "name": "dupilumab nonresponders switched to nemolizumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 64,
+    "name": "dupilumab nonresponders switched to GBR830, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 65,
+    "name": "dupilumab nonresponders switched to tezepelumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 66,
+    "name": "dupilumab nonresponders switched to secukinumab, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 67,
+    "name": "dupilumab nonresponders switched to rIFNg, week-24 EASI-75",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 68,
+    "name": "share responding to both dupilumab and nemolizumab at week 24",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 69,
+    "name": "share responding to both dupilumab and GBR830 at week 24",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 70,
+    "name": "dupilumab week-16 EASI-90",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 71,
+    "name": "fezakinumab week-16 EASI-90",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 72,
+    "name": "lebrikizumab week-16 EASI-90",
+    "reduction_pct": 0.0
+   },
+   {
+    "rank": 73,
+    "name": "lebrikizumab week-16 EASI-75, baseline IL31 above median",
+    "reduction_pct": -2.3706814289425893e-09
+   },
+   {
+    "rank": 74,
+    "name": "lebrikizumab week-16 EASI-50",
+    "reduction_pct": -3.05027114677614e-09
+   },
+   {
+    "rank": 75,
+    "name": "product of baseline IL22 and IFNg",
+    "reduction_pct": -1.086879475309388e-08
+   }
+  ]
+ },
+ "seconds_per_solved_end": {
+  "n": 76,
+  "median": 6.0,
+  "max": 9.8
+ },
+ "total_seconds_full_run": 470.8
+}

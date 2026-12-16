@@ -1,0 +1,551 @@
+{
+ "info": {
+  "REF": {
+   "max_ratio": 1.0,
+   "ess_frac": 0.9999999999999998,
+   "cal_means": [
+    -50.119198583401804,
+    -61.21008946128206,
+    -65.97682141713778
+   ],
+   "target_vals": {
+    "300Q4W": -56.89093650192031,
+    "600Q12W": -12.664230065271258
+   }
+  },
+  "LF+ 300Q4W": {
+   "max_ratio": 1.9999999498816512,
+   "ess_frac": 0.5000536474907181,
+   "cal_means": [
+    -50.14918563784076,
+    -61.182285581741205,
+    -66.00235398142992
+   ],
+   "target_vals": {
+    "300Q4W": -53.388353475032176,
+    "600Q12W": -10.533628129194922
+   }
+  },
+  "LF- 300Q4W": {
+   "max_ratio": 1.9999999660528625,
+   "ess_frac": 0.500055830642554,
+   "cal_means": [
+    -50.08921152851293,
+    -61.23789334082381,
+    -65.95128885284282
+   ],
+   "target_vals": {
+    "300Q4W": -60.393519571507525,
+    "600Q12W": -14.795045043909425
+   }
+  },
+  "LF+ 600Q12W": {
+   "max_ratio": 1.999999917876591,
+   "ess_frac": 0.5000446866901,
+   "cal_means": [
+    -50.08921151541786,
+    -61.23789334057278,
+    -66.00235398040742
+   ],
+   "target_vals": {
+    "300Q4W": -55.2550358800862,
+    "600Q12W": -5.512886756571098
+   }
+  },
+  "LF- 600Q12W": {
+   "max_ratio": 1.9999999734079508,
+   "ess_frac": 0.5000446866900996,
+   "cal_means": [
+    -50.14918565138584,
+    -61.182285581990605,
+    -65.95128885386856
+   ],
+   "target_vals": {
+    "300Q4W": -58.5268371237542,
+    "600Q12W": -19.815573373971397
+   }
+  }
+ },
+ "summary": [
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "box",
+   "coverage": 0.984,
+   "median_width": 14.418392361208959,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "lr196",
+   "coverage": 0.972,
+   "median_width": 12.725465722564255,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "lr1645",
+   "coverage": 0.932,
+   "median_width": 11.932885710499612,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "proj",
+   "coverage": 0.992,
+   "median_width": 14.633497725924645,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "box",
+   "coverage": 0.944,
+   "median_width": 17.794636082981988,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "lr196",
+   "coverage": 0.958,
+   "median_width": 15.444746987448504,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "lr1645",
+   "coverage": 0.926,
+   "median_width": 14.10803522924795,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "proj",
+   "coverage": 0.968,
+   "median_width": 18.476833950716987,
+   "n": 500,
+   "empty": 1
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "box",
+   "coverage": 0.994,
+   "median_width": 16.798835677843176,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "lr196",
+   "coverage": 0.968,
+   "median_width": 16.474873928928822,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "lr1645",
+   "coverage": 0.922,
+   "median_width": 16.13647727988153,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "proj",
+   "coverage": 0.996,
+   "median_width": 17.185928614145585,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "box",
+   "coverage": 0.972,
+   "median_width": 17.731046052614268,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "lr196",
+   "coverage": 0.946,
+   "median_width": 17.270360561639034,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "lr1645",
+   "coverage": 0.898,
+   "median_width": 16.78986346575186,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF+ 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "proj",
+   "coverage": 0.982,
+   "median_width": 18.1476987330514,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "box",
+   "coverage": 0.988,
+   "median_width": 13.723273056315278,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "lr196",
+   "coverage": 0.982,
+   "median_width": 12.24639157774574,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "lr1645",
+   "coverage": 0.956,
+   "median_width": 11.550630370785395,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "proj",
+   "coverage": 0.994,
+   "median_width": 13.931467493735813,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "box",
+   "coverage": 0.982,
+   "median_width": 16.94589231339495,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "lr196",
+   "coverage": 0.978,
+   "median_width": 14.709429797968674,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "lr1645",
+   "coverage": 0.956,
+   "median_width": 13.542545521226145,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 300Q4W",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "proj",
+   "coverage": 0.994,
+   "median_width": 17.45122028392184,
+   "n": 500,
+   "empty": 1
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "box",
+   "coverage": 0.984,
+   "median_width": 17.519648686859796,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "lr196",
+   "coverage": 0.944,
+   "median_width": 17.066979094483557,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "lr1645",
+   "coverage": 0.894,
+   "median_width": 16.63582883815385,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "proj",
+   "coverage": 0.99,
+   "median_width": 17.881757489682222,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "box",
+   "coverage": 0.982,
+   "median_width": 18.500622252283982,
+   "n": 500,
+   "empty": 2
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "lr196",
+   "coverage": 0.976,
+   "median_width": 18.104832280704667,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "lr1645",
+   "coverage": 0.93,
+   "median_width": 17.60069638170802,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "LF- 600Q12W",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "proj",
+   "coverage": 0.984,
+   "median_width": 18.993666367152837,
+   "n": 500,
+   "empty": 4
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "box",
+   "coverage": 1.0,
+   "median_width": 14.050589371403511,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "lr196",
+   "coverage": 1.0,
+   "median_width": 12.412021504294415,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "lr1645",
+   "coverage": 0.998,
+   "median_width": 11.659489218500177,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "300Q4W",
+   "method": "proj",
+   "coverage": 1.0,
+   "median_width": 14.243567264819305,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "box",
+   "coverage": 1.0,
+   "median_width": 17.225062342930094,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "lr196",
+   "coverage": 1.0,
+   "median_width": 16.824630154239472,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "lr1645",
+   "coverage": 1.0,
+   "median_width": 16.427838799865395,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n100",
+   "target": "600Q12W",
+   "method": "proj",
+   "coverage": 1.0,
+   "median_width": 17.591078129410178,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "box",
+   "coverage": 0.99,
+   "median_width": 17.880433354047888,
+   "n": 500,
+   "empty": 2
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "lr196",
+   "coverage": 0.998,
+   "median_width": 15.23994681525939,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "lr1645",
+   "coverage": 0.994,
+   "median_width": 14.01258979704194,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "300Q4W",
+   "method": "proj",
+   "coverage": 0.994,
+   "median_width": 18.151129930684302,
+   "n": 500,
+   "empty": 2
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "box",
+   "coverage": 0.996,
+   "median_width": 18.24190586573644,
+   "n": 500,
+   "empty": 2
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "lr196",
+   "coverage": 1.0,
+   "median_width": 17.783474226601626,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "lr1645",
+   "coverage": 1.0,
+   "median_width": 17.27871732281115,
+   "n": 500,
+   "empty": 0
+  },
+  {
+   "truth": "REF",
+   "design": "n30",
+   "target": "600Q12W",
+   "method": "proj",
+   "coverage": 0.996,
+   "median_width": 18.675159230847683,
+   "n": 500,
+   "empty": 2
+  }
+ ]
+}

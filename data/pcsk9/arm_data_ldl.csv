@@ -1,0 +1,20 @@
+trial,nct,phase,regimen,statin,week,endpoint,pct_change,se,n,placebo_pct,placebo_se,interval,results_posted,note
+DFI11565,NCT01288443,2,50mg_Q2W_statin,1,12,trough,-39.6,3.2,30,-5.1,3.1,Q2W,2015-09-24,with atorvastatin; least-squares mean
+DFI11565,NCT01288443,2,100mg_Q2W_statin,1,12,trough,-64.2,3.1,31,-5.1,3.1,Q2W,2015-09-24,
+DFI11565,NCT01288443,2,150mg_Q2W_statin,1,12,trough,-72.4,3.2,29,-5.1,3.1,Q2W,2015-09-24,
+DFI11565,NCT01288443,2,200mg_Q4W_statin,1,12,trough,-43.2,3.3,28,-5.1,3.1,Q4W,2015-09-24,
+DFI11565,NCT01288443,2,300mg_Q4W_statin,1,12,trough,-47.7,3.2,30,-5.1,3.1,Q4W,2015-09-24,
+CL-1003,NCT01266876,2,150mg_Q2W_statin,1,12,trough,-67.9,4.9,16,-10.7,5.0,Q2W,2015-09-22,heterozygous familial hypercholesterolemia; statin with or without ezetimibe
+CL-1003,NCT01266876,2,150mg_Q4W_statin,1,12,trough,-28.9,5.1,15,-10.7,5.0,Q4W,2015-09-22,
+CL-1003,NCT01266876,2,200mg_Q4W_statin,1,12,trough,-31.5,4.9,16,-10.7,5.0,Q4W,2015-09-22,
+CL-1003,NCT01266876,2,300mg_Q4W_statin,1,12,trough,-42.5,5.1,15,-10.7,5.0,Q4W,2015-09-22,
+DFI11566,NCT01288469,2,150mg_Q2W_statin,1,8,trough,-66.2,3.5,29,,,Q2W,2015-09-24,atorvastatin 10 mg group (the group whose statin dose was unchanged)
+MONO,NCT01644474,3,75mg_Q2W_nostatin,0,12,trough,-48.1,2.6,52,,,Q2W,2015-11-06,monotherapy; intention-to-treat analysis
+CHOICE I,NCT01926782,3,75mg_Q2W_nostatin,0,12,trough,-53.9,2.7,37,-0.5,2.0,Q2W,2017-03-21,week 12 (before dose adjustment)
+CHOICE I,NCT01926782,3,300mg_Q4W_nostatin,0,12,trough,-60.0,1.4,141,-0.5,2.0,Q4W,2017-03-21,
+CHOICE I,NCT01926782,3,75mg_Q2W_statin,1,12,trough,-47.3,2.8,75,1.4,1.9,Q2W,2017-03-21,
+CHOICE I,NCT01926782,3,300mg_Q4W_statin,1,12,trough,-58.0,1.4,302,1.4,1.9,Q4W,2017-03-21,
+CHOICE II,NCT02023879,3,75mg_Q2W_nostatin,0,12,trough,-51.5,1.6,115,3.6,2.3,Q2W,2017-03-15,patients not on statins
+CHOICE II,NCT02023879,3,150mg_Q4W_nostatin,0,12,trough,-44.8,2.3,57,3.6,2.3,Q4W,2017-03-15,
+CHOICE II,NCT02023879,3,75mg_Q2W_nostatin,0,12,avg9to12,-54.1,1.3,115,3.6,1.9,Q2W,2017-03-15,average of weeks 9 to 12
+CHOICE II,NCT02023879,3,150mg_Q4W_nostatin,0,12,avg9to12,-55.0,1.9,57,3.6,1.9,Q4W,2017-03-15,average of weeks 9 to 12

@@ -1,0 +1,593 @@
+{
+ "source_script": "g_pool_free_tol.py (feasibility, certificates, bounds), g_fig3a_digitize.py (Figure 3a readings); summarized by g_make_results.py",
+ "pool": "cohort_pub_n100000_s1.npz, 100,000 virtual patients, box form",
+ "tolerance_rule": "tau_j = 1.96 SE_j + delta_c(j); SE_j from the fixed table of version 1 (tolerance_E.json)",
+ "delta": {
+  "mean_EASI_points": 2.1,
+  "EASI75_percentage_points": 7.4,
+  "baseline_mean_relative": 0.11025138028772224,
+  "baseline_second_moment_relative": 0.21337816920561736,
+  "sources": {
+   "efficacy": "Miyano et al., medRxiv 2021.02.08.21251317 v2, Section 3.2: root mean square errors of mean EASI and EASI-75 between simulated and reference data were 2.1 (out of 72) and 7.4%; unweighted versions J5 and J6 of supplement eqs S23-S24",
+   "baseline": "same preprint, Figure 3a: simulated (1,000 virtual patients) against reference means and SDs of 13 baseline factors; reference values from supplement Table S2; root mean square relative error over the 13 factors"
+  },
+  "figure3a_reading": {
+   "units_per_pixel": 0.07132785920773799,
+   "axis_fit_max_residual_px": 0.7672533234871763,
+   "reference_bar_check": {
+    "ref_mean_abs_err_max": 1.9997957311060346,
+    "ref_mean_abs_err_median": 0.0720048470606045,
+    "ref_sd_abs_err_max": 2.072336070396131,
+    "ref_sd_abs_err_median": 0.09687156262562979,
+    "px_in_units": 0.07132785920773799
+   }
+  },
+  "baseline_rows": [
+   {
+    "factor": "EASI",
+    "ref_mean": 29.3,
+    "sim_mean": 29.845331529612373,
+    "rel_err_mean": 0.018611997597691898,
+    "ref_m2": 1064.613449,
+    "sim_m2": 1066.7566205293754,
+    "rel_err_m2": 0.0020130983047307177
+   },
+   {
+    "factor": "Th1",
+    "ref_mean": 3.1,
+    "sim_mean": 3.240040045126105,
+    "rel_err_mean": 0.045174208105195165,
+    "ref_m2": 14.053664000000001,
+    "sim_m2": 15.230658464113333,
+    "rel_err_m2": 0.08375000740826957
+   },
+   {
+    "factor": "Th2",
+    "ref_mean": 8.7,
+    "sim_mean": 8.518301626498715,
+    "rel_err_mean": -0.020884870517388972,
+    "ref_m2": 83.44065599999999,
+    "sim_m2": 108.46001625007585,
+    "rel_err_m2": 0.29984615952774707
+   },
+   {
+    "factor": "Th17",
+    "ref_mean": 2.0,
+    "sim_mean": 2.0274664385945593,
+    "rel_err_mean": 0.013733219297279664,
+    "ref_m2": 6.3104,
+    "sim_m2": 6.248710745148831,
+    "rel_err_m2": -0.00977580737372733
+   },
+   {
+    "factor": "Th22",
+    "ref_mean": 21.0,
+    "sim_mean": 20.71536555102191,
+    "rel_err_mean": -0.013554021379909,
+    "ref_m2": 774.7928999999999,
+    "sim_m2": 773.0524224556066,
+    "rel_err_m2": -0.002246377766746886
+   },
+   {
+    "factor": "IL4",
+    "ref_mean": 38.0,
+    "sim_mean": 37.83405176087903,
+    "rel_err_mean": -0.004367058924236109,
+    "ref_m2": 1849.6196,
+    "sim_m2": 1646.2687741302284,
+    "rel_err_m2": -0.10994197178153367
+   },
+   {
+    "factor": "IL13",
+    "ref_mean": 40.5,
+    "sim_mean": 40.25919897394212,
+    "rel_err_mean": -0.005945704347108162,
+    "ref_m2": 2154.6324000000004,
+    "sim_m2": 2296.751346437587,
+    "rel_err_m2": 0.06595971843623374
+   },
+   {
+    "factor": "IL17",
+    "ref_mean": 5.4,
+    "sim_mean": 5.451203680565983,
+    "rel_err_mean": 0.009482163067774508,
+    "ref_m2": 48.29187600000001,
+    "sim_m2": 49.272600057782896,
+    "rel_err_m2": 0.020308261741227164
+   },
+   {
+    "factor": "IL22",
+    "ref_mean": 3.0,
+    "sim_mean": 3.810662918788009,
+    "rel_err_mean": 0.27022097292933633,
+    "ref_m2": 22.8384,
+    "sim_m2": 34.078130371392724,
+    "rel_err_m2": 0.4921417599916248
+   },
+   {
+    "factor": "IL31",
+    "ref_mean": 2.0,
+    "sim_mean": 1.4568435649326554,
+    "rel_err_mean": -0.2715782175336723,
+    "ref_m2": 4.9604,
+    "sim_m2": 2.8550167165645686,
+    "rel_err_m2": -0.4244382072888137
+   },
+   {
+    "factor": "IFNg",
+    "ref_mean": 1.5,
+    "sim_mean": 1.3855157057249174,
+    "rel_err_mean": -0.07632286285005503,
+    "ref_m2": 3.1149,
+    "sim_m2": 2.916835816645559,
+    "rel_err_m2": -0.06358604878308806
+   },
+   {
+    "factor": "TSLP",
+    "ref_mean": 4.4,
+    "sim_mean": 4.595269370073127,
+    "rel_err_mean": 0.04437940228934693,
+    "ref_m2": 30.542336000000006,
+    "sim_m2": 32.35514925317427,
+    "rel_err_m2": 0.05935411270356864
+   },
+   {
+    "factor": "OX40L",
+    "ref_mean": 9.7,
+    "sim_mean": 9.802203092238003,
+    "rel_err_mean": 0.010536401261649824,
+    "ref_m2": 165.30672099999998,
+    "sim_m2": 129.05251685190464,
+    "rel_err_m2": -0.21931476184864465
+   }
+  ]
+ },
+ "tolerance_in_se_units_primary": {
+  "0.0": 2.275591591744068,
+  "0.25": 2.8900596402570065,
+  "0.5": 3.668065188474623,
+  "0.75": 6.219201690651941,
+  "1.0": 12.627822512344284
+ },
+ "reference_headline_pct": 21.740839533904253,
+ "definitions": {
+  "primary": {
+   "definition": "tolerance = 1.96 SE + delta_c on all 136 targets",
+   "reference_population_violations": {
+    "n_targets": 136,
+    "n": 8,
+    "by_kind": {
+     "mean": 0,
+     "m2": 0,
+     "a": 4,
+     "b": 4
+    },
+    "labels": [
+     "meanEASI:placebo@1",
+     "meanEASI:dupilumab@1",
+     "EASI75:dupilumab@1",
+     "meanEASI:dupilumab@2",
+     "EASI75:dupilumab@2",
+     "meanEASI:dupilumab@4",
+     "EASI75:dupilumab@4",
+     "EASI75:dupilumab@6"
+    ],
+    "max_excess_se": 22.80194014316909,
+    "dropped_targets": []
+   },
+   "grid": {
+    "one-sided Gamma=1.5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 1.5714891609976815,
+     "v1_bounds_set_E_pct": [
+      0.1,
+      32.7
+     ]
+    },
+    "one-sided Gamma=2": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 1.5295560024927248,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      43.8
+     ]
+    },
+    "one-sided Gamma=3": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 1.8024547876330113,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      65.4
+     ]
+    },
+    "one-sided Gamma=5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 0.44723023726090283,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      96.5
+     ]
+    },
+    "two-sided Lambda=1.5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.578244341005916,
+     "v1_bounds_set_E_pct": [
+      14.5,
+      32.7
+     ]
+    },
+    "two-sided Lambda=2": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.018157862201643,
+     "v1_bounds_set_E_pct": [
+      10.9,
+      43.5
+     ]
+    },
+    "two-sided Lambda=3": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.302719781273963,
+     "v1_bounds_set_E_pct": [
+      7.2,
+      62.7
+     ]
+    },
+    "two-sided Lambda=5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 0.8274556692574233,
+     "v1_bounds_set_E_pct": [
+      4.3,
+      84.3
+     ]
+    }
+   },
+   "smallest_feasible_limit": {
+    "one-sided Gamma": {
+     "infeasible_at": 6.59039800633032,
+     "feasible_at": 6.626183215798706
+    },
+    "two-sided Lambda": {
+     "infeasible_at": 7.879904225539432,
+     "feasible_at": 7.922691326262468
+    }
+   },
+   "beyond_grid": {
+    "one-sided Gamma=10": {
+     "lower_inner_pct": 2.8218786267053733e-08,
+     "lower_outer_pct": 0.0,
+     "upper_inner_pct": 99.99999942090267,
+     "upper_outer_pct": 100.0,
+     "lower_refined": false,
+     "upper_refined": false,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      100.0
+     ],
+     "nonresponder_share_min": 0.2307582630835875,
+     "nonresponder_share_max": 0.4245837725944585
+    },
+    "two-sided Lambda=10": {
+     "lower_inner_pct": 3.4368938707210916,
+     "lower_outer_pct": 3.432953275649859,
+     "upper_inner_pct": 93.43545311315,
+     "upper_outer_pct": 93.43545637054613,
+     "lower_refined": true,
+     "upper_refined": false,
+     "v1_bounds_set_E_pct": null,
+     "nonresponder_share_min": 0.23075826731462887,
+     "nonresponder_share_max": 0.4245837737274597
+    }
+   }
+  },
+  "half_delta": {
+   "definition": "pre-specified sensitivity value: delta_c halved, all 136 targets",
+   "reference_population_violations": {
+    "n_targets": 136,
+    "n": 11,
+    "by_kind": {
+     "mean": 0,
+     "m2": 0,
+     "a": 7,
+     "b": 4
+    },
+    "labels": [
+     "meanEASI:placebo@1",
+     "meanEASI:placebo@2",
+     "meanEASI:dupilumab@1",
+     "EASI75:dupilumab@1",
+     "meanEASI:dupilumab@2",
+     "EASI75:dupilumab@2",
+     "meanEASI:dupilumab@4",
+     "EASI75:dupilumab@4",
+     "meanEASI:dupilumab@6",
+     "EASI75:dupilumab@6",
+     "meanEASI:tralokinumab@2"
+    ],
+    "max_excess_se": 27.424837065957814,
+    "dropped_targets": []
+   },
+   "grid": {
+    "one-sided Gamma=1.5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.062537878874656,
+     "v1_bounds_set_E_pct": [
+      0.1,
+      32.7
+     ]
+    },
+    "one-sided Gamma=2": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 1.709366851741378,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      43.8
+     ]
+    },
+    "one-sided Gamma=3": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.3172590346196165,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      65.4
+     ]
+    },
+    "one-sided Gamma=5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 1.8905094064757357,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      96.5
+     ]
+    },
+    "two-sided Lambda=1.5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 3.30796982512666,
+     "v1_bounds_set_E_pct": [
+      14.5,
+      32.7
+     ]
+    },
+    "two-sided Lambda=2": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.0972092808747895,
+     "v1_bounds_set_E_pct": [
+      10.9,
+      43.5
+     ]
+    },
+    "two-sided Lambda=3": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 2.5166070670744,
+     "v1_bounds_set_E_pct": [
+      7.2,
+      62.7
+     ]
+    },
+    "two-sided Lambda=5": {
+     "feasibility": "infeasible (certified)",
+     "max_violation_lower_bound_se": 1.715534275204955,
+     "v1_bounds_set_E_pct": [
+      4.3,
+      84.3
+     ]
+    }
+   },
+   "smallest_feasible_limit": {
+    "one-sided Gamma": {
+     "infeasible_at": 27.240210460521038,
+     "feasible_at": 27.488873508531743
+    },
+    "two-sided Lambda": {
+     "infeasible_at": 30.10383222591331,
+     "feasible_at": 30.37863592792389
+    }
+   },
+   "beyond_grid": {}
+  },
+  "weeks8": {
+   "definition": "sensitivity added after the primary result: delta_c as primary, on the 90 targets of set S8 (26 baseline targets and the efficacy targets from week 8 onward, which the original calibration weighted 10:1)",
+   "reference_population_violations": {
+    "n_targets": 90,
+    "n": 0,
+    "by_kind": {
+     "mean": 0,
+     "m2": 0,
+     "a": 0,
+     "b": 0
+    },
+    "labels": [],
+    "max_excess_se": -1.3369986805225371,
+    "dropped_targets": [
+     "meanEASI:placebo@1",
+     "EASI75:placebo@1",
+     "meanEASI:placebo@2",
+     "EASI75:placebo@2",
+     "meanEASI:placebo@4",
+     "EASI75:placebo@4",
+     "meanEASI:placebo@6",
+     "EASI75:placebo@6",
+     "meanEASI:dupilumab@1",
+     "EASI75:dupilumab@1",
+     "meanEASI:dupilumab@2",
+     "EASI75:dupilumab@2",
+     "meanEASI:dupilumab@4",
+     "EASI75:dupilumab@4",
+     "meanEASI:dupilumab@6",
+     "EASI75:dupilumab@6",
+     "meanEASI:lebrikizumab@4",
+     "EASI75:lebrikizumab@4",
+     "meanEASI:tralokinumab@2",
+     "EASI75:tralokinumab@2",
+     "meanEASI:tralokinumab@4",
+     "EASI75:tralokinumab@4",
+     "meanEASI:tralokinumab@6",
+     "EASI75:tralokinumab@6",
+     "meanEASI:secukinumab@4",
+     "EASI75:secukinumab@4",
+     "meanEASI:nemolizumab@1",
+     "EASI75:nemolizumab@1",
+     "meanEASI:nemolizumab@2",
+     "EASI75:nemolizumab@2",
+     "meanEASI:nemolizumab@4",
+     "EASI75:nemolizumab@4",
+     "meanEASI:GBR830@1",
+     "EASI75:GBR830@1",
+     "meanEASI:GBR830@2",
+     "EASI75:GBR830@2",
+     "meanEASI:GBR830@3",
+     "EASI75:GBR830@3",
+     "meanEASI:GBR830@4",
+     "EASI75:GBR830@4",
+     "meanEASI:GBR830@5",
+     "EASI75:GBR830@5",
+     "meanEASI:GBR830@6",
+     "EASI75:GBR830@6",
+     "meanEASI:GBR830@7",
+     "EASI75:GBR830@7"
+    ]
+   },
+   "grid": {
+    "one-sided Gamma=1.5": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      0.1,
+      32.7
+     ],
+     "lower_inner_pct": 1.5896046255317188e-07,
+     "lower_outer_pct": 0.0,
+     "upper_inner_pct": 39.73342918057253,
+     "upper_outer_pct": 39.73343065115874,
+     "ess_frac_lower": 0.8672523352884013,
+     "ess_frac_upper": 0.9371001797595875,
+     "nonresponder_share_min": 0.29231051360569327,
+     "nonresponder_share_max": 0.42458377324215
+    },
+    "one-sided Gamma=2": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      43.8
+     ],
+     "lower_inner_pct": 1.4425418372275696e-06,
+     "lower_outer_pct": 0.0,
+     "upper_inner_pct": 55.07199791932843,
+     "upper_outer_pct": 55.072001616538174,
+     "ess_frac_lower": 0.8521909103253462,
+     "ess_frac_upper": 0.8421438969330901,
+     "nonresponder_share_min": 0.28119550564179324,
+     "nonresponder_share_max": 0.42458378487469767
+    },
+    "one-sided Gamma=3": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      65.4
+     ],
+     "lower_inner_pct": 5.339371577694728e-08,
+     "lower_outer_pct": 0.0,
+     "upper_inner_pct": 87.65517757973758,
+     "upper_outer_pct": 87.65517864465718,
+     "ess_frac_lower": 0.8612545737840178,
+     "ess_frac_upper": 0.625306530574613,
+     "nonresponder_share_min": 0.2650043087902057,
+     "nonresponder_share_max": 0.42458377203013825
+    },
+    "one-sided Gamma=5": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      0.0,
+      96.5
+     ],
+     "lower_inner_pct": 8.085647275908135e-09,
+     "lower_outer_pct": 0.0,
+     "upper_inner_pct": 99.99999959240617,
+     "upper_outer_pct": 100.0,
+     "ess_frac_lower": 0.861233650393955,
+     "ess_frac_upper": 0.5267497760621814,
+     "nonresponder_share_min": 0.2498243097550651,
+     "nonresponder_share_max": 0.4245837720211495
+    },
+    "two-sided Lambda=1.5": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      14.5,
+      32.7
+     ],
+     "lower_inner_pct": 12.157789266367201,
+     "lower_outer_pct": 12.157788375681962,
+     "upper_inner_pct": 38.46391609477257,
+     "upper_outer_pct": 38.4639161068461,
+     "ess_frac_lower": 0.9538249795794376,
+     "ess_frac_upper": 0.9479681962925789,
+     "nonresponder_share_min": 0.2923105348919789,
+     "nonresponder_share_max": 0.42458377318245555
+    },
+    "two-sided Lambda=2": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      10.9,
+      43.5
+     ],
+     "lower_inner_pct": 9.1183419856627,
+     "lower_outer_pct": 9.118341182690088,
+     "upper_inner_pct": 52.63408010591226,
+     "upper_outer_pct": 52.63408360344025,
+     "ess_frac_lower": 0.9356774994499042,
+     "ess_frac_upper": 0.8648764918927642,
+     "nonresponder_share_min": 0.28119553535706965,
+     "nonresponder_share_max": 0.4245837956365774
+    },
+    "two-sided Lambda=3": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      7.2,
+      62.7
+     ],
+     "lower_inner_pct": 6.078894652194355,
+     "lower_outer_pct": 6.078892537060404,
+     "upper_inner_pct": 71.43062143456191,
+     "upper_outer_pct": 71.43062161680565,
+     "ess_frac_lower": 0.914565537848869,
+     "ess_frac_upper": 0.6963405609282355,
+     "nonresponder_share_min": 0.26500429738966724,
+     "nonresponder_share_max": 0.424583772102835
+    },
+    "two-sided Lambda=5": {
+     "feasibility": "feasible",
+     "max_violation_lower_bound_se": 0.0,
+     "v1_bounds_set_E_pct": [
+      4.3,
+      84.3
+     ],
+     "lower_inner_pct": 3.6473367732235467,
+     "lower_outer_pct": 3.647328259342501,
+     "upper_inner_pct": 86.87090656595127,
+     "upper_outer_pct": 86.87090737715225,
+     "ess_frac_lower": 0.8945742954849089,
+     "ess_frac_upper": 0.4381358428112171,
+     "nonresponder_share_min": 0.2498242971201961,
+     "nonresponder_share_max": 0.42458377227650085
+    }
+   },
+   "smallest_feasible_limit": {
+    "one-sided Gamma": {
+     "infeasible_at": 1.0,
+     "feasible_at": 1.0
+    },
+    "two-sided Lambda": {
+     "infeasible_at": 1.0,
+     "feasible_at": 1.0
+    }
+   },
+   "beyond_grid": {}
+  }
+ },
+ "total_seconds": 59.3
+}

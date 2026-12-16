@@ -1,0 +1,284 @@
+{
+ "[\"pop\", \"dupilumab+OX40L\", 24, \"r75\"]|1.25|min": {
+  "target": [
+   "pop",
+   "dupilumab+OX40L",
+   24,
+   "r75"
+  ],
+  "gamma": 1.25,
+  "sense": "min",
+  "highs": 64.44872656446444,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": null
+ },
+ "[\"pop\", \"dupilumab+OX40L\", 24, \"r75\"]|1.25|max": {
+  "target": [
+   "pop",
+   "dupilumab+OX40L",
+   24,
+   "r75"
+  ],
+  "gamma": 1.25,
+  "sense": "max",
+  "highs": 68.83316666665058,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": null
+ },
+ "[\"pop\", \"dupilumab+OX40L\", 24, \"r75\"]|1.5|min": {
+  "target": [
+   "pop",
+   "dupilumab+OX40L",
+   24,
+   "r75"
+  ],
+  "gamma": 1.5,
+  "sense": "min",
+  "highs": 64.37546301110314,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": {
+   "val": 64.37546472931102,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"pop\", \"dupilumab+OX40L\", 24, \"r75\"]|1.5|max": {
+  "target": [
+   "pop",
+   "dupilumab+OX40L",
+   24,
+   "r75"
+  ],
+  "gamma": 1.5,
+  "sense": "max",
+  "highs": 69.77900000001544,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": {
+   "val": 69.7789999928045,
+   "feasible": true,
+   "status": "optimal"
+  }
+ },
+ "[\"pop\", \"dupilumab+OX40L\", 24, \"r75\"]|2.0|min": {
+  "target": [
+   "pop",
+   "dupilumab+OX40L",
+   24,
+   "r75"
+  ],
+  "gamma": 2.0,
+  "sense": "min",
+  "highs": 64.37166666667876,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": null
+ },
+ "[\"pop\", \"dupilumab+OX40L\", 24, \"r75\"]|2.0|max": {
+  "target": [
+   "pop",
+   "dupilumab+OX40L",
+   24,
+   "r75"
+  ],
+  "gamma": 2.0,
+  "sense": "max",
+  "highs": 71.67066666667226,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": null
+ },
+ "[\"cond\", \"dupilumab+OX40L\", 24, \"dupilumab\", 24]|1.25|min": {
+  "target": [
+   "cond",
+   "dupilumab+OX40L",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.25,
+  "sense": "min",
+  "highs": 0.20142668019115836,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 0.20143034961031442,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"cond\", \"dupilumab+OX40L\", 24, \"dupilumab\", 24]|1.25|max": {
+  "target": [
+   "cond",
+   "dupilumab+OX40L",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.25,
+  "sense": "max",
+  "highs": 12.185901921107085,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": {
+   "val": 12.185901918978368,
+   "feasible": true,
+   "status": "optimal"
+  }
+ },
+ "[\"cond\", \"dupilumab+OX40L\", 24, \"dupilumab\", 24]|1.5|min": {
+  "target": [
+   "cond",
+   "dupilumab+OX40L",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.5,
+  "sense": "min",
+  "highs": 0.000966737969965792,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 0.0009827826479084007,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"cond\", \"dupilumab+OX40L\", 24, \"dupilumab\", 24]|1.5|max": {
+  "target": [
+   "cond",
+   "dupilumab+OX40L",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.5,
+  "sense": "max",
+  "highs": 14.656462681086976,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 14.656462592368616,
+   "feasible": true,
+   "status": "optimal"
+  }
+ },
+ "[\"cond\", \"dupilumab+OX40L\", 24, \"dupilumab\", 24]|2.0|min": {
+  "target": [
+   "cond",
+   "dupilumab+OX40L",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 2.0,
+  "sense": "min",
+  "highs": 0.0,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 1.4465830292478923e-07,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"cond\", \"dupilumab+OX40L\", 24, \"dupilumab\", 24]|2.0|max": {
+  "target": [
+   "cond",
+   "dupilumab+OX40L",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 2.0,
+  "sense": "max",
+  "highs": 19.631576956536545,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 19.631576841175004,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"cond\", \"IL13+IL22\", 24, \"dupilumab\", 24]|1.25|min": {
+  "target": [
+   "cond",
+   "IL13+IL22",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.25,
+  "sense": "min",
+  "highs": null,
+  "highs_status": 4,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 2.968358228865113,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"cond\", \"IL13+IL22\", 24, \"dupilumab\", 24]|1.25|max": {
+  "target": [
+   "cond",
+   "IL13+IL22",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.25,
+  "sense": "max",
+  "highs": 27.928960183346756,
+  "highs_status": 0,
+  "iters": 1,
+  "ipm_rerun": {
+   "val": 27.92896017556872,
+   "feasible": true,
+   "status": "optimal"
+  }
+ },
+ "[\"cond\", \"IL13+IL22\", 24, \"dupilumab\", 24]|1.5|min": {
+  "target": [
+   "cond",
+   "IL13+IL22",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.5,
+  "sense": "min",
+  "highs": 0.10077880326521191,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 0.10077926016275836,
+   "feasible": true,
+   "status": "inaccurate"
+  }
+ },
+ "[\"cond\", \"IL13+IL22\", 24, \"dupilumab\", 24]|1.5|max": {
+  "target": [
+   "cond",
+   "IL13+IL22",
+   24,
+   "dupilumab",
+   24
+  ],
+  "gamma": 1.5,
+  "sense": "max",
+  "highs": 33.591256954051815,
+  "highs_status": 0,
+  "iters": 2,
+  "ipm_rerun": {
+   "val": 33.59125684324474,
+   "feasible": true,
+   "status": "optimal"
+  }
+ }
+}

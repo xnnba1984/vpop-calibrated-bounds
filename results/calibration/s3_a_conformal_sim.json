@@ -1,0 +1,188 @@
+{
+ "S1 random direction": {
+  "conformal Γ̂ (compatible version)": {
+   "comp": 0.925,
+   "inside": 0.405,
+   "cover": 0.5066666666666667,
+   "width": 5.947037281257533,
+   "wrong": 0.025833333333333333,
+   "unc": 0.019166666666666665
+  },
+  "conformal Γ̂ (inside version)": {
+   "comp": 0.9966666666666667,
+   "inside": 0.8866666666666667,
+   "cover": 0.9825,
+   "width": 13.072920426121097,
+   "wrong": 0.005,
+   "unc": 0.45166666666666666
+  },
+  "fixed Γ=2": {
+   "comp": 0.9991666666666666,
+   "inside": 0.935,
+   "cover": 0.9983333333333333,
+   "width": 15.012060231031118,
+   "wrong": 0.0,
+   "unc": 0.5941666666666666
+  },
+  "fixed Γ=3": {
+   "comp": 0.9991666666666666,
+   "inside": 0.9766666666666667,
+   "cover": 0.9983333333333333,
+   "width": 18.171605259121602,
+   "wrong": 0.0,
+   "unc": 0.8008333333333333
+  },
+  "oracle: true Γ_t": {
+   "comp": 0.9991666666666666,
+   "inside": 0.9025,
+   "cover": 0.9958333333333333,
+   "width": 14.692255492264703,
+   "wrong": 0.0,
+   "unc": 0.465
+  },
+  "single population": {
+   "comp": 0.8925,
+   "wrong": 0.024166666666666666,
+   "rmse": 2.0562266652865904,
+   "bias": -0.3193883018144686
+  },
+  "rule B (earlier stage)": {
+   "gamma_median": 1.25,
+   "comp": 1.0,
+   "inside": 0.86,
+   "cover": 1.0,
+   "width": 10.36857032303017
+  },
+  "rule C (earlier stage)": {
+   "gamma_median": 1.25,
+   "comp": 0.995,
+   "inside": 0.8,
+   "cover": 0.975,
+   "width": 9.607829101244398
+  }
+ },
+ "S2 common direction": {
+  "conformal Γ̂ (compatible version)": {
+   "comp": 0.9266666666666666,
+   "inside": 0.5241666666666667,
+   "cover": 0.6566666666666666,
+   "width": 8.614527337028658,
+   "wrong": 0.08083333333333333,
+   "unc": 0.045
+  },
+  "conformal Γ̂ (inside version)": {
+   "comp": 0.9966666666666667,
+   "inside": 0.8866666666666667,
+   "cover": 0.9666666666666667,
+   "width": 14.247973901023023,
+   "wrong": 0.01,
+   "unc": 0.5066666666666667
+  },
+  "fixed Γ=2": {
+   "comp": 1.0,
+   "inside": 0.9166666666666666,
+   "cover": 0.9983333333333333,
+   "width": 14.931135042850784,
+   "wrong": 0.0,
+   "unc": 0.5633333333333334
+  },
+  "fixed Γ=3": {
+   "comp": 1.0,
+   "inside": 0.965,
+   "cover": 1.0,
+   "width": 18.119580061886584,
+   "wrong": 0.0,
+   "unc": 0.7358333333333333
+  },
+  "oracle: true Γ_t": {
+   "comp": 0.9975,
+   "inside": 0.8983333333333333,
+   "cover": 0.9983333333333333,
+   "width": 14.5511804357234,
+   "wrong": 0.0,
+   "unc": 0.42333333333333334
+  },
+  "single population": {
+   "comp": 0.7925,
+   "wrong": 0.08666666666666667,
+   "rmse": 3.6237813369649885,
+   "bias": -0.5321152911801267
+  },
+  "rule B (earlier stage)": {
+   "gamma_median": 1.5,
+   "comp": 1.0,
+   "inside": 0.815,
+   "cover": 0.945,
+   "width": 10.823721519493496
+  },
+  "rule C (earlier stage)": {
+   "gamma_median": 1.25,
+   "comp": 0.995,
+   "inside": 0.71,
+   "cover": 0.885,
+   "width": 9.687073774019233
+  }
+ },
+ "S3 common unseen direction": {
+  "conformal Γ̂ (compatible version)": {
+   "comp": 0.9283333333333333,
+   "inside": 0.3225,
+   "cover": 0.3975,
+   "width": 7.347181255572554,
+   "wrong": 0.0,
+   "unc": 0.059166666666666666
+  },
+  "conformal Γ̂ (inside version)": {
+   "comp": 0.995,
+   "inside": 0.8758333333333334,
+   "cover": 0.9458333333333333,
+   "width": 16.7905308664889,
+   "wrong": 0.0,
+   "unc": 0.6791666666666667
+  },
+  "fixed Γ=2": {
+   "comp": 0.995,
+   "inside": 0.8458333333333333,
+   "cover": 0.9625,
+   "width": 15.58861928995507,
+   "wrong": 0.0,
+   "unc": 0.6358333333333334
+  },
+  "fixed Γ=3": {
+   "comp": 0.9991666666666666,
+   "inside": 0.9158333333333334,
+   "cover": 0.99,
+   "width": 18.7765908548166,
+   "wrong": 0.0,
+   "unc": 0.8733333333333333
+  },
+  "oracle: true Γ_t": {
+   "comp": 0.9983333333333333,
+   "inside": 0.895,
+   "cover": 0.995,
+   "width": 17.737627710699513,
+   "wrong": 0.0,
+   "unc": 0.7125
+  },
+  "single population": {
+   "comp": 0.8466666666666667,
+   "wrong": 0.0,
+   "rmse": 3.5363920284279864,
+   "bias": -3.0169154399152682
+  },
+  "rule B (earlier stage)": {
+   "gamma_median": 1.25,
+   "comp": 1.0,
+   "inside": 0.715,
+   "cover": 0.83,
+   "width": 10.478710573094371
+  },
+  "rule C (earlier stage)": {
+   "gamma_median": 1.25,
+   "comp": 0.995,
+   "inside": 0.62,
+   "cover": 0.77,
+   "width": 10.065345902397983
+  }
+ }
+}

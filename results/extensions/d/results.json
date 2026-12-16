@@ -1,0 +1,279 @@
+{
+ "source_scripts": [
+  "d_sim.py",
+  "d_summarize.py"
+ ],
+ "base_records": "results/calibration/s3_a_partial.jsonl (S1, read-only)",
+ "settings": {
+  "base_S1_K5_n30": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 200,
+   "new_problems": 1200,
+   "bounds": {
+    "true_inside": 98.25,
+    "true_inside_mcse": 0.3621832642708976,
+    "obs_inside": 88.66666666666667,
+    "obs_inside_mcse": 0.5636484801335806,
+    "median_width": 13.072920426121097,
+    "median_width_mcse": 0.35514583182554166,
+    "fallback_to_grid_max": 31,
+    "median_ghat": 1.5
+   },
+   "error_band": {
+    "true_inside": 96.41666666666666,
+    "true_inside_mcse": 0.5133274053911675,
+    "obs_inside": 83.33333333333334,
+    "obs_inside_mcse": 7.870162355242804e-16,
+    "median_width": 11.749492380834926,
+    "median_width_mcse": 0.3133127850586874,
+    "band_undefined": 0
+   }
+  },
+  "v1_far_new_problem_600mg_Q12W": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 200,
+   "new_problems": 1200,
+   "bounds": {
+    "true_inside": 98.16666666666667,
+    "true_inside_mcse": 0.4225299357702349,
+    "obs_inside": 93.66666666666667,
+    "obs_inside_mcse": 0.8483570353383957,
+    "median_width": 13.45024587350692,
+    "median_width_mcse": 1.351998359097131,
+    "fallback_to_grid_max": 31,
+    "median_ghat": 1.5
+   },
+   "error_band": {
+    "true_inside": 98.5,
+    "true_inside_mcse": 0.4125001057475796,
+    "obs_inside": 89.41666666666667,
+    "obs_inside_mcse": 1.017555972090598,
+    "median_width": 11.749492380834923,
+    "median_width_mcse": 0.3133127850586875,
+    "band_undefined": 0
+   }
+  },
+  "base_same_replicates_as_v1": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 200,
+   "new_problems": 1200,
+   "bounds": {
+    "true_inside": 98.25,
+    "true_inside_mcse": 0.3621832642708976,
+    "obs_inside": 88.66666666666667,
+    "obs_inside_mcse": 0.5636484801335806,
+    "median_width": 13.072920426121097,
+    "median_width_mcse": 0.35514583182554166,
+    "fallback_to_grid_max": 31,
+    "median_ghat": 1.5
+   },
+   "error_band": {
+    "true_inside": 96.41666666666666,
+    "true_inside_mcse": 0.5133274053911675,
+    "obs_inside": 83.33333333333334,
+    "obs_inside_mcse": 7.870162355242804e-16,
+    "median_width": 11.749492380834926,
+    "median_width_mcse": 0.3133127850586874,
+    "band_undefined": 0
+   }
+  },
+  "v2_structural_error_hill_x0.8": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 200,
+   "new_problems": 1200,
+   "bounds": {
+    "true_inside": 97.66666666666667,
+    "true_inside_mcse": 0.4266394463678863,
+    "obs_inside": 89.08333333333334,
+    "obs_inside_mcse": 0.5616327298894552,
+    "median_width": 14.58554426181286,
+    "median_width_mcse": 0.15471961282792504,
+    "fallback_to_grid_max": 25,
+    "median_ghat": 2.0
+   },
+   "error_band": {
+    "true_inside": 93.25,
+    "true_inside_mcse": 0.8278504721526945,
+    "obs_inside": 83.33333333333334,
+    "obs_inside_mcse": 7.870162355242804e-16,
+    "median_width": 13.740432279220002,
+    "median_width_mcse": 0.3411537408221984,
+    "band_undefined": 0
+   }
+  },
+  "base_same_replicates_as_v2": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 200,
+   "new_problems": 1200,
+   "bounds": {
+    "true_inside": 98.25,
+    "true_inside_mcse": 0.3621832642708976,
+    "obs_inside": 88.66666666666667,
+    "obs_inside_mcse": 0.5636484801335806,
+    "median_width": 13.072920426121097,
+    "median_width_mcse": 0.35514583182554166,
+    "fallback_to_grid_max": 31,
+    "median_ghat": 1.5
+   },
+   "error_band": {
+    "true_inside": 96.41666666666666,
+    "true_inside_mcse": 0.5133274053911675,
+    "obs_inside": 83.33333333333334,
+    "obs_inside_mcse": 7.870162355242804e-16,
+    "median_width": 11.749492380834926,
+    "median_width_mcse": 0.3133127850586874,
+    "band_undefined": 0
+   }
+  },
+  "v3_K2": {
+   "K": 2,
+   "guarantee": 0.6666666666666666,
+   "replicates": 100,
+   "new_problems": 2100,
+   "bounds": {
+    "true_inside": 96.52380952380952,
+    "true_inside_mcse": 0.4052779439708747,
+    "obs_inside": 80.66666666666666,
+    "obs_inside_mcse": 0.6378719286477402,
+    "median_width": 10.325867220740623,
+    "median_width_mcse": 0.0969384729825693,
+    "fallback_to_grid_max": 28,
+    "median_ghat": 1.25
+   },
+   "error_band": {
+    "true_inside": 87.47619047619047,
+    "true_inside_mcse": 0.7765989240400573,
+    "obs_inside": 66.66666666666666,
+    "obs_inside_mcse": 2.2316322462394834e-15,
+    "median_width": 8.241359081092284,
+    "median_width_mcse": 0.24386775828432897,
+    "band_undefined": 0
+   }
+  },
+  "v3_K5": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 100,
+   "new_problems": 1800,
+   "bounds": {
+    "true_inside": 98.44444444444444,
+    "true_inside_mcse": 0.2855806432140072,
+    "obs_inside": 88.61111111111111,
+    "obs_inside_mcse": 0.47624057777157,
+    "median_width": 13.892838171123493,
+    "median_width_mcse": 0.3900793124841515,
+    "fallback_to_grid_max": 50,
+    "median_ghat": 2.0
+   },
+   "error_band": {
+    "true_inside": 96.66666666666667,
+    "true_inside_mcse": 0.4103049699311094,
+    "obs_inside": 83.33333333333334,
+    "obs_inside_mcse": 2.2316322462394834e-15,
+    "median_width": 11.858147513896611,
+    "median_width_mcse": 0.22941090886821022,
+    "band_undefined": 0
+   }
+  },
+  "v3_K10": {
+   "K": 10,
+   "guarantee": 0.9090909090909091,
+   "replicates": 100,
+   "new_problems": 2200,
+   "bounds": {
+    "true_inside": 99.45454545454545,
+    "true_inside_mcse": 0.14845392380504097,
+    "obs_inside": 93.0909090909091,
+    "obs_inside_mcse": 0.2541910165161937,
+    "median_width": 16.132353232257593,
+    "median_width_mcse": 0.2942436639772691,
+    "fallback_to_grid_max": 131,
+    "median_ghat": 2.5
+   },
+   "error_band": {
+    "true_inside": 98.86363636363636,
+    "true_inside_mcse": 0.24495067828896336,
+    "obs_inside": 90.9090909090909,
+    "obs_inside_mcse": 3.347448369359225e-15,
+    "median_width": 14.475961199852875,
+    "median_width_mcse": 0.38267310368300556,
+    "band_undefined": 0
+   }
+  },
+  "v3_K20": {
+   "K": 20,
+   "guarantee": 0.9523809523809523,
+   "replicates": 100,
+   "new_problems": 2100,
+   "bounds": {
+    "true_inside": 99.90476190476191,
+    "true_inside_mcse": 0.0670025210172809,
+    "obs_inside": 96.23809523809524,
+    "obs_inside_mcse": 0.2063492063492065,
+    "median_width": 18.747879741595128,
+    "median_width_mcse": 0.5514962259529622,
+    "fallback_to_grid_max": 261,
+    "median_ghat": 4.0
+   },
+   "error_band": {
+    "true_inside": 99.80952380952381,
+    "true_inside_mcse": 0.0937839931271107,
+    "obs_inside": 95.23809523809523,
+    "obs_inside_mcse": 1.1158161231197417e-15,
+    "median_width": 17.35574375933892,
+    "median_width_mcse": 0.5103572800824485,
+    "band_undefined": 0
+   }
+  },
+  "v4_n100_per_arm": {
+   "K": 5,
+   "guarantee": 0.8333333333333334,
+   "replicates": 200,
+   "new_problems": 1200,
+   "bounds": {
+    "true_inside": 97.58333333333333,
+    "true_inside_mcse": 0.41599611034130524,
+    "obs_inside": 92.75,
+    "obs_inside_mcse": 0.5857213622857338,
+    "median_width": 7.9349837039731135,
+    "median_width_mcse": 0.2314896444280464,
+    "fallback_to_grid_max": 0,
+    "median_ghat": 1.5
+   },
+   "error_band": {
+    "true_inside": 92.66666666666666,
+    "true_inside_mcse": 0.7714909029202257,
+    "obs_inside": 83.33333333333334,
+    "obs_inside_mcse": 7.870162355242804e-16,
+    "median_width": 6.86249813338236,
+    "median_width_mcse": 0.22518742432730057,
+    "band_undefined": 0
+   }
+  }
+ },
+ "structural_model": {
+  "hill_factor": 0.8,
+  "gamma_ref": 11.6,
+  "gamma_new": 9.28,
+  "max_abs_diff_ref_resim_Q2W": 1.1920928955078125e-05,
+  "max_abs_diff_ref_resim_target": 1.7881393432617188e-05,
+  "sim_seconds_ref": 7.5,
+  "ref_means": [
+   -50.11919858340174,
+   -61.210089461281896,
+   -65.97682141713798,
+   -56.89093650192022
+  ],
+  "new_means": [
+   -44.90137323498726,
+   -56.59187608014792,
+   -61.834296371378,
+   -52.30553508806974
+  ]
+ }
+}

@@ -1,0 +1,614 @@
+{
+ "outcomes": [
+  {
+   "trial": "DFI11565",
+   "problem": "DFI11565",
+   "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+   "obs": -43.2,
+   "se": 3.3,
+   "published": -48.09705554522574,
+   "single": -43.22752132395054,
+   "single_note": "",
+   "lo": -51.1897729846305,
+   "hi": -35.946073676432135,
+   "rule": "leave-one-trial-out Γ̂ = 3",
+   "past": [
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -64.69411109045149,
+    -31.5
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -59.82457687333931,
+    -26.63046577456177
+   ]
+  },
+  {
+   "trial": "DFI11565",
+   "problem": "DFI11565",
+   "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+   "obs": -47.7,
+   "se": 3.2,
+   "published": -56.82538615569472,
+   "single": -54.21251719939802,
+   "single_note": "",
+   "lo": -63.51398838718178,
+   "hi": -48.44465426700805,
+   "rule": "leave-one-trial-out Γ̂ = 3",
+   "past": [
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -73.42244170092047,
+    -40.22833061046898
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -70.80957274878679,
+    -37.61546165000925
+   ]
+  },
+  {
+   "trial": "CL-1003",
+   "problem": "CL-1003",
+   "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+   "obs": -28.9,
+   "se": 5.1,
+   "published": -41.733483968824146,
+   "single": -41.733483972614636,
+   "single_note": "",
+   "lo": -69.32303981756152,
+   "hi": -19.158059323281883,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 9.12538615569472,
+   "q_published_from": "DFI11565|300mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -50.858870124518866,
+    -32.608097813129426
+   ],
+   "q_single": 7.210496262954976,
+   "q_single_from": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+   "band_single": [
+    -48.94398023556961,
+    -34.52298770965966
+   ]
+  },
+  {
+   "trial": "CL-1003",
+   "problem": "CL-1003",
+   "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "obs": -31.5,
+   "se": 4.9,
+   "published": -48.09705554522574,
+   "single": -48.09705554938877,
+   "single_note": "",
+   "lo": -74.53840448557179,
+   "hi": -24.79606203848818,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 9.12538615569472,
+   "q_published_from": "DFI11565|300mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -57.22244170092046,
+    -38.97166938953102
+   ],
+   "q_single": 7.210496262954976,
+   "q_single_from": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+   "band_single": [
+    -55.307551812343746,
+    -40.886559286433794
+   ]
+  },
+  {
+   "trial": "CL-1003",
+   "problem": "CL-1003",
+   "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+   "obs": -42.5,
+   "se": 5.1,
+   "published": -56.82538615569472,
+   "single": -56.825386160220596,
+   "single_note": "",
+   "lo": -77.47123058429518,
+   "hi": -35.399916761847415,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 9.12538615569472,
+   "q_published_from": "DFI11565|300mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -65.95077231138944,
+    -47.7
+   ],
+   "q_single": 7.210496262954976,
+   "q_single_from": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+   "band_single": [
+    -64.03588242317556,
+    -49.61488989726562
+   ]
+  },
+  {
+   "trial": "CHOICE I",
+   "problem": "CHOICE I statin stratum",
+   "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+   "obs": -58.0,
+   "se": 1.4,
+   "published": -56.82538615569472,
+   "single": -52.35545870069666,
+   "single_note": "",
+   "lo": -60.72627386291301,
+   "hi": -32.95269421251796,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -73.42244170092047,
+    -40.22833061046898
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -68.95251425008543,
+    -35.75840315130789
+   ]
+  },
+  {
+   "trial": "CHOICE I",
+   "problem": "CHOICE I no-statin stratum",
+   "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+   "obs": -60.0,
+   "se": 1.4,
+   "published": -52.78950373689334,
+   "single": -52.789503737045024,
+   "single_note": "",
+   "lo": -65.64912094058333,
+   "hi": -44.42753842638879,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -69.38655928211908,
+    -36.192448191667594
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -69.3865592864338,
+    -36.192448187656254
+   ]
+  },
+  {
+   "trial": "CHOICE II",
+   "problem": "CHOICE II",
+   "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+   "obs": -44.8,
+   "se": 2.3,
+   "published": -40.49476676459114,
+   "single": -40.494766763393706,
+   "single_note": "",
+   "lo": -54.61207513548999,
+   "hi": -24.590340724450062,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -57.091822309816884,
+    -23.897711219365398
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -57.091822312782476,
+    -23.897711214004936
+   ]
+  },
+  {
+   "trial": "CHOICE II",
+   "problem": "CHOICE II",
+   "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+   "obs": -55.0,
+   "se": 1.9,
+   "published": -50.820839890918386,
+   "single": -50.82083988995562,
+   "single_note": "",
+   "lo": -56.999895739457756,
+   "hi": -44.22810061533902,
+   "rule": "leave-one-trial-out Γ̂ = 5",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -67.41789543614414,
+    -34.22378434569264
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -67.41789543934439,
+    -34.22378434056685
+   ]
+  },
+  {
+   "trial": "NIPPON",
+   "problem": "NIPPON",
+   "label": "NIPPON|150mg_Q4W_nostatin|w12|trough",
+   "obs": -43.8,
+   "se": 2.2,
+   "published": -40.49476676459114,
+   "single": -47.03238685304698,
+   "single_note": "",
+   "lo": -65.33412650699412,
+   "hi": -27.028064029535656,
+   "rule": "Γ̂ = 5 set from 5 problems (set before seeing the results)",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -57.091822309816884,
+    -23.897711219365398
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -63.62944240243575,
+    -30.43533130365821
+   ]
+  },
+  {
+   "trial": "NIPPON",
+   "problem": "NIPPON",
+   "label": "NIPPON|150mg_Q4W_nostatin|w12|avg10_12",
+   "obs": -54.2,
+   "se": 1.9,
+   "published": -48.38819952668001,
+   "single": -55.591376052168414,
+   "single_note": "",
+   "lo": -67.03625780052181,
+   "hi": -44.79687514936583,
+   "rule": "Γ̂ = 5 set from 5 problems (set before seeing the results)",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -64.98525507190575,
+    -31.79114398145427
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -72.18843160155718,
+    -38.994320502779644
+   ]
+  },
+  {
+   "trial": "MSC14864",
+   "problem": "MSC14864",
+   "label": "MSC14864|300mg_Q4W_statin|w12|trough",
+   "obs": -58.61,
+   "se": 3.11,
+   "published": -56.82538615569472,
+   "single": -56.82538615569472,
+   "single_note": "no data from this trial; single population = reference population",
+   "lo": -68.04855190038231,
+   "hi": -39.74596518262075,
+   "rule": "two-level model Γ0 = ΓB = 1.5",
+   "past": [
+    "DFI11565",
+    "CL-1003",
+    "CHOICE I statin stratum",
+    "CHOICE I no-statin stratum",
+    "CHOICE II"
+   ],
+   "q_published": 16.597055545225743,
+   "q_published_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_published": [
+    -73.42244170092047,
+    -40.22833061046898
+   ],
+   "q_single": 16.59705554938877,
+   "q_single_from": "CL-1003|200mg_Q4W_statin|w12|trough",
+   "band_single": [
+    -73.42244170508349,
+    -40.22833060630595
+   ]
+  }
+ ],
+ "summary": {
+  "oos7": {
+   "bounds": {
+    "n": 7,
+    "calls": 14,
+    "inside": 7,
+    "compatible": 7,
+    "width": [
+     27.77357965039505,
+     21.221582514194537,
+     30.021734411039926,
+     12.77179512411874,
+     38.30606247745847,
+     22.239382651155978,
+     28.302586717761557
+    ],
+    "settled": 3,
+    "wrong": 0,
+    "mean_width": 25.805246220874892
+   },
+   "band_single": {
+    "n": 7,
+    "calls": 14,
+    "inside": 7,
+    "compatible": 7,
+    "width": [
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877753
+    ],
+    "settled": 1,
+    "wrong": 0,
+    "mean_width": 33.19411109877754
+   },
+   "band_published": {
+    "n": 7,
+    "calls": 14,
+    "inside": 7,
+    "compatible": 7,
+    "width": [
+     33.19411109045149,
+     33.194111090451486,
+     33.194111090451486,
+     33.19411109045149,
+     33.194111090451486,
+     33.194111090451486,
+     33.19411109045149
+    ],
+    "settled": 2,
+    "wrong": 0,
+    "mean_width": 33.19411109045149
+   },
+   "point_single": {
+    "n": 7,
+    "calls": 14,
+    "inside": 0,
+    "compatible": 0,
+    "width": [],
+    "settled": 14,
+    "wrong": 0
+   },
+   "point_published": {
+    "n": 7,
+    "calls": 14,
+    "inside": 0,
+    "compatible": 0,
+    "width": [],
+    "settled": 14,
+    "wrong": 1
+   }
+  },
+  "all12": {
+   "bounds": {
+    "n": 12,
+    "calls": 24,
+    "inside": 11,
+    "compatible": 12,
+    "width": [
+     15.243699308198366,
+     15.069334120173735,
+     50.16498049427964,
+     49.74234244708361,
+     42.07131382244777,
+     27.77357965039505,
+     21.221582514194537,
+     30.021734411039926,
+     12.77179512411874,
+     38.30606247745847,
+     22.239382651155978,
+     28.302586717761557
+    ],
+    "settled": 4,
+    "wrong": 0,
+    "mean_width": 29.41069947819228
+   },
+   "band_single": {
+    "n": 12,
+    "calls": 24,
+    "inside": 9,
+    "compatible": 12,
+    "width": [
+     33.19411109877754,
+     33.19411109877754,
+     14.420992525909952,
+     14.420992525909952,
+     14.420992525909945,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877754,
+     33.19411109877753
+    ],
+    "settled": 4,
+    "wrong": 1,
+    "mean_width": 28.500831455560643
+   },
+   "band_published": {
+    "n": 12,
+    "calls": 24,
+    "inside": 9,
+    "compatible": 12,
+    "width": [
+     33.194111090451486,
+     33.19411109045149,
+     18.25077231138944,
+     18.25077231138944,
+     18.25077231138944,
+     33.19411109045149,
+     33.194111090451486,
+     33.194111090451486,
+     33.19411109045149,
+     33.194111090451486,
+     33.194111090451486,
+     33.19411109045149
+    ],
+    "settled": 4,
+    "wrong": 0,
+    "mean_width": 29.458276395685974
+   },
+   "point_single": {
+    "n": 12,
+    "calls": 24,
+    "inside": 0,
+    "compatible": 0,
+    "width": [],
+    "settled": 24,
+    "wrong": 4
+   },
+   "point_published": {
+    "n": 12,
+    "calls": 24,
+    "inside": 0,
+    "compatible": 0,
+    "width": [],
+    "settled": 24,
+    "wrong": 5
+   }
+  },
+  "inmodel5": {
+   "bounds": {
+    "n": 5,
+    "calls": 10,
+    "inside": 4,
+    "compatible": 5,
+    "width": [
+     15.243699308198366,
+     15.069334120173735,
+     50.16498049427964,
+     49.74234244708361,
+     42.07131382244777
+    ],
+    "settled": 1,
+    "wrong": 0,
+    "mean_width": 34.458334038436625
+   },
+   "band_single": {
+    "n": 5,
+    "calls": 10,
+    "inside": 2,
+    "compatible": 5,
+    "width": [
+     33.19411109877754,
+     33.19411109877754,
+     14.420992525909952,
+     14.420992525909952,
+     14.420992525909945
+    ],
+    "settled": 3,
+    "wrong": 1,
+    "mean_width": 21.930239955056987
+   },
+   "band_published": {
+    "n": 5,
+    "calls": 10,
+    "inside": 2,
+    "compatible": 5,
+    "width": [
+     33.194111090451486,
+     33.19411109045149,
+     18.25077231138944,
+     18.25077231138944,
+     18.25077231138944
+    ],
+    "settled": 2,
+    "wrong": 0,
+    "mean_width": 24.228107823014263
+   },
+   "point_single": {
+    "n": 5,
+    "calls": 10,
+    "inside": 0,
+    "compatible": 0,
+    "width": [],
+    "settled": 10,
+    "wrong": 4
+   },
+   "point_published": {
+    "n": 5,
+    "calls": 10,
+    "inside": 0,
+    "compatible": 0,
+    "width": [],
+    "settled": 10,
+    "wrong": 4
+   }
+  }
+ },
+ "narrower_single": 6,
+ "narrower_published": 6
+}

@@ -1,0 +1,456 @@
+{
+ "rows": [
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.25,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "min",
+   "val": 65.25694226983535,
+   "val_dual": 65.25694385840275,
+   "info": {
+    "kind": "linear",
+    "iters": 74,
+    "status": "optimal",
+    "slack": 3.009614698048752e-13,
+    "gap": 9.430597098907512e-09,
+    "pres": 1.700003857940755e-10
+   },
+   "sec": 8.8
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.25,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "max",
+   "val": 74.1314999931741,
+   "val_dual": 74.13150010054036,
+   "info": {
+    "kind": "linear",
+    "iters": 24,
+    "status": "optimal",
+    "slack": 2.62877670233407e-15,
+    "gap": 6.180899377573312e-10,
+    "pres": 7.07394736770625e-16
+   },
+   "sec": 2.9
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.5,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "min",
+   "val": 64.31403786439239,
+   "val_dual": 64.31402224398002,
+   "info": {
+    "kind": "linear",
+    "iters": 168,
+    "status": "inaccurate",
+    "slack": 4.045192394679389e-13,
+    "gap": 9.531056333841063e-08,
+    "pres": 8.197115677752808e-12
+   },
+   "sec": 20.3
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.5,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "max",
+   "val": 76.13699996482629,
+   "val_dual": 76.1370004969216,
+   "info": {
+    "kind": "linear",
+    "iters": 23,
+    "status": "optimal",
+    "slack": 1.1184538961762129e-14,
+    "gap": 3.027263792515422e-09,
+    "pres": 8.918884806309955e-16
+   },
+   "sec": 2.8
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 2.0,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "min",
+   "val": 64.22500021820983,
+   "val_dual": 64.22499816620218,
+   "info": {
+    "kind": "linear",
+    "iters": 40,
+    "status": "inaccurate",
+    "slack": 7.479717274716881e-14,
+    "gap": 1.2540643697797572e-08,
+    "pres": 3.4210384136353604e-14
+   },
+   "sec": 4.8
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 2.0,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "max",
+   "val": 80.14799994530425,
+   "val_dual": 80.14800119975448,
+   "info": {
+    "kind": "linear",
+    "iters": 45,
+    "status": "optimal",
+    "slack": 1.614281266019023e-14,
+    "gap": 6.972403230954274e-09,
+    "pres": 1.6020299602551692e-15
+   },
+   "sec": 5.3
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 3.0,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "min",
+   "val": 64.14500057400795,
+   "val_dual": 64.14498531469538,
+   "info": {
+    "kind": "linear",
+    "iters": 25,
+    "status": "inaccurate",
+    "slack": 2.030493741758921e-13,
+    "gap": 9.308610201537496e-08,
+    "pres": 1.6843422095320265e-15
+   },
+   "sec": 2.8
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 3.0,
+   "target": [
+    "pop",
+    "IL13+IL22",
+    24,
+    "r75"
+   ],
+   "sense": "max",
+   "val": 87.80259006972545,
+   "val_dual": 87.80259859355586,
+   "info": {
+    "kind": "linear",
+    "iters": 153,
+    "status": "inaccurate",
+    "slack": 8.323035633547894e-14,
+    "gap": 4.5431497352187586e-08,
+    "pres": 4.4768687236506765e-13
+   },
+   "sec": 18.0
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.25,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "min",
+   "val": 2.62663309380912,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 4,
+    "status": "inaccurate",
+    "den": 0.35545634154893657,
+    "gap": 2.79240254094011e-07
+   },
+   "sec": 35.7
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.25,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "max",
+   "val": 27.229759642765377,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 2,
+    "status": "optimal",
+    "den": 0.3554475000110824,
+    "gap": 6.971722724739172e-09
+   },
+   "sec": 7.9
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.5,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "min",
+   "val": 0.1360036158183739,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 5,
+    "status": "inaccurate",
+    "den": 0.35577498934749874,
+    "gap": 6.616527513580235e-08
+   },
+   "sec": 97.5
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 1.5,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "max",
+   "val": 32.740418916212825,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 2,
+    "status": "inaccurate",
+    "den": 0.35474500022434097,
+    "gap": 3.7449700332122954e-08
+   },
+   "sec": 7.9
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 2.0,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "min",
+   "val": 3.2412813910655373e-07,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 2,
+    "status": "inaccurate",
+    "den": 0.3561499999985914,
+    "gap": 3.203898350019798e-08
+   },
+   "sec": 11.1
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 2.0,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "max",
+   "val": 43.8274749261376,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 2,
+    "status": "optimal",
+    "den": 0.35334000004316335,
+    "gap": 3.3585533044646085e-09
+   },
+   "sec": 15.5
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 3.0,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "min",
+   "val": 2.6773304023634666e-08,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 3,
+    "status": "optimal",
+    "den": 0.356149999999739,
+    "gap": 2.3279689890019355e-09
+   },
+   "sec": 10.5
+  },
+  {
+   "cset": [
+    "E",
+    1.96,
+    0.0,
+    null,
+    0
+   ],
+   "gamma": 3.0,
+   "target": [
+    "cond",
+    "IL13+IL22",
+    24,
+    "dupilumab",
+    24
+   ],
+   "sense": "max",
+   "val": 65.37679251436919,
+   "val_dual": null,
+   "info": {
+    "kind": "ratio",
+    "iters": 3,
+    "status": "inaccurate",
+    "den": 0.3524546929445044,
+    "gap": 1.0587487494381523e-07
+   },
+   "sec": 55.5
+  }
+ ],
+ "uniform_max_violation": 9.265477274311706e-12,
+ "n_zero_half": 0,
+ "half_min": 0.0015402928037202442,
+ "half_median": 0.486105500943005
+}

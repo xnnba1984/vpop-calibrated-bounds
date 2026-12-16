@@ -1,0 +1,16 @@
+# virtual patient pools are attached to GitHub release v1.0.0
+pools/
+*.npz
+!results/ad_qsp/e2/e2c_extreme_weights.npz
+!results/extensions/b/b_extreme_weights.npz
+!results/extensions/d/cache/struct_hill08.npz
+
+# run-time caches
+__pycache__/
+*.pyc
+.numba_cache/
+numba_cache/
+e1_numba_cache/
+*.partial.jsonl
+*.tmp
+.DS_Store

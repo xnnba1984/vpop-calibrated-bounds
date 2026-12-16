@@ -1,0 +1,3134 @@
+[
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 142,
+   "status": "inaccurate",
+   "slack": 0.20506774232044428,
+   "gap": 1.1568043836555683e-06,
+   "pres": 1.7744116445054375e-09
+  },
+  "sec": 4.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 143,
+   "status": "optimal",
+   "slack": 0.20506751806299733,
+   "gap": 1.9476612341691912e-10,
+   "pres": 3.2649218693857515e-13
+  },
+  "sec": 4.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 137,
+   "status": "inaccurate",
+   "slack": 0.20506753905084615,
+   "gap": 1.2706298375028452e-07,
+   "pres": 1.4465530983510429e-11
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 149,
+   "status": "optimal",
+   "slack": 0.20506751853809252,
+   "gap": 2.9675132883043304e-09,
+   "pres": 4.53672867236173e-12
+  },
+  "sec": 4.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 96,
+   "status": "optimal",
+   "slack": 0.034105451252471504,
+   "gap": 5.105926468096268e-09,
+   "pres": 9.857567143704063e-14
+  },
+  "sec": 2.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 93,
+   "status": "inaccurate",
+   "slack": 0.03410544940055005,
+   "gap": 4.861118417107689e-08,
+   "pres": 6.937135248658167e-11
+  },
+  "sec": 2.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 94,
+   "status": "optimal",
+   "slack": 0.0341054509675437,
+   "gap": 3.1834091391133614e-09,
+   "pres": 7.481521528991883e-12
+  },
+  "sec": 2.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "dupilumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 91,
+   "status": "optimal",
+   "slack": 0.034105467674522036,
+   "gap": 3.0471282035636035e-09,
+   "pres": 4.303106851488078e-12
+  },
+  "sec": 2.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "dupilumab",
+  "val": 6.915372427788014,
+  "val_dual": 6.91537173755003,
+  "info": {
+   "kind": "linear",
+   "iters": 98,
+   "status": "inaccurate",
+   "slack": 6.220794254140911e-14,
+   "gap": 1.4208265262357522e-08,
+   "pres": 4.841225503788536e-14
+  },
+  "sec": 2.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "dupilumab",
+  "val": 7.044296793681037,
+  "val_dual": 7.044297402407257,
+  "info": {
+   "kind": "linear",
+   "iters": 110,
+   "status": "inaccurate",
+   "slack": 8.496704186291441e-14,
+   "gap": 1.2523105309206353e-08,
+   "pres": 8.437592515852457e-16
+  },
+  "sec": 3.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "dupilumab",
+  "val": 62.99900000634766,
+  "val_dual": 62.99899975857197,
+  "info": {
+   "kind": "linear",
+   "iters": 88,
+   "status": "optimal",
+   "slack": 1.5469920604432266e-15,
+   "gap": 1.5210509745531243e-09,
+   "pres": 6.804919154184513e-16
+  },
+  "sec": 2.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "dupilumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "dupilumab",
+   24,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "dupilumab",
+  "val": 65.89355007989784,
+  "val_dual": 65.8935538103046,
+  "info": {
+   "kind": "linear",
+   "iters": 141,
+   "status": "inaccurate",
+   "slack": 1.1901298240053722e-13,
+   "gap": 2.255849552723727e-08,
+   "pres": 1.6879197327865583e-14
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 106,
+   "status": "optimal",
+   "slack": 0.9961679758150159,
+   "gap": 9.531877919271477e-09,
+   "pres": 3.355221871229107e-12
+  },
+  "sec": 3.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 119,
+   "status": "inaccurate",
+   "slack": 0.9961679861076097,
+   "gap": 2.050147556214403e-08,
+   "pres": 5.428087444256988e-12
+  },
+  "sec": 4.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 111,
+   "status": "inaccurate",
+   "slack": 0.9961681043675519,
+   "gap": 1.382397722064039e-07,
+   "pres": 5.005575273176024e-11
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 126,
+   "status": "optimal",
+   "slack": 0.9961679738319361,
+   "gap": 8.842965366897219e-09,
+   "pres": 1.7492475173871612e-12
+  },
+  "sec": 4.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 166,
+   "status": "inaccurate",
+   "slack": 0.00043754238856582705,
+   "gap": 2.597228002878456e-07,
+   "pres": 6.704664105556294e-10
+  },
+  "sec": 6.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 165,
+   "status": "inaccurate",
+   "slack": 0.00043756257275384973,
+   "gap": 1.627986898505961e-05,
+   "pres": 6.001434228829552e-10
+  },
+  "sec": 5.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 161,
+   "status": "inaccurate",
+   "slack": 0.0004375380989385833,
+   "gap": 2.806636382454746e-06,
+   "pres": 1.2347957548984797e-10
+  },
+  "sec": 5.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "lebrikizumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 164,
+   "status": "failed:stalled",
+   "slack": 0.0004376642618573581,
+   "gap": 0.0001019090354114367,
+   "pres": 8.261205958205454e-10
+  },
+  "sec": 6.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "lebrikizumab",
+  "val": 7.130139581863411,
+  "val_dual": 7.130137146921694,
+  "info": {
+   "kind": "linear",
+   "iters": 111,
+   "status": "inaccurate",
+   "slack": 8.777195595078688e-14,
+   "gap": 4.974220533530824e-08,
+   "pres": 5.503774335406066e-15
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "lebrikizumab",
+  "val": 7.1816603334531575,
+  "val_dual": 7.181661423124529,
+  "info": {
+   "kind": "linear",
+   "iters": 108,
+   "status": "inaccurate",
+   "slack": 1.831958439132711e-13,
+   "gap": 2.235983745961589e-08,
+   "pres": 1.1265370692494105e-13
+  },
+  "sec": 3.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "lebrikizumab",
+  "val": 63.06200000242599,
+  "val_dual": 63.061999518392156,
+  "info": {
+   "kind": "linear",
+   "iters": 92,
+   "status": "optimal",
+   "slack": 2.0454281762030616e-14,
+   "gap": 2.9809445316223224e-09,
+   "pres": 5.531310134962285e-16
+  },
+  "sec": 3.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "lebrikizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "lebrikizumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "lebrikizumab",
+  "val": 64.10399999951495,
+  "val_dual": 64.10400067332385,
+  "info": {
+   "kind": "linear",
+   "iters": 92,
+   "status": "optimal",
+   "slack": 5.8775127492912635e-15,
+   "gap": 4.109571534125785e-09,
+   "pres": 6.92582120376582e-16
+  },
+  "sec": 3.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 107,
+   "status": "inaccurate",
+   "slack": 0.9836281002679574,
+   "gap": 1.160875299464877e-08,
+   "pres": 8.79985700011802e-12
+  },
+  "sec": 3.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 116,
+   "status": "inaccurate",
+   "slack": 0.9836280709355626,
+   "gap": 2.321651520937551e-08,
+   "pres": 1.9943868216053574e-11
+  },
+  "sec": 3.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 109,
+   "status": "inaccurate",
+   "slack": 0.9836280762845997,
+   "gap": 1.77729707576636e-08,
+   "pres": 1.5274498782220656e-11
+  },
+  "sec": 3.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 117,
+   "status": "optimal",
+   "slack": 0.983628092100854,
+   "gap": 1.3665500727379233e-09,
+   "pres": 1.855080362325527e-12
+  },
+  "sec": 3.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 131,
+   "status": "inaccurate",
+   "slack": 0.011416498587135997,
+   "gap": 1.0793751370373722e-05,
+   "pres": 4.095869178088359e-11
+  },
+  "sec": 3.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 133,
+   "status": "inaccurate",
+   "slack": 0.011416386991821553,
+   "gap": 4.90857202396045e-07,
+   "pres": 1.750547838425209e-11
+  },
+  "sec": 3.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 135,
+   "status": "inaccurate",
+   "slack": 0.011416452417499598,
+   "gap": 1.7914179954047914e-06,
+   "pres": 8.125307076123523e-11
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "tralokinumab",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 137,
+   "status": "inaccurate",
+   "slack": 0.011416427909679235,
+   "gap": 1.269940723113077e-08,
+   "pres": 5.64125586218787e-13
+  },
+  "sec": 4.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "tralokinumab",
+  "val": 11.862254827224717,
+  "val_dual": 11.862253301347847,
+  "info": {
+   "kind": "linear",
+   "iters": 93,
+   "status": "inaccurate",
+   "slack": 9.846709385143234e-14,
+   "gap": 2.0331319769832622e-08,
+   "pres": 8.882774593303971e-12
+  },
+  "sec": 2.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "tralokinumab",
+  "val": 12.249684470567644,
+  "val_dual": 12.249685650769536,
+  "info": {
+   "kind": "linear",
+   "iters": 100,
+   "status": "inaccurate",
+   "slack": 9.439595600755093e-14,
+   "gap": 1.5660276719524887e-08,
+   "pres": 5.133044397757819e-12
+  },
+  "sec": 3.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "tralokinumab",
+  "val": 29.256789031071413,
+  "val_dual": 29.256786915159093,
+  "info": {
+   "kind": "linear",
+   "iters": 183,
+   "status": "inaccurate",
+   "slack": 1.664467969459021e-13,
+   "gap": 1.6498607814213052e-08,
+   "pres": 4.107015459386125e-10
+  },
+  "sec": 5.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tralokinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tralokinumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "tralokinumab",
+  "val": 41.08199999236079,
+  "val_dual": 41.08200016750959,
+  "info": {
+   "kind": "linear",
+   "iters": 89,
+   "status": "optimal",
+   "slack": 7.089424715318642e-15,
+   "gap": 1.2464917619128668e-09,
+   "pres": 9.72352806353204e-16
+  },
+  "sec": 2.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "nemolizumab",
+  "val": 13.428636443008195,
+  "val_dual": 13.428633802695842,
+  "info": {
+   "kind": "linear",
+   "iters": 115,
+   "status": "inaccurate",
+   "slack": 3.26266243323801e-13,
+   "gap": 3.6897495337217764e-08,
+   "pres": 1.8636129566555427e-10
+  },
+  "sec": 3.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "nemolizumab",
+  "val": 13.769777123311114,
+  "val_dual": 13.769778379590234,
+  "info": {
+   "kind": "linear",
+   "iters": 122,
+   "status": "inaccurate",
+   "slack": 6.307676145013052e-14,
+   "gap": 1.7398746586213653e-08,
+   "pres": 5.567673181234798e-11
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "nemolizumab",
+  "val": 29.5274248107376,
+  "val_dual": 29.527422153162952,
+  "info": {
+   "kind": "linear",
+   "iters": 141,
+   "status": "inaccurate",
+   "slack": 3.900795622114277e-14,
+   "gap": 2.0547580986083912e-08,
+   "pres": 6.449409762123564e-11
+  },
+  "sec": 4.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "nemolizumab",
+  "val": 32.63833327810325,
+  "val_dual": 32.63833453389202,
+  "info": {
+   "kind": "linear",
+   "iters": 67,
+   "status": "optimal",
+   "slack": 5.500633187845762e-14,
+   "gap": 9.509237116619976e-09,
+   "pres": 1.0434778365311758e-15
+  },
+  "sec": 2.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "nemolizumab",
+  "val": 13.20659249959381,
+  "val_dual": 13.20659070928739,
+  "info": {
+   "kind": "linear",
+   "iters": 56,
+   "status": "inaccurate",
+   "slack": 1.350658352294228e-13,
+   "gap": 2.5025928828277943e-08,
+   "pres": 1.7440520466934405e-11
+  },
+  "sec": 1.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "nemolizumab",
+  "val": 14.068616253963988,
+  "val_dual": 14.06861640987176,
+  "info": {
+   "kind": "linear",
+   "iters": 60,
+   "status": "optimal",
+   "slack": 7.004662030724124e-15,
+   "gap": 2.1496955548238683e-09,
+   "pres": 1.176081899762661e-12
+  },
+  "sec": 2.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "nemolizumab",
+  "val": 28.097833340876868,
+  "val_dual": 28.09783267770983,
+  "info": {
+   "kind": "linear",
+   "iters": 51,
+   "status": "optimal",
+   "slack": 5.952014539473015e-15,
+   "gap": 5.181684228445035e-09,
+   "pres": 5.0289421215596455e-16
+  },
+  "sec": 1.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "nemolizumab",
+  "val": 33.84383333113533,
+  "val_dual": 33.84383339685905,
+  "info": {
+   "kind": "linear",
+   "iters": 36,
+   "status": "optimal",
+   "slack": 2.6608867983135167e-15,
+   "gap": 4.930336098416791e-10,
+   "pres": 4.107035187268242e-16
+  },
+  "sec": 1.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "nemolizumab",
+  "val": 12.918816227816048,
+  "val_dual": 12.918815063968882,
+  "info": {
+   "kind": "linear",
+   "iters": 44,
+   "status": "inaccurate",
+   "slack": 4.0170208590537166e-14,
+   "gap": 1.629530549062493e-08,
+   "pres": 2.6659711176488293e-10
+  },
+  "sec": 1.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "nemolizumab",
+  "val": 14.318479610055025,
+  "val_dual": 14.318482537948025,
+  "info": {
+   "kind": "linear",
+   "iters": 43,
+   "status": "inaccurate",
+   "slack": 1.6004719447983334e-13,
+   "gap": 4.025519299619403e-08,
+   "pres": 7.085532604765478e-14
+  },
+  "sec": 1.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "nemolizumab",
+  "val": 27.215000006991296,
+  "val_dual": 27.214999917489813,
+  "info": {
+   "kind": "linear",
+   "iters": 31,
+   "status": "optimal",
+   "slack": 1.0025024734887454e-14,
+   "gap": 7.114239586050845e-10,
+   "pres": 1.4083403571023637e-15
+  },
+  "sec": 1.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "nemolizumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "nemolizumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "nemolizumab",
+  "val": 35.85299999929913,
+  "val_dual": 35.85300003489827,
+  "info": {
+   "kind": "linear",
+   "iters": 29,
+   "status": "optimal",
+   "slack": 8.975250866815946e-16,
+   "gap": 2.6270140636105093e-10,
+   "pres": 9.502155658559621e-16
+  },
+  "sec": 0.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "tezepelumab",
+  "val": 13.784529441454708,
+  "val_dual": 13.784527882561544,
+  "info": {
+   "kind": "linear",
+   "iters": 124,
+   "status": "inaccurate",
+   "slack": 1.1741183751406596e-13,
+   "gap": 2.117660571956419e-08,
+   "pres": 4.2105577274032504e-13
+  },
+  "sec": 4.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "tezepelumab",
+  "val": 14.228625733180763,
+  "val_dual": 14.228627269115398,
+  "info": {
+   "kind": "linear",
+   "iters": 131,
+   "status": "inaccurate",
+   "slack": 1.4013225843069833e-13,
+   "gap": 2.0759944007723297e-08,
+   "pres": 3.0177879766873688e-15
+  },
+  "sec": 4.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "tezepelumab",
+  "val": 26.94666691108698,
+  "val_dual": 26.94666481816938,
+  "info": {
+   "kind": "linear",
+   "iters": 181,
+   "status": "inaccurate",
+   "slack": 7.773504501578765e-14,
+   "gap": 1.6547826165047154e-08,
+   "pres": 1.4338780417201377e-15
+  },
+  "sec": 6.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "tezepelumab",
+  "val": 29.427999991424045,
+  "val_dual": 29.42800012156489,
+  "info": {
+   "kind": "linear",
+   "iters": 146,
+   "status": "optimal",
+   "slack": 7.968936244342126e-15,
+   "gap": 1.011667399320647e-09,
+   "pres": 1.623856639724576e-15
+  },
+  "sec": 5.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "tezepelumab",
+  "val": 13.624116957088663,
+  "val_dual": 13.624114404858535,
+  "info": {
+   "kind": "linear",
+   "iters": 75,
+   "status": "inaccurate",
+   "slack": 1.3395035193583654e-13,
+   "gap": 3.46983327226518e-08,
+   "pres": 8.718720522751826e-11
+  },
+  "sec": 2.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "tezepelumab",
+  "val": 14.40503125415253,
+  "val_dual": 14.405033945214495,
+  "info": {
+   "kind": "linear",
+   "iters": 87,
+   "status": "inaccurate",
+   "slack": 1.848705840743257e-13,
+   "gap": 3.62378531104069e-08,
+   "pres": 3.3920452742816856e-11
+  },
+  "sec": 3.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "tezepelumab",
+  "val": 26.454333363441446,
+  "val_dual": 26.454332959767335,
+  "info": {
+   "kind": "linear",
+   "iters": 68,
+   "status": "optimal",
+   "slack": 5.955004915761058e-14,
+   "gap": 3.2393460203633854e-09,
+   "pres": 1.0785169196032572e-15
+  },
+  "sec": 2.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "tezepelumab",
+  "val": 30.171999990200923,
+  "val_dual": 30.172000435425733,
+  "info": {
+   "kind": "linear",
+   "iters": 81,
+   "status": "optimal",
+   "slack": 6.7906335597706164e-15,
+   "gap": 3.4254994443411144e-09,
+   "pres": 7.864988567780568e-16
+  },
+  "sec": 2.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "tezepelumab",
+  "val": 13.48590185449735,
+  "val_dual": 13.485900718144476,
+  "info": {
+   "kind": "linear",
+   "iters": 56,
+   "status": "inaccurate",
+   "slack": 7.704762209280347e-14,
+   "gap": 1.549227030763476e-08,
+   "pres": 2.6246913582870755e-11
+  },
+  "sec": 2.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "tezepelumab",
+  "val": 14.580234951931244,
+  "val_dual": 14.580237903801391,
+  "info": {
+   "kind": "linear",
+   "iters": 70,
+   "status": "inaccurate",
+   "slack": 2.1914880922824105e-13,
+   "gap": 3.966989053438079e-08,
+   "pres": 1.7811443381390072e-11
+  },
+  "sec": 2.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "tezepelumab",
+  "val": 25.764000068072786,
+  "val_dual": 25.76399407755013,
+  "info": {
+   "kind": "linear",
+   "iters": 52,
+   "status": "inaccurate",
+   "slack": 1.4429805416966004e-13,
+   "gap": 4.774778706358159e-08,
+   "pres": 1.1917297778793622e-15
+  },
+  "sec": 1.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "tezepelumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "tezepelumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "tezepelumab",
+  "val": 31.411999997349092,
+  "val_dual": 31.41200006921808,
+  "info": {
+   "kind": "linear",
+   "iters": 79,
+   "status": "optimal",
+   "slack": 3.855762745654949e-15,
+   "gap": 5.498317602706055e-10,
+   "pres": 9.406883163576992e-16
+  },
+  "sec": 2.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 181,
+   "status": "optimal",
+   "slack": 1.3645806922064703,
+   "gap": 6.482671443789283e-11,
+   "pres": 4.235533930380656e-14
+  },
+  "sec": 5.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 165,
+   "status": "optimal",
+   "slack": 1.3645806958892823,
+   "gap": 4.910901212173462e-09,
+   "pres": 1.0988568092657555e-15
+  },
+  "sec": 4.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 171,
+   "status": "optimal",
+   "slack": 1.3645806988628069,
+   "gap": 8.691477990317606e-09,
+   "pres": 4.293082200510059e-13
+  },
+  "sec": 5.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 179,
+   "status": "optimal",
+   "slack": 1.3645806960100153,
+   "gap": 3.780471836522468e-09,
+   "pres": 3.8157803866577734e-13
+  },
+  "sec": 5.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 157,
+   "status": "optimal",
+   "slack": 0.09455083394327106,
+   "gap": 4.613124154592611e-09,
+   "pres": 1.1576183913967845e-14
+  },
+  "sec": 4.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 152,
+   "status": "optimal",
+   "slack": 0.09455083473316943,
+   "gap": 2.91645131641811e-09,
+   "pres": 1.438302892840548e-14
+  },
+  "sec": 4.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 158,
+   "status": "inaccurate",
+   "slack": 0.09455096149970232,
+   "gap": 1.3779578857643384e-06,
+   "pres": 4.4613671244064694e-13
+  },
+  "sec": 4.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "GBR830",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 161,
+   "status": "optimal",
+   "slack": 0.09455085411476119,
+   "gap": 2.6311181483793163e-09,
+   "pres": 4.244914308346774e-14
+  },
+  "sec": 4.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "GBR830",
+  "val": 12.36687618849518,
+  "val_dual": 12.366875761810851,
+  "info": {
+   "kind": "linear",
+   "iters": 136,
+   "status": "optimal",
+   "slack": 5.816601263043405e-14,
+   "gap": 6.7144522858340754e-09,
+   "pres": 6.665963643661524e-11
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "GBR830",
+  "val": 13.35495438795136,
+  "val_dual": 13.35495478188994,
+  "info": {
+   "kind": "linear",
+   "iters": 139,
+   "status": "optimal",
+   "slack": 9.968679181938835e-14,
+   "gap": 6.141427589270178e-09,
+   "pres": 2.364397604180463e-10
+  },
+  "sec": 4.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "GBR830",
+  "val": 28.367000135604158,
+  "val_dual": 28.366997824759355,
+  "info": {
+   "kind": "linear",
+   "iters": 155,
+   "status": "inaccurate",
+   "slack": 3.234401884780231e-14,
+   "gap": 1.8027057517499595e-08,
+   "pres": 8.098970563670491e-16
+  },
+  "sec": 4.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "GBR830",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "GBR830",
+   12,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "GBR830",
+  "val": 38.35354356430949,
+  "val_dual": 38.35354336048038,
+  "info": {
+   "kind": "linear",
+   "iters": 146,
+   "status": "optimal",
+   "slack": 1.3141022791997486e-14,
+   "gap": 1.463749075908456e-09,
+   "pres": 3.17690436741287e-11
+  },
+  "sec": 3.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "fezakinumab",
+  "val": 11.552054252427986,
+  "val_dual": 11.552052430639481,
+  "info": {
+   "kind": "linear",
+   "iters": 81,
+   "status": "inaccurate",
+   "slack": 1.0431757159034891e-13,
+   "gap": 2.5039034187793585e-08,
+   "pres": 1.4477509623274247e-12
+  },
+  "sec": 2.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "fezakinumab",
+  "val": 12.279400249192014,
+  "val_dual": 12.279400515890401,
+  "info": {
+   "kind": "linear",
+   "iters": 76,
+   "status": "optimal",
+   "slack": 4.503000603591478e-15,
+   "gap": 3.62042743576122e-09,
+   "pres": 1.0307976967939658e-12
+  },
+  "sec": 2.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "fezakinumab",
+  "val": 32.66700029449665,
+  "val_dual": 32.666998504463294,
+  "info": {
+   "kind": "linear",
+   "iters": 53,
+   "status": "inaccurate",
+   "slack": 9.172002048530913e-14,
+   "gap": 1.3561816364146788e-08,
+   "pres": 1.0816937726924674e-15
+  },
+  "sec": 1.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "fezakinumab",
+  "val": 37.34433331352217,
+  "val_dual": 37.344333632589525,
+  "info": {
+   "kind": "linear",
+   "iters": 45,
+   "status": "optimal",
+   "slack": 1.6052962423948228e-14,
+   "gap": 2.334809262946259e-09,
+   "pres": 8.188350915127551e-16
+  },
+  "sec": 1.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "fezakinumab",
+  "val": 11.27971555845454,
+  "val_dual": 11.279713560536429,
+  "info": {
+   "kind": "linear",
+   "iters": 46,
+   "status": "inaccurate",
+   "slack": 1.3336081817374725e-13,
+   "gap": 2.75786210824482e-08,
+   "pres": 4.3800365718330156e-13
+  },
+  "sec": 1.6
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "fezakinumab",
+  "val": 12.597576274747077,
+  "val_dual": 12.597577918687852,
+  "info": {
+   "kind": "linear",
+   "iters": 48,
+   "status": "inaccurate",
+   "slack": 1.6086257738562754e-13,
+   "gap": 2.2331060535857328e-08,
+   "pres": 8.267571865255388e-14
+  },
+  "sec": 1.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "fezakinumab",
+  "val": 30.41500031925863,
+  "val_dual": 30.414994688232245,
+  "info": {
+   "kind": "linear",
+   "iters": 44,
+   "status": "inaccurate",
+   "slack": 2.003012744213586e-13,
+   "gap": 4.333133890684095e-08,
+   "pres": 1.1408457958041105e-15
+  },
+  "sec": 1.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "fezakinumab",
+  "val": 39.16783333162586,
+  "val_dual": 39.16783338273634,
+  "info": {
+   "kind": "linear",
+   "iters": 32,
+   "status": "optimal",
+   "slack": 1.6856140866992638e-15,
+   "gap": 3.6846895035130707e-10,
+   "pres": 5.686592149431561e-16
+  },
+  "sec": 1.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "fezakinumab",
+  "val": 10.957761223318169,
+  "val_dual": 10.957758736918574,
+  "info": {
+   "kind": "linear",
+   "iters": 39,
+   "status": "inaccurate",
+   "slack": 2.3761234962735567e-13,
+   "gap": 3.453484784791764e-08,
+   "pres": 1.9194390345554457e-11
+  },
+  "sec": 1.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "fezakinumab",
+  "val": 12.912981928456428,
+  "val_dual": 12.912983468044393,
+  "info": {
+   "kind": "linear",
+   "iters": 44,
+   "status": "inaccurate",
+   "slack": 2.0158608515368853e-13,
+   "gap": 2.086694929462293e-08,
+   "pres": 3.4653305673873443e-10
+  },
+  "sec": 1.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "fezakinumab",
+  "val": 29.182000048940232,
+  "val_dual": 29.181999284535685,
+  "info": {
+   "kind": "linear",
+   "iters": 29,
+   "status": "optimal",
+   "slack": 4.6893560130272066e-14,
+   "gap": 5.953570021712755e-09,
+   "pres": 7.213274418045313e-16
+  },
+  "sec": 0.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "fezakinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "fezakinumab",
+   20,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "fezakinumab",
+  "val": 41.23199999504433,
+  "val_dual": 41.23200007068017,
+  "info": {
+   "kind": "linear",
+   "iters": 34,
+   "status": "optimal",
+   "slack": 4.477520010994216e-15,
+   "gap": 5.38713334626801e-10,
+   "pres": 6.833950870914251e-16
+  },
+  "sec": 1.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "secukinumab",
+  "val": 14.930096569867272,
+  "val_dual": 14.930093827617624,
+  "info": {
+   "kind": "linear",
+   "iters": 108,
+   "status": "inaccurate",
+   "slack": 2.280450161646935e-13,
+   "gap": 3.5579254220363356e-08,
+   "pres": 4.990702024712577e-15
+  },
+  "sec": 3.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "secukinumab",
+  "val": 15.269634558794777,
+  "val_dual": 15.269637306681364,
+  "info": {
+   "kind": "linear",
+   "iters": 118,
+   "status": "inaccurate",
+   "slack": 2.662216338168493e-13,
+   "gap": 3.5527132845318645e-08,
+   "pres": 1.5108646469887083e-12
+  },
+  "sec": 4.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "secukinumab",
+  "val": 23.71766667294728,
+  "val_dual": 23.71766657738132,
+  "info": {
+   "kind": "linear",
+   "iters": 80,
+   "status": "optimal",
+   "slack": 6.737865031281522e-15,
+   "gap": 7.778990916406904e-10,
+   "pres": 7.348984581020284e-16
+  },
+  "sec": 2.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "secukinumab",
+  "val": 25.275666665216903,
+  "val_dual": 25.275666776574855,
+  "info": {
+   "kind": "linear",
+   "iters": 80,
+   "status": "optimal",
+   "slack": 5.9846341259747375e-15,
+   "gap": 8.936816196602435e-10,
+   "pres": 1.2217037285973764e-15
+  },
+  "sec": 3.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "secukinumab",
+  "val": 14.823726625437788,
+  "val_dual": 14.823725523988417,
+  "info": {
+   "kind": "linear",
+   "iters": 61,
+   "status": "inaccurate",
+   "slack": 1.0889811242404945e-13,
+   "gap": 1.4324361908379885e-08,
+   "pres": 1.102261270365252e-12
+  },
+  "sec": 2.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "secukinumab",
+  "val": 15.425654671034238,
+  "val_dual": 15.4256557067276,
+  "info": {
+   "kind": "linear",
+   "iters": 54,
+   "status": "inaccurate",
+   "slack": 1.4877839442851348e-13,
+   "gap": 1.3402429099343825e-08,
+   "pres": 6.740650906873235e-11
+  },
+  "sec": 1.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "secukinumab",
+  "val": 23.103500010017658,
+  "val_dual": 23.10349962237062,
+  "info": {
+   "kind": "linear",
+   "iters": 39,
+   "status": "optimal",
+   "slack": 1.8784123011551816e-14,
+   "gap": 3.1642106096564733e-09,
+   "pres": 6.937802534179854e-16
+  },
+  "sec": 1.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "secukinumab",
+  "val": 25.477166634682852,
+  "val_dual": 25.477167912808724,
+  "info": {
+   "kind": "linear",
+   "iters": 36,
+   "status": "inaccurate",
+   "slack": 1.6786125446900047e-13,
+   "gap": 1.0319901454594517e-08,
+   "pres": 5.914221593206781e-16
+  },
+  "sec": 1.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "secukinumab",
+  "val": 14.688415494508156,
+  "val_dual": 14.688412515140767,
+  "info": {
+   "kind": "linear",
+   "iters": 50,
+   "status": "inaccurate",
+   "slack": 1.8060836338837187e-13,
+   "gap": 3.8722311471392256e-08,
+   "pres": 3.150749722125783e-15
+  },
+  "sec": 1.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "secukinumab",
+  "val": 15.60341618769807,
+  "val_dual": 15.603417597954689,
+  "info": {
+   "kind": "linear",
+   "iters": 49,
+   "status": "inaccurate",
+   "slack": 4.916985890203822e-14,
+   "gap": 1.808518549162982e-08,
+   "pres": 4.3902227736200377e-13
+  },
+  "sec": 1.7
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "secukinumab",
+  "val": 22.366049562564378,
+  "val_dual": 22.36604906069526,
+  "info": {
+   "kind": "linear",
+   "iters": 36,
+   "status": "optimal",
+   "slack": 2.9717075851669475e-14,
+   "gap": 4.125661976660516e-09,
+   "pres": 6.862914725751642e-16
+  },
+  "sec": 1.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "secukinumab",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "secukinumab",
+   16,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "secukinumab",
+  "val": 25.81299996255258,
+  "val_dual": 25.81300195835429,
+  "info": {
+   "kind": "linear",
+   "iters": 33,
+   "status": "inaccurate",
+   "slack": 1.9302390061324676e-13,
+   "gap": 1.6016660140855347e-08,
+   "pres": 5.373195342006352e-16
+  },
+  "sec": 1.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "rIFNg",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 57,
+   "status": "inaccurate",
+   "slack": 0.00036168827710688977,
+   "gap": 1.8519715413205076e-07,
+   "pres": 3.17360732139716e-14
+  },
+  "sec": 2.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "rIFNg",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 56,
+   "status": "inaccurate",
+   "slack": 0.0003616883721839721,
+   "gap": 1.6205353334430325e-07,
+   "pres": 1.9824329990802585e-12
+  },
+  "sec": 1.9
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "rIFNg",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 43,
+   "status": "optimal",
+   "slack": 0.00036168827475412926,
+   "gap": 2.418487716286998e-10,
+   "pres": 8.94344826800695e-16
+  },
+  "sec": 1.5
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.1,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "rIFNg",
+  "val": null,
+  "val_dual": null,
+  "info": {
+   "kind": "linear",
+   "iters": 38,
+   "status": "inaccurate",
+   "slack": 0.00036168827514353316,
+   "gap": 2.38165990615941e-08,
+   "pres": 1.4028678030958941e-15
+  },
+  "sec": 1.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "rIFNg",
+  "val": 11.47396144078493,
+  "val_dual": 11.47395858349558,
+  "info": {
+   "kind": "linear",
+   "iters": 37,
+   "status": "inaccurate",
+   "slack": 4.791782999976531e-13,
+   "gap": 4.307452136856399e-08,
+   "pres": 9.262763905882264e-15
+  },
+  "sec": 1.3
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "rIFNg",
+  "val": 12.386686317673039,
+  "val_dual": 12.38668870578986,
+  "info": {
+   "kind": "linear",
+   "iters": 40,
+   "status": "inaccurate",
+   "slack": 2.4627224328652935e-13,
+   "gap": 3.5391325021433504e-08,
+   "pres": 3.2520277046212873e-12
+  },
+  "sec": 1.4
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "rIFNg",
+  "val": 33.08116669044269,
+  "val_dual": 33.08116651101676,
+  "info": {
+   "kind": "linear",
+   "iters": 28,
+   "status": "optimal",
+   "slack": 2.872621603705129e-14,
+   "gap": 1.3698292616757956e-09,
+   "pres": 8.269356157560816e-16
+  },
+  "sec": 1.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.25,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "rIFNg",
+  "val": 39.50849998667425,
+  "val_dual": 39.5085004738486,
+  "info": {
+   "kind": "linear",
+   "iters": 31,
+   "status": "optimal",
+   "slack": 1.658246140600976e-14,
+   "gap": 3.5039624590324925e-09,
+   "pres": 5.138563870755176e-16
+  },
+  "sec": 1.0
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "easi"
+  ],
+  "sense": "min",
+  "fold": "rIFNg",
+  "val": 11.20565839161679,
+  "val_dual": 11.205657013069018,
+  "info": {
+   "kind": "linear",
+   "iters": 33,
+   "status": "inaccurate",
+   "slack": 2.370822160244573e-13,
+   "gap": 2.0870557170191663e-08,
+   "pres": 1.6528737489313992e-14
+  },
+  "sec": 1.1
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "easi"
+  ],
+  "sense": "max",
+  "fold": "rIFNg",
+  "val": 12.64705452828229,
+  "val_dual": 12.647054775505831,
+  "info": {
+   "kind": "linear",
+   "iters": 35,
+   "status": "optimal",
+   "slack": 3.1449305414658184e-14,
+   "gap": 3.654640738627995e-09,
+   "pres": 3.791828170757608e-11
+  },
+  "sec": 1.2
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "r75"
+  ],
+  "sense": "min",
+  "fold": "rIFNg",
+  "val": 32.39200000150137,
+  "val_dual": 32.39199995425565,
+  "info": {
+   "kind": "linear",
+   "iters": 23,
+   "status": "optimal",
+   "slack": 2.284901912608286e-15,
+   "gap": 3.585871855611158e-10,
+   "pres": 5.202475644370241e-16
+  },
+  "sec": 0.8
+ },
+ {
+  "cset": [
+   "E",
+   1.96,
+   0.25,
+   "rIFNg",
+   0
+  ],
+  "gamma": 1.5,
+  "target": [
+   "pop",
+   "rIFNg",
+   12,
+   "r75"
+  ],
+  "sense": "max",
+  "fold": "rIFNg",
+  "val": 40.69599985927585,
+  "val_dual": 40.69600383349574,
+  "info": {
+   "kind": "linear",
+   "iters": 22,
+   "status": "inaccurate",
+   "slack": 2.7086006620233355e-13,
+   "gap": 2.843937103448911e-08,
+   "pres": 1.2361936167585392e-15
+  },
+  "sec": 0.7
+ }
+]

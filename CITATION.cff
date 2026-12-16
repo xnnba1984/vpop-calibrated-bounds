@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Code, data and results for: Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development"
+type: software
+license: MIT
+version: "1.0.0"
+doi: "10.5281/zenodo.25308063"
+repository-code: "https://github.com/xnnba1984/vpop-calibrated-bounds"
+authors:
+  - family-names: Wang
+    given-names: Lin
+    orcid: "https://orcid.org/0000-0003-0888-6232"
+  - family-names: Xi
+    given-names: Nan Miles
+    orcid: "https://orcid.org/0000-0003-3126-8838"
+preferred-citation:
+  type: article
+  title: "Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development"
+  authors:
+    - family-names: Wang
+      given-names: Lin
+      orcid: "https://orcid.org/0000-0003-0888-6232"
+    - family-names: Xi
+      given-names: Nan Miles
+      orcid: "https://orcid.org/0000-0003-3126-8838"

@@ -1,0 +1,2404 @@
+{
+ "N": 30000,
+ "z": 1.96,
+ "fit": {
+  "pooled Γ=1.5": {
+   "cal": 16.511097502969125,
+   "all": 70.23244339769967,
+   "p_cal": 0.05694578314388939,
+   "p_all": 4.127867908722338e-08
+  },
+  "pooled Γ=2": {
+   "cal": 13.258185895691659,
+   "all": 59.28604018031259,
+   "p_cal": 0.15126739363633399,
+   "p_all": 2.667311412729177e-06
+  },
+  "pooled Γ=3": {
+   "cal": 10.462324793147442,
+   "all": 49.95664953567216,
+   "p_cal": 0.314368872395782,
+   "p_all": 7.663028069837851e-05
+  },
+  "pooled Γ=4": {
+   "cal": 9.19158088146359,
+   "all": 45.66438801844444,
+   "p_cal": 0.4197809828360307,
+   "p_all": 0.0003320140759524302
+  },
+  "pooled Γ=6": {
+   "cal": 8.065979930510546,
+   "all": 41.573702589354575,
+   "p_cal": 0.5275109659809986,
+   "p_all": 0.0012679387319670756
+  },
+  "separate Γ=1.5": {
+   "cal": 8.200252909666972,
+   "all": 26.544269830946206,
+   "p_cal": 0.5140984768727124,
+   "p_all": 0.08794905990586471
+  },
+  "separate Γ=2": {
+   "cal": 5.81685593329866,
+   "all": 17.977216046587134,
+   "p_cal": 0.7580990056558192,
+   "p_all": 0.4571545086309673
+  },
+  "separate Γ=3": {
+   "cal": 3.6736123090501245,
+   "all": 11.667669792118266,
+   "p_cal": 0.9315528556019108,
+   "p_all": 0.8639117532098293
+  },
+  "separate Γ=4": {
+   "cal": 2.547269071056418,
+   "all": 8.817822882878012,
+   "p_cal": 0.9795851175600788,
+   "p_all": 0.9638145164045584
+  },
+  "separate Γ=6": {
+   "cal": 1.3720399133414825,
+   "all": 6.021013560372973,
+   "p_cal": 0.9979894011483357,
+   "p_all": 0.9961111388853362
+  },
+  "two-level Γ0=1.5, ΓB=1.25": {
+   "cal": 6.2387374042484005,
+   "all": 26.060271750729846,
+   "p_cal": 0.7158070645119625,
+   "p_all": 0.09838777658229156
+  },
+  "two-level Γ0=1.5, ΓB=1.5": {
+   "cal": 5.112485386477232,
+   "all": 18.4297572538814,
+   "p_cal": 0.8243944060468208,
+   "p_all": 0.4276973072808361
+  },
+  "two-level Γ0=1.5, ΓB=2": {
+   "cal": 3.673612297401043,
+   "all": 12.209788788846634,
+   "p_cal": 0.9315528562719871,
+   "p_all": 0.8362192459097415
+  },
+  "two-level Γ0=2, ΓB=1.25": {
+   "cal": 4.5436360796012245,
+   "all": 22.39847948194433,
+   "p_cal": 0.8721407492273453,
+   "p_all": 0.2147733449674238
+  },
+  "two-level Γ0=2, ΓB=1.5": {
+   "cal": 3.6736122963330278,
+   "all": 15.327332850002996,
+   "p_cal": 0.9315528563334213,
+   "p_all": 0.6393821980872388
+  },
+  "two-level Γ0=2, ΓB=2": {
+   "cal": 2.547269072144962,
+   "all": 9.635419727557922,
+   "p_cal": 0.979585117529551,
+   "p_all": 0.943158486823035
+  },
+  "two-level Γ0=3, ΓB=1.25": {
+   "cal": 2.7757662442588633,
+   "all": 18.737256099415102,
+   "p_cal": 0.972525618576455,
+   "p_all": 0.4081680477527975
+  },
+  "two-level Γ0=3, ΓB=1.5": {
+   "cal": 2.161377530139059,
+   "all": 12.181673702445227,
+   "p_cal": 0.9886508432517174,
+   "p_all": 0.8377173496494852
+  },
+  "two-level Γ0=3, ΓB=2": {
+   "cal": 1.3720399116793955,
+   "all": 7.047274201461239,
+   "p_cal": 0.9979894011579568,
+   "p_all": 0.9897216013466367
+  },
+  "pooled Γ=10": {
+   "cal": 7.2668230426513345,
+   "all": 38.22874193361878,
+   "p_cal": 0.6093609424511464,
+   "p_all": 0.0036121871230577734
+  },
+  "pooled Γ=30": {
+   "cal": 6.389235336727483,
+   "all": 34.00568874291644,
+   "p_cal": 0.7004179175159411,
+   "p_all": 0.012575162027591645
+  },
+  "two-level Γ0=2, ΓB=3": {
+   "cal": 1.372039913518412,
+   "all": 6.021013560406925,
+   "p_cal": 0.9979894011473115,
+   "p_all": 0.9961111388851962
+  },
+  "two-level Γ0=3, ΓB=3": {
+   "cal": 0.5941194883845176,
+   "all": 4.2146070971585115,
+   "p_cal": 0.9999363451435244,
+   "p_all": 0.9996542178684922
+  }
+ },
+ "heldout": {
+  "pooled Γ=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -46.04019246398679,
+    "hi": -39.47271040551428,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -56.965007730126814,
+    "hi": -51.145663974881,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -39.00525360460249,
+    "hi": -32.69951519647854,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -46.04019246853057,
+    "hi": -39.472710410604115,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -56.96500764380639,
+    "hi": -51.14566397470362,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -54.80952940503845,
+    "hi": -49.95416552735813,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -56.96500764381749,
+    "hi": -51.14566397525634,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -39.39275873465992,
+    "hi": -32.596340666108055,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -51.40297962276843,
+    "hi": -47.60874831013537,
+    "verdict": "compatible"
+   }
+  ],
+  "pooled Γ=2": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -45.984558371864004,
+    "hi": -37.412677925480025,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -57.772892791348205,
+    "hi": -49.59157336248187,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -38.497397216528626,
+    "hi": -30.527413237938376,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -45.98455835879275,
+    "hi": -37.41267792547713,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -57.772892820032794,
+    "hi": -49.59157336248223,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -56.2235763689654,
+    "hi": -49.33765426649377,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -57.77289279451659,
+    "hi": -49.59157336248126,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -39.60653705389284,
+    "hi": -30.180490988488664,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -51.86680009542798,
+    "hi": -47.18249925208025,
+    "verdict": "compatible"
+   }
+  ],
+  "pooled Γ=3": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -46.50672916270585,
+    "hi": -35.25727289608326,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -59.1036325722561,
+    "hi": -48.154229594555,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -38.59783826998406,
+    "hi": -28.088185844855396,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -46.506729185195255,
+    "hi": -35.25727288853763,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -59.103632567035014,
+    "hi": -48.15422960379906,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -57.90299577910156,
+    "hi": -48.40421865024092,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -59.103632565534184,
+    "hi": -48.15422959637576,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -40.488516910751486,
+    "hi": -28.168437917176938,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -52.5657781191568,
+    "hi": -46.79071426606118,
+    "verdict": "compatible"
+   }
+  ],
+  "pooled Γ=4": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -47.033834583649,
+    "hi": -33.94563015384425,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -60.03452555426951,
+    "hi": -47.28959920372737,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -38.947041486985526,
+    "hi": -26.620245031182883,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -47.03383456378521,
+    "hi": -33.94563015405787,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -60.03452556195309,
+    "hi": -47.28959933188769,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -58.973626186072465,
+    "hi": -47.67285647553347,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -60.034525545608496,
+    "hi": -47.28959933391914,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -41.1964977021874,
+    "hi": -26.99636855109717,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -53.064084959722834,
+    "hi": -46.541217372030246,
+    "verdict": "compatible"
+   }
+  ],
+  "pooled Γ=6": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -47.948571377268365,
+    "hi": -32.27406806274689,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -61.331479689964354,
+    "hi": -46.06060503628318,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -39.729389850362196,
+    "hi": -24.80757814345893,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -47.948571366656566,
+    "hi": -32.274068055658795,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -61.3314796863822,
+    "hi": -46.060604965397346,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -60.37848282415618,
+    "hi": -46.555943855754336,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -61.3314798408817,
+    "hi": -46.060605032270885,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -42.276440471081614,
+    "hi": -25.4880937958801,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -53.75766378700552,
+    "hi": -46.1487982674717,
+    "verdict": "compatible"
+   }
+  ],
+  "separate Γ=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -49.86013012632317,
+    "hi": -39.39000863672126,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -60.6879279621248,
+    "hi": -51.11442950530726,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -52.303867335393775,
+    "hi": -30.825614604205033,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -59.19441179718809,
+    "hi": -37.25919561073199,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -67.64388087175779,
+    "hi": -47.24559561744352,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -61.53258954437261,
+    "hi": -47.63863698062745,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -55.00555774236141,
+    "hi": -47.24559561744348,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -48.31699852555205,
+    "hi": -31.88849750389283,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -54.70200099335176,
+    "hi": -46.433407007992955,
+    "verdict": "compatible"
+   }
+  ],
+  "separate Γ=2": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -50.27005226377041,
+    "hi": -37.58170432412582,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -61.87195808846484,
+    "hi": -49.61207899846941,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -57.59426833917692,
+    "hi": -25.872699598471346,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -64.32788644666466,
+    "hi": -31.86622464378683,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -71.86949984023967,
+    "hi": -42.351478734717276,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -62.62761705735517,
+    "hi": -46.91534441164822,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -56.55627242225366,
+    "hi": -41.781272471149805,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -51.18773704041066,
+    "hi": -29.211941524570676,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -55.425288532776186,
+    "hi": -45.702768860859535,
+    "verdict": "inside"
+   }
+  ],
+  "separate Γ=3": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -51.1944923329347,
+    "hi": -35.94303121304786,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -63.517242915373,
+    "hi": -48.44059453913267,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -63.54922269806264,
+    "hi": -21.984877321441562,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -69.77277541421348,
+    "hi": -27.68483511236196,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -75.98496723219749,
+    "hi": -38.27195875789311,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -63.94168961571565,
+    "hi": -46.05985703200705,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -58.49162157722907,
+    "hi": -36.17432399000498,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -53.78563256196246,
+    "hi": -26.84910009740382,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -56.20089935328094,
+    "hi": -44.943213169193186,
+    "verdict": "inside"
+   }
+  ],
+  "separate Γ=4": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -51.89512008620828,
+    "hi": -34.95229344737818,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -64.60588403054712,
+    "hi": -47.77721108865374,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -67.00358310520647,
+    "hi": -20.278513274875717,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -72.72693772385517,
+    "hi": -25.93140455150696,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -77.1757706761591,
+    "hi": -36.51593378285719,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -64.90303539282509,
+    "hi": -45.21232434737755,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -59.77448667397144,
+    "hi": -34.19583926510497,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -54.46786756072602,
+    "hi": -25.514681365403277,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -56.66372689955412,
+    "hi": -44.5146347298663,
+    "verdict": "inside"
+   }
+  ],
+  "separate Γ=6": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -52.92646245929486,
+    "hi": -33.657482890897455,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -66.05068947200193,
+    "hi": -46.88062783209925,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -71.00612645953892,
+    "hi": -18.328498651931753,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -75.67141776578922,
+    "hi": -23.951972402217635,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -77.50784281910532,
+    "hi": -34.57844642401898,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -66.25606939553641,
+    "hi": -43.804000727481814,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -61.47490352018981,
+    "hi": -32.08150188792242,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -54.6343706444611,
+    "hi": -23.894458532458287,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -57.267158575980716,
+    "hi": -44.016053507651314,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=1.5, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -50.13531789847398,
+    "hi": -37.90325381098079,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -61.580262232639434,
+    "hi": -49.873464029171856,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -50.2065457494779,
+    "hi": -26.87232009172175,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -56.93089087921052,
+    "hi": -32.988318755866324,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -66.53317681010849,
+    "hi": -43.4842253107217,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -61.50526302015273,
+    "hi": -47.603120041268895,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -56.03284270160256,
+    "hi": -42.94785834382955,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -46.36005094573473,
+    "hi": -29.682917489916832,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -54.28462274968679,
+    "hi": -45.90698599932022,
+    "verdict": "compatible"
+   }
+  ],
+  "two-level Γ0=1.5, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -50.524129871829274,
+    "hi": -37.05875044942529,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -62.36314753095792,
+    "hi": -49.21202561206329,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -58.66634040168775,
+    "hi": -24.37181750065475,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -65.17843570388769,
+    "hi": -30.294387774189985,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -72.51243547218061,
+    "hi": -40.9485189298466,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -63.00220660283361,
+    "hi": -46.76793980917616,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -57.147206080285784,
+    "hi": -39.74596520632527,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -50.83491944713311,
+    "hi": -28.438976414980925,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -55.46612808386549,
+    "hi": -45.457067946184,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=1.5, ΓB=2": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -51.194492349505936,
+    "hi": -35.94303122063671,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -63.517242913095195,
+    "hi": -48.44059454982158,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -63.54922269806219,
+    "hi": -21.984877922813908,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -69.77277541421374,
+    "hi": -27.684835667804336,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -75.88607853111237,
+    "hi": -38.27195876986391,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -63.941689611706224,
+    "hi": -46.059857041745026,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -58.49162156597335,
+    "hi": -36.17432400121906,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -53.78563255766184,
+    "hi": -26.84910010231637,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -56.200899350435364,
+    "hi": -44.94321316564975,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=2, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -50.76484386774314,
+    "hi": -36.630516483652414,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -62.79386317323363,
+    "hi": -48.90290926855897,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -50.744767716649605,
+    "hi": -23.77383133930578,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -57.685334424894975,
+    "hi": -29.757785080495747,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -67.83773229946523,
+    "hi": -40.820692397829966,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -62.656960965274536,
+    "hi": -47.026372593578955,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -57.461064399257644,
+    "hi": -39.43404136279369,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -47.13158487506648,
+    "hi": -27.878481660885527,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -54.762763897350325,
+    "hi": -45.433429798858704,
+    "verdict": "compatible"
+   }
+  ],
+  "two-level Γ0=2, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -51.1944923216681,
+    "hi": -35.94303120870458,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -63.51724290330684,
+    "hi": -48.44059453923371,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -60.45581353334793,
+    "hi": -21.984877397997334,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -66.38616847236558,
+    "hi": -27.68483566843139,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -73.61138391149915,
+    "hi": -38.28922451909565,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -63.9232243154031,
+    "hi": -46.134139536640866,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -58.491621575241055,
+    "hi": -36.36625726879525,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -51.478959256349896,
+    "hi": -26.849100099717383,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -55.91198672389305,
+    "hi": -44.95232290437762,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=2, ΓB=2": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -51.895120083167775,
+    "hi": -34.95229345038668,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -64.60588403712725,
+    "hi": -47.777211072435044,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -67.00358310520613,
+    "hi": -20.27851338061818,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -72.72692270219686,
+    "hi": -25.93140454775746,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -77.17577067765511,
+    "hi": -36.51593379204554,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -64.90303539296809,
+    "hi": -45.212324348065366,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -59.77448670930526,
+    "hi": -34.195839282799945,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -54.46786755742168,
+    "hi": -25.514681365529505,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -56.66372689685306,
+    "hi": -44.51463473089877,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=3, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -51.73548065235418,
+    "hi": -35.16725216559465,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -64.36640863620033,
+    "hi": -47.92266073997071,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -51.50011541934081,
+    "hi": -21.511951884506697,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -58.725955174025884,
+    "hi": -27.587381583912865,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -69.38083351893562,
+    "hi": -38.946209654784994,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -63.94027668490867,
+    "hi": -45.99184109215022,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -59.3227195900295,
+    "hi": -37.41283276808891,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -48.13429751400718,
+    "hi": -26.002159440779277,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -55.35146119666921,
+    "hi": -44.99115308928206,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=3, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -52.188722077965096,
+    "hi": -34.5660606061329,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -65.03622025587961,
+    "hi": -47.51721079164825,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -62.08146597045576,
+    "hi": -19.691134243119045,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -67.54512260923734,
+    "hi": -25.39364553036709,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -74.69190769752863,
+    "hi": -36.168049398632476,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -65.20123226210583,
+    "hi": -44.94046834945139,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -60.28263609234633,
+    "hi": -34.09515164743079,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -52.178245237861624,
+    "hi": -25.0226095358189,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -56.47684249492048,
+    "hi": -44.443067581578326,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=3, ΓB=2": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "obs": -43.2,
+    "se": 3.3,
+    "lo": -52.92646266186266,
+    "hi": -33.65748289216559,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "obs": -47.7,
+    "se": 3.2,
+    "lo": -66.05068947029274,
+    "hi": -46.88062783502873,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "obs": -28.9,
+    "se": 5.1,
+    "lo": -70.97281978359243,
+    "hi": -18.32849906379302,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "obs": -31.5,
+    "se": 4.9,
+    "lo": -75.55412376139633,
+    "hi": -23.951972396205825,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "obs": -42.5,
+    "se": 5.1,
+    "lo": -77.50468339256662,
+    "hi": -34.578446424835725,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "obs": -60.0,
+    "se": 1.4,
+    "lo": -66.25606939463364,
+    "hi": -43.8040007310182,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "obs": -58.0,
+    "se": 1.4,
+    "lo": -61.47490362889796,
+    "hi": -32.08150189801801,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "obs": -44.8,
+    "se": 2.3,
+    "lo": -54.6337209758524,
+    "hi": -23.894458628487193,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "obs": -55.0,
+    "se": 1.9,
+    "lo": -57.2671585745085,
+    "hi": -44.01605350894749,
+    "verdict": "inside"
+   }
+  ]
+ },
+ "loto": {},
+ "loto_new_trial": {
+  "two-level Γ0=2, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -56.16313277395567,
+    "hi": -31.134547825096213,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -67.66398772292553,
+    "hi": -42.901507858226495,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -52.23880367897577,
+    "hi": -25.06761174197153,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -59.18134921480889,
+    "hi": -31.9564095305256,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -69.43753177658274,
+    "hi": -43.74423826903147,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -66.53427918193691,
+    "hi": -42.20346025279145,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -63.82672514748428,
+    "hi": -40.26451643860459,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -46.38095887541726,
+    "hi": -24.275478844020434,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -58.3983104486874,
+    "hi": -41.788613753017096,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=3, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -56.52710694929378,
+    "hi": -28.75004326602957,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -68.87329218535072,
+    "hi": -41.19064033407707,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -52.567931113389875,
+    "hi": -22.83587643422811,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -59.461172327694754,
+    "hi": -30.02350384096049,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -70.24556334976167,
+    "hi": -42.413052427044235,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -67.1926930768803,
+    "hi": -40.56255160830885,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -65.22994864057218,
+    "hi": -39.04444177669629,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -46.25519567117481,
+    "hi": -22.625969644888695,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -59.162539125452724,
+    "hi": -41.05249459376116,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=2, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -64.87158261849952,
+    "hi": -25.902343041299527,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -74.4912163100427,
+    "hi": -35.26360553687356,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -59.02269510767619,
+    "hi": -20.593800672542525,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -65.53596249543645,
+    "hi": -26.016033132118515,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -74.46208736943609,
+    "hi": -35.8246055900197,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -74.06315057071826,
+    "hi": -35.19002148908293,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -67.7644506439986,
+    "hi": -35.01482419948999,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -53.86259388457398,
+    "hi": -19.635822145937905,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -62.85550702543764,
+    "hi": -36.60663754074061,
+    "verdict": "inside"
+   }
+  ],
+  "two-level Γ0=3, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -66.38313724321719,
+    "hi": -21.59162671470216,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -76.42225650741398,
+    "hi": -31.287289827204724,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -59.60363457272688,
+    "hi": -17.514064444983575,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -66.09365915069122,
+    "hi": -23.030484543082174,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -75.58300837316145,
+    "hi": -33.186156946064656,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -75.46596634521178,
+    "hi": -31.497898984953302,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -69.32422214611576,
+    "hi": -31.941790827140554,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -54.29601815778884,
+    "hi": -16.435471655964975,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -63.95098487740985,
+    "hi": -35.006029993915156,
+    "verdict": "inside"
+   }
+  ],
+  "pooled Γ=3": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -45.98358027327597,
+    "hi": -40.430493254703606,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -58.66637870032196,
+    "hi": -54.57037659535421,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -40.07893097633424,
+    "hi": -32.58848919395572,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -47.169044420024306,
+    "hi": -41.20403370371973,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -58.96760973135884,
+    "hi": -55.0227735141714,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -57.41896607991001,
+    "hi": -52.283207940332176,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -57.76816562511587,
+    "hi": -49.86888068202594,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -38.96043872700995,
+    "hi": -32.84379672603153,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -53.16933194600318,
+    "hi": -49.40589221930688,
+    "verdict": "compatible"
+   }
+  ]
+ },
+ "loto_new_trial_fit": {
+  "DFI11565": {
+   "K": 12,
+   "gof": {
+    "two-level Γ0=2, ΓB=1.25": 9.598375160742483,
+    "two-level Γ0=3, ΓB=1.25": 7.1518951252104745,
+    "two-level Γ0=2, ΓB=1.5": 5.255569655479232,
+    "two-level Γ0=3, ΓB=1.5": 3.46956343101023,
+    "pooled Γ=3": 32.278021145638675
+   }
+  },
+  "CL-1003": {
+   "K": 13,
+   "gof": {
+    "two-level Γ0=2, ΓB=1.25": 16.97041666580559,
+    "two-level Γ0=3, ΓB=1.25": 14.273324466019172,
+    "two-level Γ0=2, ΓB=1.5": 11.854584308575735,
+    "two-level Γ0=3, ΓB=1.5": 9.344233335736767,
+    "pooled Γ=3": 33.268041563043745
+   }
+  },
+  "CHOICE I statin stratum": {
+   "K": 15,
+   "gof": {
+    "two-level Γ0=2, ΓB=1.25": 14.918589153433707,
+    "two-level Γ0=3, ΓB=1.25": 12.784311341967985,
+    "two-level Γ0=2, ΓB=1.5": 9.521135323986757,
+    "two-level Γ0=3, ΓB=1.5": 7.615904575569534,
+    "pooled Γ=3": 40.80704663876927
+   }
+  },
+  "CHOICE I no-statin stratum": {
+   "K": 15,
+   "gof": {
+    "two-level Γ0=2, ΓB=1.25": 20.008622587379303,
+    "two-level Γ0=3, ΓB=1.25": 16.964828343126502,
+    "two-level Γ0=2, ΓB=1.5": 13.288503882527117,
+    "two-level Γ0=3, ΓB=1.5": 10.471492499444498,
+    "pooled Γ=3": 41.371194206063684
+   }
+  },
+  "CHOICE II": {
+   "K": 15,
+   "gof": {
+    "two-level Γ0=2, ΓB=1.25": 16.76702469556458,
+    "two-level Γ0=3, ΓB=1.25": 13.00754881815842,
+    "two-level Γ0=2, ΓB=1.5": 12.192483762289193,
+    "two-level Γ0=3, ΓB=1.5": 9.028920486420743,
+    "pooled Γ=3": 36.259581289086604
+   }
+  }
+ },
+ "loto_borrow": {
+  "separate Γ=2": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -50.27703957687409,
+    "hi": -37.577581793762754,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -61.877113273208565,
+    "hi": -49.60708883097077,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -57.59426833917692,
+    "hi": -25.872699598471346,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -64.32788644666466,
+    "hi": -31.86622464378683,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -71.86949984023967,
+    "hi": -42.34564589789113,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -56.56154256353229,
+    "hi": -41.781272471149805,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -62.63389965853342,
+    "hi": -46.908174099844814,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -51.19224655833339,
+    "hi": -29.207585104841343,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -55.4291844864742,
+    "hi": -45.69894078368694,
+    "verdict": "inside"
+   }
+  ],
+  "separate Γ=3": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -51.19817466027206,
+    "hi": -35.94065813972689,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -63.51978196573446,
+    "hi": -48.437427989757296,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -63.54922269806264,
+    "hi": -21.98018680265955,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -69.77277541421348,
+    "hi": -27.67929587089921,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -75.98496723219749,
+    "hi": -38.265045651868704,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -58.49541388037336,
+    "hi": -36.17208813885343,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -63.94601687517653,
+    "hi": -46.054733083047566,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -53.78902144816429,
+    "hi": -26.846233621262645,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -56.20358269314844,
+    "hi": -44.94056716205414,
+    "verdict": "inside"
+   }
+  ],
+  "pooled Γ=3": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -45.62983318885377,
+    "hi": -40.43007225111258,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -58.90756126388082,
+    "hi": -54.942718846357636,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -40.0707251186706,
+    "hi": -32.591146027131714,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -47.1654545155931,
+    "hi": -41.20430704994659,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -58.97296604581837,
+    "hi": -55.034695658127276,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -57.11464025780308,
+    "hi": -52.170881243390625,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -57.91421335983126,
+    "hi": -50.271094334114096,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -38.67098035922861,
+    "hi": -32.71338150918856,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -52.83183450390206,
+    "hi": -49.29798405037696,
+    "verdict": "compatible"
+   }
+  ],
+  "pooled Γ=5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -45.18026193754161,
+    "hi": -39.01536155093632,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -59.24698414260452,
+    "hi": -54.97457266022771,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -39.89305621626545,
+    "hi": -30.8954787935325,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -47.12550395477709,
+    "hi": -40.30094203255259,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -59.17450813108877,
+    "hi": -54.98718124597333,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -57.121761748880445,
+    "hi": -51.34711276842603,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -59.23154555748731,
+    "hi": -49.52568052361919,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -38.623503849237466,
+    "hi": -31.079146521826363,
+    "verdict": "incompatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -53.550539123863146,
+    "hi": -49.08321234038712,
+    "verdict": "compatible"
+   }
+  ],
+  "two-level Γ0=2, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -50.820672178376284,
+    "hi": -38.44117231134477,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -62.8692551991571,
+    "hi": -51.84789970655611,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -51.27669217525307,
+    "hi": -26.554992102261377,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -57.90328579882947,
+    "hi": -33.69223615216246,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -67.88577677294721,
+    "hi": -45.927652173902736,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -55.62454818388278,
+    "hi": -42.418194728123225,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -61.927175827493954,
+    "hi": -47.52923605436043,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -43.03349029231012,
+    "hi": -28.581336891623664,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -54.189837999186274,
+    "hi": -46.14377592761998,
+    "verdict": "compatible"
+   }
+  ],
+  "two-level Γ0=3, ΓB=1.25": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -51.483746559374744,
+    "hi": -37.97498802472687,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -64.26261770434652,
+    "hi": -52.47031168191215,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -51.23804558465207,
+    "hi": -24.690489638176878,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -57.708985883473225,
+    "hi": -32.219896835989246,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -68.1175104488498,
+    "hi": -45.218623595987204,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -56.58034660725589,
+    "hi": -41.2278962359708,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -62.811551783172035,
+    "hi": -46.967298891062356,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -42.682459838481435,
+    "hi": -27.162608875819167,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -54.559735830371906,
+    "hi": -46.090199092749955,
+    "verdict": "compatible"
+   }
+  ],
+  "two-level Γ0=2, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -51.231732572996016,
+    "hi": -36.54525956058427,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -63.47211730452348,
+    "hi": -49.97914406948901,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -56.86006518328943,
+    "hi": -23.622069532857424,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -62.42485951227755,
+    "hi": -30.04198544066665,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -70.99540300934913,
+    "hi": -41.81870471591083,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -57.104560552485175,
+    "hi": -37.54844390332836,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -63.10596761932054,
+    "hi": -46.51504041025335,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -46.67813693025059,
+    "hi": -27.143964718034123,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -54.921609568203046,
+    "hi": -45.4466859982415,
+    "verdict": "compatible"
+   }
+  ],
+  "two-level Γ0=3, ΓB=1.5": [
+   {
+    "label": "DFI11565|200mg_Q4W_statin|w12|trough",
+    "lo": -52.236261919183356,
+    "hi": -35.641412683554975,
+    "verdict": "inside"
+   },
+   {
+    "label": "DFI11565|300mg_Q4W_statin|w12|trough",
+    "lo": -64.97947651974648,
+    "hi": -50.05621984013352,
+    "verdict": "compatible"
+   },
+   {
+    "label": "CL-1003|150mg_Q4W_statin|w12|trough",
+    "lo": -56.83779552194166,
+    "hi": -21.837615433449855,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|200mg_Q4W_statin|w12|trough",
+    "lo": -62.17132987374252,
+    "hi": -28.466505686827855,
+    "verdict": "inside"
+   },
+   {
+    "label": "CL-1003|300mg_Q4W_statin|w12|trough",
+    "lo": -71.10373008352043,
+    "hi": -40.77799552312638,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_statin|w12|trough",
+    "lo": -58.24178450888936,
+    "hi": -36.35561499206154,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE I|300mg_Q4W_nostatin|w12|trough",
+    "lo": -63.822391938190165,
+    "hi": -45.85388272476145,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|trough",
+    "lo": -46.4168550947425,
+    "hi": -25.619591788393365,
+    "verdict": "inside"
+   },
+   {
+    "label": "CHOICE II|150mg_Q4W_nostatin|w12|avg9to12",
+    "lo": -55.27933389295073,
+    "hi": -45.33528654570216,
+    "verdict": "inside"
+   }
+  ]
+ },
+ "loto_borrow_fit": {
+  "DFI11565": {
+   "K": 15,
+   "gof": {
+    "separate Γ=2": 13.231106642428056,
+    "separate Γ=3": 7.321790912952409,
+    "pooled Γ=3": 40.056322790084344,
+    "pooled Γ=5": 33.7345841550303,
+    "two-level Γ0=2, ΓB=1.25": 15.364325298550717,
+    "two-level Γ0=3, ΓB=1.25": 11.27527652018926,
+    "two-level Γ0=2, ΓB=1.5": 9.348148514923682,
+    "two-level Γ0=3, ΓB=1.5": 6.179804101491519
+   }
+  },
+  "CL-1003": {
+   "K": 14,
+   "gof": {
+    "separate Γ=2": 15.113235613248868,
+    "separate Γ=3": 10.352952606828387,
+    "pooled Γ=3": 33.29013862923269,
+    "pooled Γ=5": 28.184030694805102,
+    "two-level Γ0=2, ΓB=1.25": 16.970416673599235,
+    "two-level Γ0=3, ΓB=1.25": 14.273324429072698,
+    "two-level Γ0=2, ΓB=1.5": 11.85458430852903,
+    "two-level Γ0=3, ΓB=1.5": 9.344233336143134
+   }
+  },
+  "CHOICE I statin stratum": {
+   "K": 16,
+   "gof": {
+    "separate Γ=2": 12.117053541017285,
+    "separate Γ=3": 8.49202114175015,
+    "pooled Γ=3": 44.4644874644013,
+    "pooled Γ=5": 38.28955823300792,
+    "two-level Γ0=2, ΓB=1.25": 14.965419368930956,
+    "two-level Γ0=3, ΓB=1.25": 12.796816127609024,
+    "two-level Γ0=2, ΓB=1.5": 9.521135174223947,
+    "two-level Γ0=3, ΓB=1.5": 7.615904579316355
+   }
+  },
+  "CHOICE I no-statin stratum": {
+   "K": 16,
+   "gof": {
+    "separate Γ=2": 16.34833398651203,
+    "separate Γ=3": 11.120954923293727,
+    "pooled Γ=3": 41.9312894693558,
+    "pooled Γ=5": 38.4907977153958,
+    "two-level Γ0=2, ΓB=1.25": 20.008622593422473,
+    "two-level Γ0=3, ΓB=1.25": 16.96482834080429,
+    "two-level Γ0=2, ΓB=1.5": 13.288503879555064,
+    "two-level Γ0=3, ΓB=1.5": 10.47149251562676
+   }
+  },
+  "CHOICE II": {
+   "K": 16,
+   "gof": {
+    "separate Γ=2": 16.997624624803883,
+    "separate Γ=3": 11.204702426369517,
+    "pooled Γ=3": 36.75532986263386,
+    "pooled Γ=5": 30.87863692419073,
+    "two-level Γ0=2, ΓB=1.25": 16.767024691896253,
+    "two-level Γ0=3, ΓB=1.25": 13.007548811465767,
+    "two-level Γ0=2, ΓB=1.5": 12.192483785091186,
+    "two-level Γ0=3, ΓB=1.5": 9.028920477895209
+   }
+  }
+ }
+}

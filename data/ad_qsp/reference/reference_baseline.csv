@@ -1,0 +1,14 @@
+factor,mean,cv_percent,unit,source
+EASI,29.3,49,score,source paper supplementary TABLE S2 (dupilumab trial baseline)
+Th1,3.1,68,fold change vs AD non-lesion,TABLE S2
+Th2,8.7,32,fold change vs AD non-lesion,TABLE S2
+Th17,2.0,76,fold change vs AD non-lesion,TABLE S2
+Th22,21.0,87,fold change vs AD non-lesion,TABLE S2
+IL4,38.0,53,fold change vs healthy skin,TABLE S2
+IL13,40.5,56,fold change vs healthy skin,TABLE S2
+IL17,5.4,81,fold change vs healthy skin,TABLE S2
+IL22,3.0,124,fold change vs healthy skin,TABLE S2
+IL31,2.0,49,fold change vs healthy skin,TABLE S2
+IFNg,1.5,62,fold change vs healthy skin,TABLE S2
+TSLP,4.4,76,fold change vs healthy skin,TABLE S2
+OX40L,9.7,87,fold change vs AD non-lesion,TABLE S2
